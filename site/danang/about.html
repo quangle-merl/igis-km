@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Da Nang pilot: methods and data · iGIS</title>
+<meta name="description" content="Methods, data rules, downloads and calculations for the Da Nang iGIS pilot dashboard.">
+<meta name="author" content="Quang Ngoc Le">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Da Nang pilot: methods and data · iGIS">
+<meta property="og:description" content="Methods, data rules, downloads and calculations for the Da Nang iGIS pilot dashboard.">
+<meta property="og:image" content="../assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="stylesheet" href="../assets/css/ig.css">
+<link rel="stylesheet" href="../assets/css/theme.css">
+</head>
+<body>
+<header class="site-bar"><div class="site-bar-in">
+  <a class="site-mark" href="../index.html">iGIS-KM <span>· Integrated GIS into Knowledge Management</span></a>
+  <nav class="site-nav" aria-label="Site"><a href="../index.html">Home</a><a href="../danang/index.html" aria-current="page">Da Nang</a><a href="../nhatrang.html">Nha Trang</a><a href="../cities.html">Vietnamese cities</a><a href="../guideline.html">Guideline</a><a href="../publications.html">Publications</a><a href="../about.html">About</a></nav>
+</div></header>
+<main class="site-main"><article class="doc">
+<p class="ig-note"><a href="index.html">← Back to the Da Nang dashboard</a></p>
+<p class="kicker">iGIS pilot · Da Nang · Methods and data</p>
+<h1>Da Nang pilot: methods and data</h1>
+<p class="lede">The dashboard shows how the iGIS pilot used a GIS layer of 986 waste points to set indicators and baselines, plan field work and record lessons for the Plastic with Purpose (PwP) project in Da Nang, Vietnam.</p>
+
+<h2 id="project">The project and the pilot</h2>
+<p>Plastic with Purpose (PwP) is a plastic-waste project in Da Nang, funded by Danida Market Development Partnerships (DMDP). iGIS was a pilot within PwP that brought GIS into the project's monitoring, evaluation, research and learning (MERL) system. Waste points were mapped in 2022, validated and consolidated in 2023, and integrated into the MERL system during the pilot (2023–2024). The pilot's procedures are written up in the <i>iGIS Guideline</i> (November 2024), and its results in the iGIS end-of-project report (2024).</p>
+<p>The analysis and this dashboard were prepared by Quang Ngoc Le, PhD, who designed the iGIS pilot and wrote the iGIS Guideline.</p>
+
+<h2 id="data">The data</h2>
+<p>The final pilot dataset holds 986 features in six classes, in WGS 84. It was compiled for the iGIS pilot from the sources of iDE Vietnam, which implements PwP, and of partner organizations, and is not refreshed.</p>
+<table>
+  <thead><tr><th>Class</th><th>Features</th><th>How it is published</th></tr></thead>
+  <tbody>
+    <tr><td>Illegal dumpsite</td><td>383</td><td>Points, with size and distance to water or nature</td></tr>
+    <tr><td>Municipal collection point</td><td>353</td><td>Points, with size, bins, burning, leakage rating and distance to homes</td></tr>
+    <tr><td>Junk shop (collection centre)</td><td>237</td><td>Counts per 500 m cell; attributes without coordinates</td></tr>
+    <tr><td>Mini-MRF / market point</td><td>11</td><td>Counts per 500 m cell</td></tr>
+    <tr><td>Municipal transfer station</td><td>1</td><td>Point</td></tr>
+    <tr><td>Aggregator</td><td>1</td><td>Count per 500 m cell</td></tr>
+  </tbody>
+</table>
+<p><b>Data rules</b> (iGIS Guideline, Table 10.1). Owner names and phone numbers are removed. Private businesses are shown only as counts per 500 m cell (WGS 84 / UTM zone 49N). Dumpsites and public collection sites are shown as points. Free-text field notes are not published, because some contain names or phone numbers; they were coded into themes and only the themes are shared.</p>
+
+<h3>Downloads</h3>
+<table>
+  <thead><tr><th>File</th><th>Contents</th></tr></thead>
+  <tbody>
+    <tr><td><a href="downloads/public_waste_points.csv">public_waste_points.csv</a></td><td>Dumpsites, collection points and the transfer station: coordinates, district, recorded attributes, coded note themes, 500 m cell</td></tr>
+    <tr><td><a href="downloads/business_counts_500m.csv">business_counts_500m.csv</a></td><td>Junk shops, mini-MRFs and the aggregator, counted per 500 m cell</td></tr>
+    <tr><td><a href="downloads/junk_shop_attributes.csv">junk_shop_attributes.csv</a></td><td>Size, workers, volumes, suppliers, buyers, plastic share and materials of the 237 junk shops, without coordinates</td></tr>
+    <tr><td><a href="downloads/gistar_500m_cells.csv">gistar_500m_cells.csv</a></td><td>Getis–Ord Gi* result for each 500 m cell (z-score, pseudo p-value, hot-spot flag)</td></tr>
+    <tr><td><a href="downloads/lessons.csv">lessons.csv</a></td><td>Lessons from the pilot with design responses and sources</td></tr>
+    <tr><td><a href="downloads/districts_2024.geojson">districts_2024.geojson</a></td><td>District boundaries as they stood in 2024 (simplified)</td></tr>
+    <tr><td><a href="downloads/iGIS_PwP_DaNang_dashboard_snapshot.pdf">Dashboard snapshot (PDF)</a></td><td>The full dashboard as a printable document</td></tr>
+  </tbody>
+</table>
+<p>Size, worker and volume fields were recorded as bands (for example "200-500 kg"). Where the dashboard sums them, it reports a range from the lower to the upper ends of the bands.</p>
+
+<h2 id="methods">Methods</h2>
+<ul>
+  <li><b>Collection and tools.</b> Sites were recorded with handheld GPS and standard field forms and passed a three-tier quality check. The pilot managed and analysed the data in QGIS and ArcGIS.</li>
+  <li><b>Grid.</b> 500 m cells in UTM zone 49N, anchored at the minimum easting and northing of all 986 points. The Guideline reports 437 occupied cells; this grid gives 438 because of how points on a cell edge are assigned. The densest-10% share and the maximum per cell are the same.</li>
+  <li><b>Distances.</b> Great-circle distance from each dumpsite to its nearest municipal collection point. Distances are straight-line, so the service gap is, if anything, understated.</li>
+  <li><b>Clustering.</b> Average nearest neighbour (Clark–Evans R) per class, with the convex hull of each class as the study area; the results match Guideline Table 11.2. Local Getis–Ord Gi* on point counts per 500 m cell, queen contiguity, 999 permutations, false discovery rate 5%. The Guideline's Gi* run did not record its study area, so the dashboard reports a sensitivity table for three study-area definitions.</li>
+  <li><b>Attribute analyses.</b> Shares by category, chi-square tests of association with Cramér's V, and a check that each junk shop's daily and monthly volume bands can agree over 20 to 30 trading days.</li>
+  <li><b>Reproduction.</b> The spatial statistics were reproduced in Python (esda and libpysal, random seed 12345) so that every figure can be checked. The figures on the dashboard are computed in the browser from the published data files.</li>
+</ul>
+
+<h3>Calculations behind the dashboard</h3>
+<p>Every figure on the dashboard comes from one of these calculations, which run in the browser on the files above. The code is in <code>assets/js/ig-calcs.js</code> and <code>assets/js/ig-attr-calcs.js</code>.</p>
+<table>
+  <thead><tr><th>Calculation</th><th>What it computes</th><th>Inputs</th></tr></thead>
+  <tbody>
+<tr><td><code>gaps</code></td><td><b>Dumpsite to nearest collection point</b><br>For each illegal dumpsite, the nearest municipal collection point and the great-circle distance in metres.</td><td><code>points</code></td></tr>
+<tr><td><code>kpis</code></td><td><b>Headline figures</b><br>Counts by class, the dumpsite service gap and the leakage rating of collection points.</td><td><code>points, grid, gaps</code></td></tr>
+<tr><td><code>signals</code></td><td><b>Risk and value-chain signals</b><br>Share of sites in each class that meet each condition recorded in the field forms.</td><td><code>points, junkshops</code></td></tr>
+<tr><td><code>bydist</code></td><td><b>Waste points by district and class</b><br>Point counts per district; businesses counted by the district of their 500 m cell.</td><td><code>points, grid</code></td></tr>
+<tr><td><code>plastic</code></td><td><b>Junk shops by plastic share of sales</b><br>Number of junk shops in each band of plastic share.</td><td><code>junkshops</code></td></tr>
+<tr><td><code>cells500</code></td><td><b>Waste points per 500 m cell</b><br>All waste points counted per 500 m grid cell and ranked; the densest 10% of occupied cells are flagged.</td><td><code>points, grid</code></td></tr>
+<tr><td><code>hotspot</code></td><td><b>Concentration of waste points</b><br>Occupied cells, the share of points in the densest 10% of them, and the Gi* hot-spot result.</td><td><code>cells500, gistar</code></td></tr>
+<tr><td><code>district_ind</code></td><td><b>Indicators by district</b><br>Dumpsite density, collection-point and service-gap indicators for each district; area from the district polygons.</td><td><code>points, gaps, districts</code></td></tr>
+<tr><td><code>priority</code></td><td><b>Dumpsites by verification tier</b><br>Tier 1: within 10 m of water or a natural area and more than 500 m from a collection point; Tier 2: one of the two; Tier 3: neither.</td><td><code>points, gaps</code></td></tr>
+<tr><td><code>priority_by_district</code></td><td><b>Verification tiers by district</b><br>Number of dumpsites in each tier, by district.</td><td><code>priority</code></td></tr>
+<tr><td><code>coverage</code></td><td><b>Dumpsites within reach of a collection point</b><br>Cumulative number and share of illegal dumpsites within each distance of the nearest municipal collection point.</td><td><code>gaps</code></td></tr>
+<tr><td><code>catchment</code></td><td><b>Inside and outside the 500 m catchment</b><br>Dumpsites within 500 m of a collection point and beyond it.</td><td><code>gaps</code></td></tr>
+<tr><td><code>dq</code></td><td><b>Data-quality checks</b><br>Personal data, duplicates, completeness, location and reconciliation checks on the shared tables.</td><td><code>points, grid, junkshops, districts</code></td></tr>
+<tr><td><code>indicators</code></td><td><b>Spatial indicator reference sheet</b><br>Baseline value of each spatial indicator in the results chain, computed from the pilot dataset.</td><td><code>points, grid, gaps, gistar, districts, priority</code></td></tr>
+<tr><td><code>lessons_linked</code></td><td><b>Lessons linked to the records they concern</b><br>Each lesson with the number of records or cells in this dataset that it applies to.</td><td><code>lessons, points, grid, gistar, dq, js_consistency</code></td></tr>
+<tr><td><code>js_reach</code></td><td><b>Informal waste workers selling to junk shops</b><br>Sum of the worker bands reported by each junk shop, as a range, by district and in total. Workers who sell to more than one shop are counted more than once.</td><td><code>junkshops</code></td></tr>
+<tr><td><code>js_volume</code></td><td><b>Junk-shop throughput and seasonality</b><br>Monthly tonnage of all junk shops as a range from their reported bands, the shops whose low-season month is lower, and the shops whose good day is higher than a normal day.</td><td><code>junkshops</code></td></tr>
+<tr><td><code>js_consistency</code></td><td><b>Daily and monthly volume bands that disagree</b><br>A shop is flagged when its normal-day band, multiplied by 20 to 30 trading days, cannot overlap its monthly band.</td><td><code>junkshops</code></td></tr>
+<tr><td><code>js_chain</code></td><td><b>Who junk shops buy from and what they trade</b><br>Share of junk shops naming each supplier and each material; a shop can name several.</td><td><code>junkshops</code></td></tr>
+<tr><td><code>js_segments</code></td><td><b>Junk-shop segments for project planning</b><br>Shops grouped by monthly volume (3 tonnes or more) and plastic share of sales (below 5%), with the number trading low-value plastic.</td><td><code>junkshops</code></td></tr>
+<tr><td><code>mcp_drivers</code></td><td><b>Site conditions and high leakage risk at collection points</b><br>Share of collection points rated high leakage risk within each category of size, bins, distance to homes and visible burning, with a chi-square test of association.</td><td><code>points</code></td></tr>
+<tr><td><code>ids_matrix</code></td><td><b>Dumpsites by size and distance to water or nature</b><br>Number of illegal dumpsites in each combination of size band and distance to a water body, forest or other natural area.</td><td><code>points</code></td></tr>
+<tr><td><code>note_themes</code></td><td><b>Field notes coded into themes</b><br>Number of sites whose free-text field note was coded to each theme, out of the sites in that class with a note. Raw notes are not shared because some contain names or phone numbers.</td><td><code>points, junkshops</code></td></tr>
+<tr><td><code>field_summary</code></td><td><b>Field completeness by class</b><br>Coded fields, their average fill rate, the number of "Others" answers, and the share of records with a field note or a street name.</td><td><code>fields</code></td></tr>
+<tr><td><code>js_target</code></td><td><b>Worker reach against the PwP target</b><br>PwP target: 750 informal waste workers with higher income through better market links (PwP presentation to government partners, 31 March 2023). Shops needed = target divided by the average workers per shop, using band midpoints.</td><td><code>js_reach</code></td></tr>
+  </tbody>
+</table>
+
+<h2 id="code">Code</h2>
+<p>The scripts that prepared the published files are in the <code>analysis</code> folder of this site:</p>
+<ul>
+  <li><code>prep.py</code>: removes personal data, assigns districts, aggregates private businesses to 500 m cells and codes field notes into themes.</li>
+  <li><code>spatialstats.py</code>: Clark–Evans R and Getis–Ord Gi*, with the study-area sensitivity runs.</li>
+  <li><code>knowledge.py</code>: the lessons and evidence-of-use records, transcribed from project documents.</li>
+</ul>
+<p>The raw dataset is not published; the scripts document each step from it to the files above.</p>
+
+<h2 id="cite">How to cite</h2>
+<p class="cite-box">Le, Q. N. (2026). <i>iGIS pilot: PwP waste-point evidence base, Da Nang, Vietnam</i> [interactive dashboard]. Data: iGIS pilot, PwP project (2022–2024).</p>
+<p>For reuse of the data beyond review of the pilot, please contact the author (see <a href="../about.html#contact">Contact</a>).</p>
+
+
+
+</article></main>
+<footer class="site-foot"><div class="site-foot-in">
+  <div><b>iGIS-KM · Integrated GIS into Knowledge Management</b><br>Where programmes work, what they achieve and what they learn, in one evidence base. Quang Ngoc Le, PhD.</div>
+  <div><b>Data</b><br>Primary data from the PwP project in Da Nang and from field collaborators in Nha Trang; secondary data cited where used. Names, phone numbers and the exact locations of private businesses are not published.</div>
+  <div><b>Contact</b><br>ngocquangvhdl@gmail.com<br><a href="https://www.linkedin.com/in/drquang-le/" rel="noopener">LinkedIn: drquang-le</a></div>
+</div></footer>
+</body>
+</html>

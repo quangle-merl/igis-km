@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Da Nang pilot · iGIS-KM: Integrated GIS into Knowledge Management</title>
+<meta name="description" content="Interactive GIS-for-M&amp;E dashboard: 986 georeferenced waste points from the iGIS pilot of the PwP project, Da Nang, Vietnam.">
+<meta name="author" content="Quang Ngoc Le">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Da Nang pilot · iGIS-KM: Integrated GIS into Knowledge Management">
+<meta property="og:description" content="Interactive GIS-for-M&amp;E dashboard: 986 georeferenced waste points from the iGIS pilot of the PwP project, Da Nang, Vietnam.">
+<meta property="og:image" content="../assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="stylesheet" href="../assets/css/ig.css">
+<link rel="stylesheet" href="../assets/css/theme.css">
+</head>
+<body>
+<header class="site-bar"><div class="site-bar-in">
+  <a class="site-mark" href="../index.html">iGIS-KM <span>· Integrated GIS into Knowledge Management</span></a>
+  <nav class="site-nav" aria-label="Site"><a href="../index.html">Home</a><a href="../danang/index.html" aria-current="page">Da Nang</a><a href="../nhatrang.html">Nha Trang</a><a href="../cities.html">Vietnamese cities</a><a href="../guideline.html">Guideline</a><a href="../publications.html">Publications</a><a href="../about.html">About</a></nav>
+</div></header>
+<main class="site-main">
+<p id="load-error" class="site-alert" hidden>The data files could not be loaded. If you opened this page from your disk, serve the folder over HTTP instead (see README).</p>
+<div class="ig">
+<p class="ig-note" style="margin:0">Da Nang pilot: <b>Dashboard</b> · <a href="about.html">Methods and data</a> · <a href="#citylist">The city's records of the sector</a></p>
+
+  <header id="intro">
+    <p class="ig-brand">iGIS pilot · Da Nang · PwP project</p>
+    <h1 class="ig-title">iGIS pilot: PwP waste-point evidence base, Da Nang</h1>
+    <p class="ig-lede">The iGIS pilot linked <b data-draw="kpi" data-source="kpis" data-field="total" data-row="0" class="dash-skeleton">—</b> mapped waste points to the project's monitoring indicators. <b data-draw="kpi" data-source="kpis" data-field="far500_pct" data-row="0" class="dash-skeleton">—</b> of illegal dumpsites (<span data-draw="kpi" data-source="kpis" data-field="far500" data-row="0" class="dash-skeleton">—</span>) lie more than 500 m from the nearest municipal collection point, and statistically significant hot spots covering <b data-draw="hot" data-source="hotspot" data-field="gi_km2" data-row="0" class="dash-skeleton">—</b> hold <b data-draw="hot" data-source="hotspot" data-field="gi_pct" data-row="0" class="dash-skeleton">—</b> of all points.</p>
+    <p class="ig-sub">Plastic with Purpose (PwP), a plastic-waste project in Da Nang, Vietnam, funded by Danida Market Development Partnerships (DMDP). Data compiled from project and partner sources for the iGIS pilot: waste points mapped in 2022, then validated and consolidated in 2023 and integrated into the project's MERL system during the pilot (2023–2024). Final pilot dataset; not refreshed.</p>
+  </header>
+
+  <section id="kpis" class="ig-kpis" aria-label="Key figures">
+    <div class="ig-card" id="kpi-total"><span class="ig-kpi-num dash-skeleton" data-draw="kpi" data-source="kpis" data-field="total" data-row="0">—</span><p class="ig-kpi-lbl">Waste points georeferenced, 6 classes</p></div>
+    <div class="ig-card" id="kpi-ids"><span class="ig-kpi-num dash-skeleton" data-draw="kpi" data-source="kpis" data-field="dumpsites" data-row="0">—</span><p class="ig-kpi-lbl">Illegal dumpsites</p></div>
+    <div class="ig-card" id="kpi-mcp"><span class="ig-kpi-num dash-skeleton" data-draw="kpi" data-source="kpis" data-field="mcps" data-row="0">—</span><p class="ig-kpi-lbl">Municipal collection points</p></div>
+    <div class="ig-card" id="kpi-cc"><span class="ig-kpi-num dash-skeleton" data-draw="kpi" data-source="kpis" data-field="junkshops" data-row="0">—</span><p class="ig-kpi-lbl">Junk shops (informal collection centres)</p></div>
+    <div class="ig-card" id="kpi-gap"><span class="ig-kpi-num dash-skeleton" data-draw="kpi" data-source="kpis" data-field="median_m" data-row="0">—</span><p class="ig-kpi-lbl">Median distance, dumpsite to nearest collection point</p></div>
+    <div class="ig-card" id="kpi-leak"><span class="ig-kpi-num dash-skeleton" data-draw="kpi" data-source="kpis" data-field="mcp_high_pct" data-row="0">—</span><p class="ig-kpi-lbl">Collection points rated high leakage risk</p></div>
+  </section>
+
+  <section id="map-section" class="ig-card">
+    <h2 class="ig-h2">Where the waste points are, by class</h2>
+    <p class="ig-note">Dumpsites and public collection sites are shown as points. Junk shops, mini-MRFs and the aggregator are private businesses, so they are shown only as counts per 500 m cell, following the data rules in the iGIS Guideline. Point at a dot or cell for its attributes.</p>
+    <div class="ig-controls" id="map-controls">
+      <label><input type="checkbox" data-layer="ids" checked><span class="ig-sw" data-sw="ids"></span>Illegal dumpsites</label>
+      <label><input type="checkbox" data-layer="mcp" checked><span class="ig-sw" data-sw="mcp"></span>Municipal collection points</label>
+      <label><input type="checkbox" data-layer="grid" checked><span class="ig-sw sq" data-sw="grid"></span>Junk shops and other businesses (per 500 m cell)</label>
+      <label><input type="checkbox" data-layer="ts" checked><span class="ig-sw" data-sw="ts"></span>Transfer station</label>
+      <label><input type="checkbox" data-layer="gaps"><span class="ig-sw line" data-sw="gaps"></span>Dumpsites over 500 m from a collection point</label>
+      <label><input type="checkbox" data-layer="hot"><span class="ig-sw sq" data-sw="hot"></span>Gi* hot-spot cells (FDR 5%)</label>
+      <select class="dash-select" id="district-select" aria-label="District">
+        <option value="">All districts</option>
+        <option>Cam Le</option><option>Hai Chau</option><option>Hoa Vang</option><option>Lien Chieu</option><option>Ngu Hanh Son</option><option>Son Tra</option><option>Thanh Khe</option>
+      </select>
+    </div>
+    <div class="ig-chart ig-map" id="map" data-draw="map" data-source="points grid gaps districts gistar"></div>
+  </section>
+
+  <section id="functions" class="ig-card">
+    <h2 class="ig-h2">What GIS adds to M&amp;E and project management in this pilot</h2>
+    <p class="ig-note">The iGIS Guideline (Table 3.1) lists the points in the project cycle where location changes a decision. Each row names one of those functions, the question it answers for the project team, and the analysis on this page that serves it.</p>
+    <div class="ig-table-wrap">
+      <table class="ig-table" id="functions-table">
+        <thead><tr><th>Project-cycle use</th><th>GIS function</th><th>Question for the project team</th><th>Analysis on this page</th></tr></thead>
+        <tbody>
+          <tr><td>Monitoring and reporting</td><td>Spatial indicators across the results chain</td><td>What do we measure at each results level, and where?</td><td><a href="#indicators-section">Indicator reference sheet</a></td></tr>
+          <tr><td>Monitoring and reporting</td><td>Disaggregate indicators by area</td><td>Which districts carry the most risk, and should targets differ by district?</td><td><a href="#monitor-section">District indicators</a></td></tr>
+          <tr><td>Monitoring and reporting</td><td>Plan supervision and field visits</td><td>Which sites should field staff verify first?</td><td><a href="#priority-section">Priority tiers for verification</a></td></tr>
+          <tr><td>Monitoring and reporting</td><td>Revise targets and results</td><td>Are records double-counted, incomplete or outside the project area?</td><td><a href="#dq-section">Data-quality checks</a></td></tr>
+          <tr><td>Programme effectiveness</td><td>Targeting</td><td>Is the clustering real, and where are the hot spots?</td><td><a href="#stats-section">Spatial statistics</a> and the Gi* map layer</td></tr>
+          <tr><td>Programme effectiveness</td><td>Activity planning and resource allocation</td><td>Where is formal collection out of reach?</td><td><a href="#coverage-section">Coverage bands</a> and the gap lines on the map</td></tr>
+          <tr><td>Programme effectiveness</td><td>Risk screening and the intervention logic</td><td>Which sites threaten water and nature, and where does the value chain break?</td><td><a href="#signals-section">Risk and value-chain signals</a></td></tr>
+          <tr><td>Impact assessment</td><td>Comparison groups by distance to service</td><td>Which sites can be compared after new collection points are placed?</td><td><a href="#coverage-section">Inside and outside the 500 m catchment</a></td></tr>
+          <tr><td>Monitoring and reporting</td><td>Reach and baselines from site attributes</td><td>How many informal waste workers and tonnes do junk shops account for, against PwP targets?</td><td><a href="#reach-section">Worker reach</a> and <a href="#volume-section">throughput</a></td></tr>
+          <tr><td>Project management</td><td>Segmenting partners</td><td>Which junk shops to work with first, and on what?</td><td><a href="#segments-section">Junk-shop segments</a></td></tr>
+          <tr><td>Knowledge management</td><td>Field notes coded into themes; form completeness</td><td>What do enumerators know that the form did not capture?</td><td><a href="#themes-section">Field-note themes</a> and <a href="#fields-section">field completeness</a></td></tr>
+          <tr><td>Learning</td><td>Lessons linked to the evidence base</td><td>What did the pilot learn, and which records does each lesson concern?</td><td><a href="#lessons-section">Learning layer</a></td></tr>
+          <tr><td>Communication</td><td>Dashboards with protected data</td><td>How can results be shared without exposing businesses or people?</td><td>This page, and <a href="#uses-section">how the evidence was used</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <p class="ig-part">1 · Monitoring</p>
+
+  <section id="indicators-section" class="ig-card">
+    <h2 class="ig-h2">Spatial indicators across the results chain, with baselines from this dataset</h2>
+    <p class="ig-note">Each results level answers a spatial question (Guideline Table 2.2). Baselines are computed from the pilot dataset; targets belong to the project's logframe and are not shown.</p>
+    <div class="ig-table-wrap">
+      <table class="ig-table compact" id="indicators-table" data-source="indicators" data-row-key="indicator">
+        <thead><tr><th data-field="level">Results level</th><th data-field="indicator">Indicator</th><th class="num" data-field="baseline">Baseline</th><th data-field="unit">Unit</th><th data-field="disaggregation">Disaggregation</th><th data-field="frequency">Frequency</th><th data-field="method">Method</th></tr></thead>
+        <tbody data-draw="indicators"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="monitor-section" class="ig-card">
+    <h2 class="ig-h2">The same indicators, by district</h2>
+    <p class="ig-note">City-wide figures hide where risk sits. Density puts districts of different size on the same footing; Hoa Vang is mostly rural and mountainous, so its density is low. Sorted by the share of dumpsites beyond 500 m of a collection point.</p>
+    <div class="ig-table-wrap">
+      <table class="ig-table compact" id="district-table" data-source="district_ind" data-row-key="district">
+        <thead><tr><th data-field="district">District</th><th class="num" data-field="area_km2">Area (km²)</th><th class="num" data-field="dumpsites">Dumpsites</th><th class="num" data-field="dumps_per_km2">Dumpsites per km²</th><th class="num" data-field="mcps">Collection points</th><th class="num" data-field="dumps_per_mcp">Dumpsites per collection point</th><th class="num" data-field="far500_pct">Dumpsites beyond 500 m</th><th class="num" data-field="median_m">Median distance</th><th class="num" data-field="near_nature">Dumpsites within 10 m of nature</th><th class="num" data-field="mcp_high_pct">Collection points at high leakage risk</th></tr></thead>
+        <tbody data-draw="district_ind"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="ig-two">
+    <section id="district-section" class="ig-card">
+      <h2 class="ig-h2">Waste points by district</h2>
+      <p class="ig-note">Count of mapped features in each district (2024 district boundaries). Junk shops are counted by the district of their 500 m cell.</p>
+      <div class="ig-controls" id="bydist-legend">
+        <span><span class="ig-sw sq" data-sw="ids"></span> Illegal dumpsite</span>
+        <span><span class="ig-sw sq" data-sw="mcp"></span> Municipal collection point</span>
+        <span><span class="ig-sw sq" data-sw="grid"></span> Junk shop</span>
+        <span><span class="ig-sw sq" data-sw="ts"></span> Other</span>
+      </div>
+      <div class="ig-chart" id="bydist" data-draw="bydist" data-source="bydist"></div>
+    </section>
+    <section id="priority-section" class="ig-card">
+      <h2 class="ig-h2">Supervision planning: which dumpsites to verify first</h2>
+      <p class="ig-note">An illustrative rule built only from attributes in the dataset. Tier 1: within 10 m of water or a natural area <i>and</i> more than 500 m from a collection point. Tier 2: one of the two. Tier 3: neither. The project would set its own rule.</p>
+      <div class="ig-controls" id="tier-legend">
+        <span><span class="ig-sw sq" data-sw="t1"></span> Tier 1</span>
+        <span><span class="ig-sw sq" data-sw="t2"></span> Tier 2</span>
+        <span><span class="ig-sw sq" data-sw="t3"></span> Tier 3</span>
+      </div>
+      <div class="ig-chart" id="tiers" data-draw="tiers" data-source="priority_by_district"></div>
+    </section>
+  </div>
+
+  <section id="tier1-section" class="ig-card">
+    <h2 class="ig-h2">Tier 1 dumpsites: the first field-verification list</h2>
+    <div class="ig-table-wrap">
+      <table class="ig-table compact" id="tier1-table" data-source="priority" data-row-key="id">
+        <thead><tr><th data-field="id">Site</th><th data-field="district">District</th><th class="num" data-field="distance_m">Distance to collection point (m)</th><th data-field="size">Size</th></tr></thead>
+        <tbody data-draw="tier1"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <p class="ig-part">2 · Analysis for targeting and planning</p>
+
+  <section id="stats-section" class="ig-card">
+    <h2 class="ig-h2">Is the clustering real? Spatial statistics</h2>
+    <p class="ig-note">Average nearest neighbour (Clark–Evans R) per class, in WGS 84 / UTM 49N with the convex hull of each class as study area. R below 1 with a negative z-score means points are closer together than under complete spatial randomness.</p>
+    <div class="ig-table-wrap">
+      <table class="ig-table compact" id="nni-table" data-source="nni" data-row-key="class">
+        <thead><tr><th data-field="class">Class</th><th class="num" data-field="n">n</th><th class="num" data-field="observed_m">Observed mean NN distance (m)</th><th class="num" data-field="expected_m">Expected under randomness (m)</th><th class="num" data-field="R">Clark–Evans R</th><th class="num" data-field="z">z-score</th><th data-field="pattern">Pattern</th></tr></thead>
+        <tbody data-draw="nni"></tbody>
+      </table>
+    </div>
+    <h3 class="ig-sub-h">Where the hot spots are: local Getis–Ord Gi*</h3>
+    <p class="ig-text"><b data-draw="hot" data-source="hotspot" data-field="gi_cells" data-row="0" class="dash-skeleton">—</b> cells of 500 m are statistically significant hot spots (999 conditional permutations, binary queen contiguity, false discovery rate 5%). Together they cover <span data-draw="hot" data-source="hotspot" data-field="gi_km2" data-row="0" class="dash-skeleton">—</span> and hold <b data-draw="hot" data-source="hotspot" data-field="gi_points" data-row="0" class="dash-skeleton">—</b> waste points (<span data-draw="hot" data-source="hotspot" data-field="gi_pct" data-row="0" class="dash-skeleton">—</span>). Turn on the Gi* layer on the map to see them.</p>
+    <p class="ig-note">Sensitivity to the study area. The number of hot cells depends on how far the grid extends beyond the points, so the test was run three ways. Every hot cell of the main run stays hot in the other two, so the core hot spots are robust; only the fringe changes. The Guideline (Section 11.2) reported 163 hot cells holding 41.9% of points from a run whose study area was not recorded; that result falls within this range.</p>
+    <div class="ig-table-wrap">
+      <table class="ig-table compact" id="gisens-table" data-source="gisens" data-row-key="study_area">
+        <thead><tr><th data-field="study_area">Study area</th><th class="num" data-field="area_km2">Area (km²)</th><th class="num" data-field="hot_cells">Hot cells</th><th class="num" data-field="points_pct">Points in hot cells</th><th class="num" data-field="overlap_with_main_pct">Main-run hot cells still hot</th></tr></thead>
+        <tbody data-draw="gisens"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="ig-two">
+    <section id="hotspot-section" class="ig-card">
+      <h2 class="ig-h2">How concentrated the waste points are</h2>
+      <p class="ig-text">The densest <b data-draw="hot" data-source="hotspot" data-field="top_cells" data-row="0" class="dash-skeleton">—</b> of the <span data-draw="hot" data-source="hotspot" data-field="cells" data-row="0" class="dash-skeleton">—</span> occupied 500 m cells hold <b data-draw="hot" data-source="hotspot" data-field="top_share_pct" data-row="0" class="dash-skeleton">—</b> of all points, with up to <span data-draw="hot" data-source="hotspot" data-field="max_n" data-row="0" class="dash-skeleton">—</span> in one cell.</p>
+      <p class="ig-note">Cumulative share of all waste points held by occupied cells, densest first. The dashed diagonal is an even spread.</p>
+      <div class="ig-chart" id="concentration" data-draw="concentration" data-source="cells500"></div>
+    </section>
+    <section id="coverage-section" class="ig-card">
+      <h2 class="ig-h2">Dumpsites within reach of formal collection</h2>
+      <p class="ig-note">Share of illegal dumpsites within each distance of the nearest municipal collection point. The gap beyond 500 m shows where new collection points or MRFs would extend coverage most.</p>
+      <div class="ig-chart" id="coverage" data-draw="coverage" data-source="coverage"></div>
+      <h3 class="ig-sub-h">Baseline for an impact comparison</h3>
+      <p class="ig-text"><b data-draw="catch" data-source="catchment" data-field="inside" data-row="0" class="dash-skeleton">—</b> dumpsites lie inside a 500 m catchment of a collection point and <b data-draw="catch" data-source="catchment" data-field="outside" data-row="0" class="dash-skeleton">—</b> outside it. If the project places new collection points in the gaps, a re-survey of the same sites can compare dumpsite persistence between the two groups.</p>
+    </section>
+  </div>
+
+  <section id="gap-section" class="ig-card">
+    <h2 class="ig-h2">How far each dumpsite is from formal collection</h2>
+    <p class="ig-note">Distance from each illegal dumpsite to its nearest municipal collection point, in 100 m bands. Bands beyond 500 m are candidate sites for new collection points. Read as a hypothesis to test by monitoring, not as a cause of dumping.</p>
+    <div class="ig-chart" id="gaphist" data-draw="gaphist" data-source="gaps"></div>
+  </section>
+
+  <div class="ig-two">
+    <section id="signals-section" class="ig-card">
+      <h2 class="ig-h2">Risk and value-chain signals</h2>
+      <p class="ig-note">Each signal is a share of the sites in its class, from attributes the pilot attached to each mapped point.</p>
+      <div class="ig-table-wrap">
+        <table class="ig-table compact" id="signals-table" data-source="signals" data-row-key="signal">
+          <thead><tr><th data-field="signal">Signal</th><th class="num" data-field="count">Sites</th><th class="num" data-field="base">Of</th><th class="num" data-field="pct">Share</th></tr></thead>
+          <tbody data-draw="signals"></tbody>
+        </table>
+      </div>
+    </section>
+    <section id="plastic-section" class="ig-card">
+      <h2 class="ig-h2">Share of plastic in junk-shop sales</h2>
+      <p class="ig-note">Junk shops by the share of plastic in what they sell. Shops in the lowest band are a target for higher-value plastic sorting.</p>
+      <div class="ig-chart" id="plastic" data-draw="plastic" data-source="plastic"></div>
+    </section>
+  </div>
+
+  <p class="ig-part">3 · What the site attributes tell us</p>
+
+  <section id="attr-intro" class="ig-card">
+    <h2 class="ig-h2">Reading the attributes behind each point</h2>
+    <p class="ig-text">Every mapped site carries the answers its field form recorded: size, bins, burning and leakage at collection points; size and distance to nature at dumpsites; and, for junk shops, workers, volumes by day, month and season, suppliers, buyers, plastic share and materials. The analyses below turn those fields into evidence for three uses, marked on each card.</p>
+    <p class="ig-note"><span class="ig-chip me">M&amp;E</span> indicators, baselines, targets and data quality · <span class="ig-chip km">KM</span> what the data and field notes teach, and where the form must change · <span class="ig-chip pm">Project management</span> whom to work with, where, and on what</p>
+  </section>
+
+  <div class="ig-two">
+    <section id="reach-section" class="ig-card">
+      <p class="ig-chips"><span class="ig-chip me">M&amp;E</span><span class="ig-chip pm">Project management</span></p>
+      <h2 class="ig-h2">Junk shops reach the informal waste workers PwP aims to serve</h2>
+      <p class="ig-text">Junk shops report <b data-draw="reach" data-source="js_target" data-field="iww_min" data-row="0" class="dash-skeleton">—</b>–<b data-draw="reach" data-source="js_target" data-field="iww_max" data-row="0" class="dash-skeleton">—</b> informal waste workers selling to them, against a PwP target of <span data-draw="reach" data-source="js_target" data-field="target" data-row="0" class="dash-skeleton">—</span> workers with higher income. At about <span data-draw="reach" data-source="js_target" data-field="per_shop" data-row="0" class="dash-skeleton">—</span> workers per shop, working through some <b data-draw="reach" data-source="js_target" data-field="shops_needed" data-row="0" class="dash-skeleton">—</b> shops would put the target within reach, and the shop list becomes the sampling frame for the income survey.</p>
+      <p class="ig-note">Range from the worker bands each shop reported (darker part: upper end of the range). Workers who sell to several shops are counted more than once, so these are upper limits on unique workers.</p>
+      <div class="ig-chart" id="reach-chart" data-draw="reach_chart" data-source="js_reach"></div>
+    </section>
+    <section id="volume-section" class="ig-card">
+      <p class="ig-chips"><span class="ig-chip me">M&amp;E</span><span class="ig-chip km">KM</span></p>
+      <h2 class="ig-h2">Throughput, seasonality and a consistency check</h2>
+      <p class="ig-text">The <span data-draw="vol" data-source="js_volume" data-field="known" data-row="0" class="dash-skeleton">—</span> junk shops with a monthly volume handle at least <b data-draw="vol" data-source="js_volume" data-field="tonnes_min" data-row="0" class="dash-skeleton">—</b> tonnes of recyclables a month; the upper end cannot be summed because <span data-draw="vol" data-source="js_volume" data-field="open_bands" data-row="0" class="dash-skeleton">—</span> shops chose an open band ("Above 10 tons"). <span data-draw="vol" data-source="js_volume" data-field="low_season_lower" data-row="0" class="dash-skeleton">—</span> shops report a lower band in the low season, and <span data-draw="vol" data-source="js_volume" data-field="good_day_higher" data-row="0" class="dash-skeleton">—</span> report more on a good day than a normal one, so monitoring should fix the season and reference day it asks about.</p>
+      <h3 class="ig-sub-h">Do the daily and monthly bands agree?</h3>
+      <p class="ig-note">A shop is flagged when its normal-day band, over 20 to 30 trading days, cannot reach its monthly band.</p>
+      <div class="ig-table-wrap">
+        <table class="ig-table compact" id="consistency-table" data-source="js_consistency" data-row-key="pattern">
+          <thead><tr><th data-field="pattern">Pattern</th><th class="num" data-field="n">Shops</th></tr></thead>
+          <tbody data-draw="consistency"></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <section id="segments-section" class="ig-card">
+    <p class="ig-chips"><span class="ig-chip pm">Project management</span><span class="ig-chip me">M&amp;E</span></p>
+    <h2 class="ig-h2">Which junk shops to work with, and on what</h2>
+    <p class="ig-note">Shops grouped by monthly volume (3 tonnes or more) and plastic share of sales (under 5%). The suggested support is illustrative; segment sizes can set activity targets and the comparison groups for monitoring change in plastic share.</p>
+    <div class="ig-table-wrap">
+      <table class="ig-table compact" id="segments-table" data-source="js_segments" data-row-key="segment">
+        <thead><tr><th data-field="segment">Segment</th><th class="num" data-field="shops">Shops</th><th class="num" data-field="low_value_plastic">Of which trade low-value plastic</th><th data-field="main_districts">Main districts</th><th data-field="action">Suggested project support</th></tr></thead>
+        <tbody data-draw="segments"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="ig-two">
+    <section id="chain-section" class="ig-card">
+      <p class="ig-chips"><span class="ig-chip pm">Project management</span><span class="ig-chip km">KM</span></p>
+      <h2 class="ig-h2">Where junk shops buy, and what they trade</h2>
+      <p class="ig-note">Share of the 237 junk shops naming each supplier or material; a shop can name several. Low-value plastic, the focus of PwP, is highlighted.</p>
+      <div class="ig-table-wrap">
+        <table class="ig-table compact" id="chain-table" data-source="js_chain" data-row-key="kind,item">
+          <thead><tr><th data-field="kind">Link</th><th data-field="item">Supplier or material</th><th class="num" data-field="n">Shops</th><th data-field="pct">Share</th></tr></thead>
+          <tbody data-draw="chain"></tbody>
+        </table>
+      </div>
+    </section>
+    <section id="matrix-section" class="ig-card">
+      <p class="ig-chips"><span class="ig-chip me">M&amp;E</span><span class="ig-chip pm">Project management</span></p>
+      <h2 class="ig-h2">Dumpsites by size and distance to water or nature</h2>
+      <p class="ig-note">Large dumpsites close to water, forest or other natural areas carry the most leakage to the environment; the outlined cell is the first group for clean-up and for sentinel monitoring.</p>
+      <div class="ig-table-wrap">
+        <table class="ig-table compact" id="matrix-table" data-source="ids_matrix" data-row-key="size">
+          <thead><tr><th data-field="size">Size</th><th class="num" data-field="d0_10">0–10 m</th><th class="num" data-field="d10_25">10–25 m</th><th class="num" data-field="d25_100">25–100 m</th><th class="num" data-field="d100">Over 100 m</th><th class="num" data-field="total">All</th></tr></thead>
+          <tbody data-draw="matrix"></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <section id="drivers-section" class="ig-card">
+    <p class="ig-chips"><span class="ig-chip me">M&amp;E</span><span class="ig-chip km">KM</span></p>
+    <h2 class="ig-h2">What goes with high leakage risk at collection points</h2>
+    <p class="ig-note">Share of collection points rated high leakage risk in each category of four recorded conditions, with a chi-square test of association for each. Conditions that are strongly associated can serve as simple screening indicators between full surveys; association is not cause.</p>
+    <div class="ig-table-wrap">
+      <table class="ig-table compact" id="drivers-table" data-source="mcp_drivers" data-row-key="factor,category">
+        <thead><tr><th data-field="factor">Condition</th><th data-field="category">Category</th><th class="num" data-field="sites">Sites</th><th data-field="pct_high">Rated high leakage risk</th></tr></thead>
+        <tbody data-draw="drivers"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="themes-section" class="ig-card">
+      <p class="ig-chips"><span class="ig-chip km">KM</span><span class="ig-chip me">M&amp;E</span></p>
+      <h2 class="ig-h2">Field notes turned into knowledge</h2>
+      <p class="ig-note">Enumerators' free-text notes were coded into themes. They add facts the form did not ask, such as burning at dumpsites, which only the notes record. Raw notes are not shown because some contain names or phone numbers.</p>
+      <div class="ig-table-wrap">
+        <table class="ig-table compact" id="themes-table" data-source="note_themes" data-row-key="key">
+          <thead><tr><th data-field="class">Class</th><th data-field="theme">Theme</th><th class="num" data-field="n">Sites</th><th class="num" data-field="notes">Sites with a note</th></tr></thead>
+          <tbody data-draw="themes"></tbody>
+        </table>
+      </div>
+    </section>
+
+  <section id="fields-section" class="ig-card">
+      <p class="ig-chips"><span class="ig-chip km">KM</span><span class="ig-chip me">M&amp;E</span></p>
+      <h2 class="ig-h2">How complete the form fields are</h2>
+      <p class="ig-note">Coded fields are almost always filled; what is missing is context. Street names are recorded for about half of sites, notes for few, and personal-data fields had to be removed. These point to the form changes in the learning layer below.</p>
+      <div class="ig-table-wrap">
+        <table class="ig-table compact" id="fields-table" data-source="field_summary" data-row-key="class">
+          <thead><tr><th data-field="class">Class</th><th class="num" data-field="records">Records</th><th class="num" data-field="coded_fields">Coded fields</th><th class="num" data-field="coded_fill_pct">Filled</th><th class="num" data-field="others_answers">"Others" answers</th><th class="num" data-field="note_pct">With a note</th><th class="num" data-field="street_pct">With a street name</th><th class="num" data-field="personal_fields_removed">Personal-data fields removed</th></tr></thead>
+          <tbody data-draw="fieldsum"></tbody>
+        </table>
+      </div>
+    </section>
+
+  <p class="ig-part" id="citylist">4 · The wider sector: the city's records</p>
+
+  <section class="ig-card">
+    <p class="ig-chips"><span class="ig-chip km">KM</span><span class="ig-chip pm">Project management</span></p>
+    <h2 class="ig-h2">Official records add to the picture of an informal sector</h2>
+    <p class="ig-text">Junk shops work largely outside formal records, so no single source shows the whole sector. The city's 2020 list of scrap-purchasing facilities, read together with the iGIS field layer and the COMPOSE research survey, gives a firmer picture of how large the sector is and where it works. That is the evidence the city and project partners need to recognise the sector and plan support for it.</p>
+  </section>
+
+  <section class="ig-kpis">
+    <div class="ig-card"><span class="ig-kpi-num">338</span><p class="ig-kpi-lbl">Scrap-purchasing facilities on the city's 2020 list</p></div>
+    <div class="ig-card"><span class="ig-kpi-num">49</span><p class="ig-kpi-lbl">Wards and communes with at least one listed facility</p></div>
+    <div class="ig-card"><span class="ig-kpi-num">237–338</span><p class="ig-kpi-lbl">Junk shops in Da Nang across three sources: iGIS (2022), COMPOSE (336, 2019–2020) and the city list (2020)</p></div>
+    <div class="ig-card"><span class="ig-kpi-num">+57</span><p class="ig-kpi-lbl">500 m cells where only the city list records a facility, 35% more than the cells mapped by iGIS</p></div>
+  </section>
+
+  <div class="ig-two">
+    <section class="ig-card">
+      <p class="ig-chips"><span class="ig-chip pm">Project management</span><span class="ig-chip me">M&amp;E</span></p>
+      <h2 class="ig-h2">Listed and mapped facilities by district</h2>
+      <p class="ig-controls"><span><span class="ig-sw sq" style="background:#414253"></span> City list, 2020</span><span><span class="ig-sw sq" style="background:#51B8DE"></span> COMPOSE, 2019–2020</span><span><span class="ig-sw sq" style="background:#FF5F4A"></span> iGIS junk shops, 2022</span></p>
+      <div class="ig-table-wrap"><table class="ig-table compact"><thead><tr><th>District</th><th>Facilities</th><th class="num">iGIS − list</th></tr></thead><tbody><tr><td>Hai Chau</td><td><div class="ig-pair"><div class="ig-barcell"><div class="ig-bar"><span style="width:40%;background:#414253"></span></div><span>27</span></div><div class="ig-barcell"><div class="ig-bar"><span style="width:43%;background:#51B8DE"></span></div><span>29</span></div><div class="ig-barcell"><div class="ig-bar"><span style="width:18%;background:#FF5F4A"></span></div><span>12</span></div></div></td><td class="num">-15</td></tr><tr><td>Thanh Khe</td><td><div class="ig-pair"><div class="ig-barcell"><div class="ig-bar"><span style="width:68%;background:#414253"></span></div><span>46</span></div><div class="ig-barcell"><div class="ig-bar"><span style="width:68%;background:#51B8DE"></span></div><span>46</span></div><div class="ig-barcell"><div class="ig-bar"><span style="width:29%;background:#FF5F4A"></span></div><span>20</span></div></div></td><td class="num">-26</td></tr><tr><td>Son Tra</td><td><div class="ig-pair"><div class="ig-barcell"><div class="ig-bar"><span style="width:87%;background:#414253"></span></div><span>59</span></div><div class="ig-barcell"><div class="ig-bar"><span style="width:87%;background:#51B8DE"></span></div><span>59</span></div><div class="ig-barcell"><div class="ig-bar"><span style="width:47%;background:#FF5F4A"></span></div><span>32</span></div></div></td><td class="num">-27</td></tr><tr><td>Ngu Hanh Son</td><td><div class="ig-pair"><div class="ig-barcell"><div class="ig-bar"><span style="width:51%;background:#414253"></span></div><span>35</span></div><div class="ig-barcell"><div class="ig-bar"><span style="width:51%;background:#51B8DE"></span></div><span>35</span></div><div class="ig-barcell"><div class="ig-bar"><span style="width:54%;background:#FF5F4A"></span></div><span>37</span></div></div></td><td class="num">+2</td></tr><tr><td>Lien Chieu</td><td><div class="ig-pair"><div class="ig-barcell"><div class="ig-bar"><span style="width:66%;background:#414253"></span></div><span>45</span></div><div class="ig-barcell"><div class="ig-bar"><span style="width:76%;background:#51B8DE"></span></div><span>52</span></div><div class="ig-barcell"><div class="ig-bar"><span style="width:65%;background:#FF5F4A"></span></div><span>44</span></div></div></td><td class="num">-1</td></tr><tr><td>Cam Le</td><td><div class="ig-pair"><div class="ig-barcell"><div class="ig-bar"><span style="width:85%;background:#414253"></span></div><span>58</span></div><div class="ig-barcell"><div class="ig-bar"><span style="width:85%;background:#51B8DE"></span></div><span>58</span></div><div class="ig-barcell"><div class="ig-bar"><span style="width:78%;background:#FF5F4A"></span></div><span>53</span></div></div></td><td class="num">-5</td></tr><tr><td>Hoa Vang</td><td><div class="ig-pair"><div class="ig-barcell"><div class="ig-bar"><span style="width:100%;background:#414253"></span></div><span>68</span></div><div class="ig-barcell"><div class="ig-bar"><span style="width:84%;background:#51B8DE"></span></div><span>57</span></div><div class="ig-barcell"><div class="ig-bar"><span style="width:57%;background:#FF5F4A"></span></div><span>39</span></div></div></td><td class="num">-29</td></tr></tbody></table></div>
+      <p class="ig-text">The city list and the COMPOSE survey give the same count in 4 districts (Thanh Khe, Son Tra, Ngu Hanh Son, Cam Le) and differ by at most 11 elsewhere, so the two 2020 sources describe much the same set of businesses. iGIS mapped 15 to 29 fewer junk shops in 2022 in Hai Chau, Thanh Khe, Son Tra and Hoa Vang. That points to shops the field mapping did not reach or to shops that closed between 2020 and 2022, and both are worth a field check.</p>
+    </section>
+    <section class="ig-card">
+      <p class="ig-chips"><span class="ig-chip pm">Project management</span><span class="ig-chip km">KM</span></p>
+      <h2 class="ig-h2">Wards and communes with the most listed facilities</h2>
+      <div class="ig-table-wrap"><table class="ig-table compact"><thead><tr><th>Ward or commune</th><th>District</th><th class="num">Listed</th><th class="num">With coordinates</th></tr></thead><tbody><tr><td>Thọ Quang</td><td>Son Tra</td><td class="num">15</td><td class="num">0</td></tr><tr><td>Hòa Xuân</td><td>Cam Le</td><td class="num">14</td><td class="num">0</td></tr><tr><td>Hòa Hiệp Nam</td><td>Lien Chieu</td><td class="num">13</td><td class="num">3</td></tr><tr><td>Hòa Minh</td><td>Lien Chieu</td><td class="num">13</td><td class="num">0</td></tr><tr><td>An Hải Bắc</td><td>Son Tra</td><td class="num">13</td><td class="num">8</td></tr><tr><td>Hòa Liên</td><td>Hoa Vang</td><td class="num">12</td><td class="num">12</td></tr><tr><td>Hòa An</td><td>Cam Le</td><td class="num">12</td><td class="num">3</td></tr><tr><td>Thanh Khê Tây</td><td>Thanh Khe</td><td class="num">12</td><td class="num">5</td></tr><tr><td>Hòa Sơn</td><td>Hoa Vang</td><td class="num">11</td><td class="num">11</td></tr><tr><td>Hòa Hải</td><td>Ngu Hanh Son</td><td class="num">11</td><td class="num">2</td></tr></tbody></table></div>
+      <p class="ig-note">Ward and commune names as recorded in the city list (2020). Facility names and addresses are not published.</p>
+    </section>
+  </div>
+
+  <section class="ig-card" id="citylist-map-section">
+    <p class="ig-chips"><span class="ig-chip pm">Project management</span><span class="ig-chip me">M&amp;E</span></p>
+    <h2 class="ig-h2">One footprint from two records</h2>
+    <p class="ig-note">500 m cells holding an iGIS junk shop or a city-list facility with coordinates. Only 122 of the 338 listed facilities have coordinates, and 65 of those are in Hoa Vang, so the city list's share of the map is smaller than its share of the sector.</p>
+    <p class="ig-controls"><span><span class="ig-sw sq" style="background:#3BC466"></span> Mapped by iGIS and listed by the city</span><span><span class="ig-sw sq" style="background:#FF5F4A"></span> Mapped by iGIS only</span><span><span class="ig-sw sq" style="background:#414253"></span> Listed by the city only</span></p>
+    <div class="ig-chart ig-map" id="citylist-map"></div>
+  </section>
+
+  <div class="ig-two">
+    <section class="ig-card">
+      <p class="ig-chips"><span class="ig-chip me">M&amp;E</span><span class="ig-chip pm">Project management</span></p>
+      <h2 class="ig-h2">Bringing the two records together</h2>
+      <p class="ig-note">For each listed facility with coordinates: distance to the nearest business mapped by iGIS.</p>
+      <div class="ig-table-wrap"><table class="ig-table compact"><thead><tr><th>Distance</th><th class="num">Facilities</th><th></th></tr></thead><tbody><tr><td>Within 50 m</td><td class="num">24</td><td><div class="ig-barcell"><div class="ig-bar"><span style="width:19.7%;background:#51B8DE"></span></div><span>19.7%</span></div></td></tr><tr><td>Within 100 m</td><td class="num">35</td><td><div class="ig-barcell"><div class="ig-bar"><span style="width:28.7%;background:#51B8DE"></span></div><span>28.7%</span></div></td></tr><tr><td>Within 250 m</td><td class="num">60</td><td><div class="ig-barcell"><div class="ig-bar"><span style="width:49.2%;background:#51B8DE"></span></div><span>49.2%</span></div></td></tr><tr><td>Within 500 m</td><td class="num">86</td><td><div class="ig-barcell"><div class="ig-bar"><span style="width:70.5%;background:#51B8DE"></span></div><span>70.5%</span></div></td></tr><tr><td>More than 500 m</td><td class="num">36</td><td><div class="ig-barcell"><div class="ig-bar"><span style="width:29.5%;background:#51B8DE"></span></div><span>29.5%</span></div></td></tr></tbody></table></div>
+      <p class="ig-text">95.1% of the coordinates fall in the district the facility is listed under, but only 28.7% have an iGIS-mapped business within 100 m (median 253 m). Merging the two records into one register therefore needs a field visit for each facility, and 216 listed facilities still need a location.</p>
+    </section>
+    <section class="ig-card">
+      <p class="ig-chips"><span class="ig-chip me">M&amp;E</span><span class="ig-chip km">KM</span><span class="ig-chip pm">Project management</span></p>
+      <h2 class="ig-h2">How the records are used</h2>
+      <ul class="ig-list">
+        <li><b>M&amp;E.</b> Report the size of the sector as a range from three sources (237–338 businesses) rather than one figure, and track the share of listed facilities that have been located and verified.</li>
+        <li><b>Project management.</b> Visit the 57 "listed only" cells and the four districts with the largest gaps first; the wards above show where listed facilities cluster.</li>
+        <li><b>Knowledge management.</b> Keep official and field records in one register with a shared definition of a facility, so that each new survey adds to what the sector already knows about itself.</li>
+      </ul>
+    </section>
+  </div>
+
+  <p class="ig-part">5 · Data quality and learning</p>
+
+  <section id="dq-section" class="ig-card">
+    <h2 class="ig-h2">Data-quality checks before the data enter reporting</h2>
+    <p class="ig-note">Checks run on the shared tables each time the page loads, following the Guideline's quality-assurance stage: no record enters the master dataset, or a report, until it passes.</p>
+    <div class="ig-table-wrap">
+      <table class="ig-table compact" id="dq-table" data-source="dq" data-row-key="check">
+        <thead><tr><th data-field="check">Check</th><th class="num" data-field="value">Result</th><th data-field="detail">What it means</th><th data-field="status">Status</th></tr></thead>
+        <tbody data-draw="dq"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="lessons-section" class="ig-card">
+    <h2 class="ig-h2">Learning layer: lessons linked to the records they concern</h2>
+    <p class="ig-note">A prototype of the knowledge layer that iGIS-KM adds. Each lesson from the pilot is stored with its source and the design response, and is linked to the records in this dataset that it concerns, so a lesson and its evidence can be read together and the lesson stays with the data after staff move on.</p>
+    <div class="ig-table-wrap">
+      <table class="ig-table compact" id="lessons-table" data-source="lessons_linked" data-row-key="id">
+        <thead><tr><th data-field="id">ID</th><th data-field="stage">Stage</th><th data-field="lesson">Lesson</th><th data-field="response">Design response</th><th data-field="linked">Linked records</th><th data-field="source">Source</th></tr></thead>
+        <tbody data-draw="lessons"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="uses-section" class="ig-card">
+    <h2 class="ig-h2">How the evidence was used</h2>
+    <p class="ig-note">From mapping to decisions and sharing, as recorded in project documents.</p>
+    <ol class="ig-uses" id="uses-list" data-source="uses" data-draw="uses"></ol>
+  </section>
+
+  <section id="limits-section" class="ig-card">
+    <h2 class="ig-h2">Limitations to keep in mind</h2>
+    <ul class="ig-list">
+      <li>Cross-sectional: one validated inventory, so the page shows where problems are, not whether they changed. Change needs a re-survey of the same sites.</li>
+      <li>Leakage risk and burning are field ratings recorded on a standard form, not measurements.</li>
+      <li>Distances are straight-line. Travel along roads is longer, so the service gap is, if anything, understated.</li>
+      <li>Results depend on the units used: 500 m cells, 2024 district boundaries and the extent of the study area (see the Gi* sensitivity table).</li>
+      <li>The aggregator tier is almost unmapped (one aggregator), so value-chain flows cannot yet be analysed.</li>
+      <li>Private businesses are aggregated to 500 m cells to protect them; analysis at finer scale is reserved for authorised staff.</li>
+      <li>Districts are as they stood in 2024, before Vietnam's 2025 administrative reorganisation.</li>
+    </ul>
+  </section>
+
+  <details class="ig-details" id="method">
+    <summary>Method, data rules, sources and citation</summary>
+    <ul>
+      <li>Data: waste-point inventory compiled from project and partner sources for the iGIS pilot, PwP project; 986 features in 6 classes, WGS 84. Mapped in 2022 with handheld GPS and field forms; validated and consolidated in 2023; managed and analysed in QGIS and ArcGIS.</li>
+      <li>Data rules (iGIS Guideline, November 2024, Table 10.1): owner names and phone numbers are removed; private businesses are shown only as counts per 500 m cell (WGS 84 / UTM zone 49N); dumpsites and public collection sites are shown as points.</li>
+      <li>Grid: 500 m cells anchored at the minimum easting and northing of all 986 points. The Guideline reports 437 occupied cells; this grid gives 438 because of how points on a cell edge are assigned. The densest-10% share and the maximum per cell are the same.</li>
+      <li>Spatial statistics: the pilot's analyses were run in QGIS and ArcGIS (Guideline Section 11). For this page they were reproduced in Python (esda/libpysal, seed 12345) so that every figure can be checked: Clark–Evans R matches Guideline Table 11.2, and the scripts are published with this site (see <a href="about.html#code">Methods</a>).</li>
+      <li>Distances are great-circle distances between WGS 84 coordinates; they match the Guideline's UTM-based figures to the metre at this scale. Areas are computed from the district polygons.</li>
+      <li>District boundaries: open dvhcvn administrative dataset, simplified. Points on a coastline are assigned to the nearest district.</li>
+    </ul>
+    <p class="ig-cite">Cite as: Le, Q. N. (2026). iGIS pilot: PwP waste-point evidence base, Da Nang, Vietnam [interactive dashboard]. Data: iGIS pilot, PwP project (2022–2024).</p>
+  </details>
+</div>
+</main>
+<footer class="site-foot"><div class="site-foot-in">
+  <div><b>iGIS-KM · Integrated GIS into Knowledge Management</b><br>Where programmes work, what they achieve and what they learn, in one evidence base. Quang Ngoc Le, PhD.</div>
+  <div><b>Data</b><br>Primary data from the PwP project in Da Nang and from field collaborators in Nha Trang; secondary data cited where used. Names, phone numbers and the exact locations of private businesses are not published.</div>
+  <div><b>Contact</b><br>ngocquangvhdl@gmail.com<br><a href="https://www.linkedin.com/in/drquang-le/" rel="noopener">LinkedIn: drquang-le</a></div>
+</div></footer>
+<script src="../assets/js/d3.min.js"></script>
+<script src="../assets/js/runtime.js"></script>
+<script src="../assets/js/ig-calcs.js"></script>
+<script src="../assets/js/ig-draw.js"></script>
+<script src="../assets/js/ig-attr-calcs.js"></script>
+<script src="../assets/js/ig-attr-draw.js"></script>
+<script src="../assets/js/maps.js"></script>
+<script>
+(async () => {
+  const [dist, d] = await Promise.all([IGMap.json('../data/dn_districts.geojson'), IGMap.json('../data/dn_triangulation.json')]);
+  const name = { 'Both sources': 'Mapped by iGIS and listed by the city', 'iGIS only': 'Mapped by iGIS only', 'City list only': 'Listed by the city only' };
+  const col = { 'Both sources': '#3BC466', 'iGIS only': '#FF5F4A', 'City list only': '#414253' };
+  const draw = () => IGMap.draw(document.getElementById('citylist-map'), {
+    polys: dist, labelProp: 'district', cells: d.cells, fill: (c) => col[c.status], label: 'City-list facilities and iGIS junk shops per 500 m cell, Da Nang',
+    tipLines: (c) => [name[c.status], 'iGIS junk shops: ' + c.igis, 'Listed facilities with coordinates: ' + c.city_list],
+    polyTip: (f) => { const r = d.by_district.find((x) => x.district === f.properties.district); return r ? [r.district, 'City list: ' + r.city_list, 'iGIS: ' + r.igis] : [f.properties.district]; },
+  });
+  draw(); IGMap.onResize(draw);
+})();
+</script>
+</body>
+</html>
