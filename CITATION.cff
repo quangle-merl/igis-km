@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this repository, its data or its dashboards, please cite it as below."
+title: "iGIS-KM: Integrated GIS into Knowledge Management"
+type: software
+authors:
+  - family-names: "Le"
+    given-names: "Quang Ngoc"
+    orcid: "https://orcid.org/0000-0001-6677-1885"
+url: "https://igis-km.drquang-le.workers.dev"
+license: MIT
+keywords:
+  - knowledge management
+  - GIS
+  - monitoring and evaluation
+  - nonprofit organizations
+  - informal waste sector
+  - Vietnam
+references:
+  - type: article
+    title: "Knowledge management model for nonprofit sector in Thailand"
+    authors:
+      - family-names: "Le"
+        given-names: "Quang Ngoc"
+      - family-names: "Tuamsuk"
+        given-names: "Kulthida"
+    journal: "Information Development"
+    volume: 41
+    issue: 1
+    start: 187
+    end: 198
+    year: 2025
+    doi: "10.1177/02666669231192855"
