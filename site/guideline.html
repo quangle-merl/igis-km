@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iGIS Guideline · iGIS-KM: Integrated GIS into Knowledge Management</title>
+<meta name="description" content="The iGIS Guideline (November 2024): the standard for integrating GIS into monitoring, evaluation, research and learning, written from the iGIS pilot.">
+<meta name="author" content="Quang Ngoc Le">
+<meta property="og:type" content="website">
+<meta property="og:title" content="iGIS Guideline · iGIS-KM: Integrated GIS into Knowledge Management">
+<meta property="og:description" content="The iGIS Guideline (November 2024): the standard for integrating GIS into monitoring, evaluation, research and learning, written from the iGIS pilot.">
+<meta property="og:image" content="assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/ig.css">
+<link rel="stylesheet" href="assets/css/theme.css">
+</head>
+<body>
+<header class="site-bar"><div class="site-bar-in">
+  <a class="site-mark" href="index.html">iGIS-KM <span>· Integrated GIS into Knowledge Management</span></a>
+  <nav class="site-nav" aria-label="Site"><a href="index.html">Home</a><a href="danang/index.html">Da Nang</a><a href="nhatrang.html">Nha Trang</a><a href="cities.html">Vietnamese cities</a><a href="guideline.html" aria-current="page">Guideline</a><a href="publications.html">Publications</a><a href="about.html">About</a></nav>
+</div></header>
+<main class="site-main"><div class="ig">
+<section class="hero">
+  <p class="hero-kicker">Technical guideline · November 2024</p>
+  <h1>iGIS Guideline: integrating GIS into monitoring, evaluation, research and learning</h1>
+  <p class="hero-lede">The operational standard written from the iGIS pilot. It sets out how spatially referenced indicators are defined, captured, quality-assured, stored, analysed and shared, so that location becomes an attribute of results data rather than a separate mapping product.</p>
+  <div class="hero-stats">
+    <div><b>12</b><span>sections, from purpose to scaling</span></div>
+    <div><b>7</b><span>annexes with templates and checklists</span></div>
+    <div><b>6 + 1</b><span>lifecycle stages and a learning loop</span></div>
+    <div><b>986</b><span>waste points in the worked case study</span></div>
+  </div>
+</section>
+
+<p class="ig-part">Why it was written</p>
+<div class="ig-two">
+  <section class="ig-card"><h2 class="ig-h2">The problem</h2>
+    <p class="ig-text">M&amp;E measures change over time; GIS shows where results occur. Without a deliberate design the two stay parallel: coordinates are collected but never joined to indicator records, and maps are made for communication but not used for analysis.</p>
+    <p class="ig-text">The pilot found three binding constraints: limited GIS skills among M&amp;E staff, budgets too thin to fund standalone mapping, and weak demand for spatial evidence from programme teams. The guideline answers each with minimum standards, open-source tools and decision-oriented uses.</p></section>
+  <section class="ig-card"><h2 class="ig-h2">Five guiding principles</h2>
+    <ol class="ig-list">
+      <li><b>Fitness for purpose:</b> georeference only where location changes a decision, a measurement or an inference.</li>
+      <li><b>One indicator, one layer, one schema.</b></li>
+      <li><b>Integration, not duplication:</b> location is captured inside routine M&amp;E forms.</li>
+      <li><b>Reproducibility:</b> every map or figure can be rebuilt from versioned data.</li>
+      <li><b>Do no spatial harm:</b> exact locations of people and private businesses are protected by default.</li>
+    </ol></section>
+</div>
+
+<p class="ig-part">The iGIS data lifecycle</p>
+<section class="ig-card">
+  <ol class="lifecycle">
+    <li><b>Define</b><span>Spatial indicators, unit of observation and layer schema.</span></li>
+    <li><b>Capture</b><span>Kobo geopoints, traces and shapes inside routine forms; accuracy logged.</span></li>
+    <li><b>Validate</b><span>Geometry, coordinate system, topology, logical and logframe checks.</span></li>
+    <li class="key"><b>Integrate and store</b><span>Each feature joined to its M&amp;E record by a unique ID; GeoPackage master dataset. Only records that pass validation enter.</span></li>
+    <li><b>Analyse</b><span>Proximity, clustering, hot spots and change detection.</span></li>
+    <li><b>Use and disseminate</b><span>Maps, dashboards, decisions, donor and learning products.</span></li>
+  </ol>
+  <p class="loopnote">Learning loop: what the analysis shows is used to revise targets and sampling for the next round.</p>
+</section>
+
+<p class="ig-part">What the standard requires</p>
+<div class="ig-three">
+  <section class="ig-card"><h2 class="ig-h2">Standards and field capture</h2>
+    <ul class="ig-list">
+      <li>WGS 84 for capture and exchange; UTM zone 49N for distance, area and density.</li>
+      <li>GeoPackage master files, a unique ID on every record, controlled vocabularies and ISO 19115-aligned metadata.</li>
+      <li>Coordinates captured in KoboToolbox, ODK or TaroWorks, with a device accuracy target of 10 m or better.</li>
+      <li>Trained enumerators and a random 5–10% spot check of each enumerator's points.</li>
+    </ul></section>
+  <section class="ig-card"><h2 class="ig-h2">Three-tier quality assurance</h2>
+    <ul class="ig-list">
+      <li>Automated geometry, duplicate and schema checks.</li>
+      <li>Visual review against imagery.</li>
+      <li>Reconciliation with reported indicator values, flagging variances above 5%.</li>
+      <li>In the pilot data, these checks would have caught 18 duplicate coordinate pairs and 158 records with owners' contact details before sharing.</li>
+    </ul></section>
+  <section class="ig-card"><h2 class="ig-h2">Privacy and responsible data</h2>
+    <ul class="ig-list">
+      <li>Four data classes: public, internal, restricted and confidential.</li>
+      <li>Names and phone numbers kept in a separate key table, apart from the spatial layer.</li>
+      <li>Private businesses shared only as counts per commune or 500 m grid cell; cells with fewer than 5 features suppressed.</li>
+      <li>Masking, coarsened coordinates and photo location removal for anything shared outside the team.</li>
+    </ul></section>
+</div>
+
+<p class="ig-part">Contents</p>
+<section class="ig-card">
+  <ol class="toc">
+    <li>Purpose, scope and intended users</li>
+    <li>Conceptual framework: from GIS to iGIS</li>
+    <li>GIS applications across the MERL cycle</li>
+    <li>Institutional and technical requirements</li>
+    <li>Spatial data standards</li>
+    <li>Geospatial data collection protocol</li>
+    <li>Spatial data quality assurance and review protocol</li>
+    <li>Spatial analysis methods for MERL</li>
+    <li>Cartographic visualisation, dashboards and dissemination</li>
+    <li>Geospatial data governance, privacy and responsible data</li>
+    <li>Case study: PwP waste-point mapping in Da Nang</li>
+    <li>Implementation roadmap and scaling</li>
+  </ol>
+  <p class="ig-text" style="margin-top:12px">Annexes: minimum requirements for an iGIS-enabled project; indicator standard; geodata review checklist; data dictionary; software comparison and cost items; model terms of reference for a GIS specialist in MERL; references.</p>
+</section>
+
+<p class="ig-note">The guideline was prepared in November 2024 as the internal standard of the iGIS pilot (project and technical lead: Quang Ngoc Le). It is not yet an openly released toolkit; an open version is planned as part of iGIS-KM. The full guideline is available on request: <a href="mailto:ngocquangvhdl@gmail.com">ngocquangvhdl@gmail.com</a>.</p>
+
+</div></main>
+<footer class="site-foot"><div class="site-foot-in">
+  <div><b>iGIS-KM · Integrated GIS into Knowledge Management</b><br>Where programmes work, what they achieve and what they learn, in one evidence base. Quang Ngoc Le, PhD.</div>
+  <div><b>Data</b><br>Primary data from the PwP project in Da Nang and from field collaborators in Nha Trang; secondary data cited where used. Names, phone numbers and the exact locations of private businesses are not published.</div>
+  <div><b>Contact</b><br>ngocquangvhdl@gmail.com<br><a href="https://www.linkedin.com/in/drquang-le/" rel="noopener">LinkedIn: drquang-le</a></div>
+</div></footer>
+</body>
+</html>
