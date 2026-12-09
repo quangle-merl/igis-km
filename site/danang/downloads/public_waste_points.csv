@@ -1,0 +1,738 @@
+﻿id,class,lon,lat,district,size,bins,burning,leakage,near_homes,near_nature,note_themes,cell
+MCP-001,Municipal collection point,108.21794,16.01608,Cam Le,Above 50 m2,01-05,Yes,High,Above 30 m,,Collectors or cleaners present,33-17
+MCP-002,Municipal collection point,108.23122,16.02029,Cam Le,Above 50 m2,05-07,Yes,High,Above 30 m,,No burning reported,36-18
+MCP-003,Municipal collection point,108.2349,16.01788,Cam Le,Above 50 m2,05-07,Yes,Low,Above 30 m,,No burning reported,37-18
+MCP-004,Municipal collection point,108.21373,16.00851,Hoa Vang,30-50 m2,01-05,No,High,Above 30 m,,High waste density or leakage noted,32-16
+MCP-005,Municipal collection point,108.21359,16.00855,Hoa Vang,30-50 m2,01-05,Yes,Low,Above 30 m,,No burning reported,32-16
+MCP-006,Municipal collection point,108.21809,16.00654,Cam Le,Above 50 m2,Above 15,Yes,High,Above 30 m,,No burning reported,33-15
+MCP-007,Municipal collection point,108.2086,16.0191,Cam Le,10-20 m2,01-05,Yes,High,Above 30 m,,Other note,31-18
+MCP-008,Municipal collection point,108.20699,16.01181,Cam Le,Above 50 m2,01-05,Yes,High,20-30 m,,Other note,31-17
+MCP-009,Municipal collection point,108.2117,16.02972,Cam Le,10-20 m2,01-05,No,High,Below 10 m,,"Next to a market, apartment block or school",32-20
+MCP-010,Municipal collection point,108.21202,16.03168,Cam Le,20-30 m2,07-10,Yes,High,Below 10 m,,Burning reported,32-21
+MCP-011,Municipal collection point,108.20609,16.01159,Cam Le,10-20 m2,01-05,Yes,Low,Below 10 m,,Other note,30-16
+MCP-012,Municipal collection point,108.20295,16.02091,Cam Le,10-20 m2,01-05,Yes,Low,Above 30 m,,Next to a construction site or factory,30-19
+MCP-013,Municipal collection point,108.20267,16.02145,Cam Le,10-20 m2,01-05,Yes,Low,Above 30 m,,Other note,30-19
+MCP-014,Municipal collection point,108.2101,16.02191,Cam Le,10-20 m2,01-05,Yes,High,Below 10 m,,Other note,31-19
+MCP-015,Municipal collection point,108.20628,16.02229,Cam Le,10-20 m2,01-05,Yes,High,Below 10 m,,"Next to a market, apartment block or school",30-19
+MCP-016,Municipal collection point,108.21188,16.01821,Cam Le,Above 50 m2,01-05,Yes,High,Above 30 m,,Other note,32-18
+MCP-017,Municipal collection point,108.19751,16.00672,Cam Le,10-20 m2,01-05,No,High,Below 10 m,,"Next to a market, apartment block or school",29-15
+MCP-018,Municipal collection point,108.19624,16.00782,Cam Le,10-20 m2,01-05,No,High,20-30 m,,,28-16
+MCP-019,Municipal collection point,108.19585,16.00736,Cam Le,10-20 m2,01-05,Yes,High,10-20 m,,High waste density or leakage noted,28-16
+MCP-020,Municipal collection point,108.1964,16.007,Cam Le,10-20 m2,01-05,Yes,High,10-20 m,,"Next to a market, apartment block or school;Next to a construction site or factory",28-16
+MCP-021,Municipal collection point,108.19754,16.00592,Cam Le,10-20 m2,01-05,Yes,High,10-20 m,,"Next to a market, apartment block or school;Next to a construction site or factory",29-15
+MCP-022,Municipal collection point,108.19616,16.00327,Cam Le,20-30 m2,10-15,Yes,High,Above 30 m,,High waste density or leakage noted,28-15
+MCP-023,Municipal collection point,108.20442,16.00992,Cam Le,20-30 m2,01-05,Yes,Medium,Below 10 m,,,30-16
+MCP-024,Municipal collection point,108.20169,16.01564,Cam Le,10-20 m2,01-05,Yes,High,Below 10 m,,,29-17
+MCP-025,Municipal collection point,108.20213,16.01596,Cam Le,10-20 m2,01-05,Yes,High,Below 10 m,,,30-17
+MCP-026,Municipal collection point,108.18393,16.01005,Cam Le,20-30 m2,01-05,Yes,High,10-20 m,,,26-16
+MCP-027,Municipal collection point,108.185,16.00889,Cam Le,Above 50 m2,10-15,Yes,High,10-20 m,,,26-16
+MCP-028,Municipal collection point,108.17494,16.00578,Cam Le,10-20 m2,01-05,Yes,High,Below 10 m,,,24-15
+MCP-029,Municipal collection point,108.18763,16.00328,Cam Le,10-20 m2,01-05,Yes,High,Above 30 m,,,26-15
+MCP-030,Municipal collection point,108.164,16.00939,Cam Le,10-20 m2,01-05,No,High,Below 10 m,,,21-16
+MCP-031,Municipal collection point,108.16412,16.00697,Cam Le,10-20 m2,01-05,No,High,Below 10 m,,,21-16
+MCP-032,Municipal collection point,108.18804,16.00024,Cam Le,10-20 m2,01-05,Yes,High,Above 30 m,,,26-14
+MCP-033,Municipal collection point,108.17937,16.03133,Cam Le,10-20 m2,01-05,Yes,High,Below 10 m,,,25-21
+MCP-034,Municipal collection point,108.16585,16.0496,Lien Chieu,Above 50 m2,07-10,Yes,High,Above 30 m,,,22-25
+MCP-035,Municipal collection point,108.18394,16.03219,Cam Le,20-30 m2,10-15,No,High,20-30 m,,"Next to a market, apartment block or school",26-21
+MCP-036,Municipal collection point,108.17559,16.0448,Cam Le,10-20 m2,01-05,No,High,Below 10 m,,"Next to a market, apartment block or school",24-24
+MCP-037,Municipal collection point,108.1751,16.04476,Cam Le,10-20 m2,01-05,No,High,Below 10 m,,Other note,24-24
+MCP-038,Municipal collection point,108.17363,16.05315,Cam Le,20-30 m2,10-15,No,High,10-20 m,,Collectors or cleaners present,24-26
+MCP-039,Municipal collection point,108.23364,16.04982,Ngu Hanh Son,10-20 m2,01-05,No,Low,10-20 m,,,36-25
+MCP-040,Municipal collection point,108.24832,16.02573,Ngu Hanh Son,10-20 m2,01-05,Yes,High,Above 30 m,,"Next to a market, apartment block or school",39-20
+MCP-041,Municipal collection point,108.24804,16.02562,Ngu Hanh Son,10-20 m2,01-05,Yes,High,Above 30 m,,,39-19
+MCP-042,Municipal collection point,108.23602,16.04732,Ngu Hanh Son,20-30 m2,07-10,Yes,High,10-20 m,,Collectors or cleaners present,37-24
+MCP-043,Municipal collection point,108.24524,16.01963,Ngu Hanh Son,Above 50 m2,05-07,Yes,High,Above 30 m,,Burning reported,39-18
+MCP-044,Municipal collection point,108.2375,16.04327,Ngu Hanh Son,20-30 m2,Above 15,Yes,High,20-30 m,,Collectors or cleaners present,37-23
+MCP-045,Municipal collection point,108.25012,16.01831,Ngu Hanh Son,Above 50 m2,Above 15,Yes,High,Above 30 m,,,40-18
+MCP-046,Municipal collection point,108.24735,16.03024,Ngu Hanh Son,10-20 m2,01-05,Yes,High,10-20 m,,,39-21
+MCP-047,Municipal collection point,108.24592,16.03299,Ngu Hanh Son,10-20 m2,01-05,Yes,High,Below 10 m,,,39-21
+MCP-048,Municipal collection point,108.24201,16.03625,Ngu Hanh Son,Above 50 m2,10-15,Yes,High,Above 30 m,,,38-22
+MCP-049,Municipal collection point,108.23728,16.03065,Ngu Hanh Son,Above 50 m2,Above 15,Yes,High,Above 30 m,,,37-21
+MCP-050,Municipal collection point,108.24779,16.05126,Ngu Hanh Son,30-50 m2,10-15,No,High,20-30 m,,,39-25
+MCP-051,Municipal collection point,108.23621,15.9919,Ngu Hanh Son,Above 50 m2,07-10,Yes,High,Above 30 m,,Other note,37-12
+MCP-052,Municipal collection point,108.23981,16.00546,Ngu Hanh Son,10-20 m2,01-05,No,High,Above 30 m,,,38-15
+MCP-053,Municipal collection point,108.23267,15.97479,Ngu Hanh Son,30-50 m2,05-07,Yes,High,Below 10 m,,Burning reported,36-8
+MCP-054,Municipal collection point,108.23421,15.96836,Ngu Hanh Son,10-20 m2,01-05,Yes,High,Below 10 m,,,36-7
+MCP-055,Municipal collection point,108.26071,15.97687,Ngu Hanh Son,Above 50 m2,01-05,Yes,High,10-20 m,,,42-9
+MCP-056,Municipal collection point,108.25996,15.98831,Ngu Hanh Son,Above 50 m2,07-10,Yes,High,Above 30 m,,,42-11
+MCP-057,Municipal collection point,108.25208,16.01424,Ngu Hanh Son,10-20 m2,01-05,No,Low,Below 10 m,,Other note,40-17
+MCP-058,Municipal collection point,108.2586,16.01002,Ngu Hanh Son,30-50 m2,10-15,Yes,Low,Above 30 m,,Other note,42-16
+MCP-059,Municipal collection point,108.25808,16.01684,Ngu Hanh Son,10-20 m2,01-05,No,Low,Below 10 m,,Other note,42-18
+MCP-060,Municipal collection point,108.26496,15.99217,Ngu Hanh Son,10-20 m2,07-10,Yes,High,Below 10 m,,Collectors or cleaners present,43-12
+MCP-061,Municipal collection point,108.26763,15.9819,Ngu Hanh Son,10-20 m2,07-10,No,Low,10-20 m,,,43-10
+MCP-062,Municipal collection point,108.23789,16.05493,Son Tra,10-20 m2,01-05,Yes,High,Above 30 m,,,37-26
+MCP-063,Municipal collection point,108.23647,16.05952,Son Tra,30-50 m2,01-05,Yes,High,Below 10 m,,,37-27
+MCP-064,Municipal collection point,108.23084,16.0588,Son Tra,Above 50 m2,10-15,Yes,High,Below 10 m,,,36-27
+MCP-065,Municipal collection point,108.23238,16.057,Son Tra,10-20 m2,01-05,Yes,High,Below 10 m,,,36-26
+MCP-066,Municipal collection point,108.23344,16.05534,Son Tra,30-50 m2,Above 15,Yes,High,Below 10 m,,,36-26
+MCP-067,Municipal collection point,108.23051,16.06049,Son Tra,Above 50 m2,10-15,Yes,High,20-30 m,,,36-27
+MCP-068,Municipal collection point,108.2331,16.05138,Son Tra,20-30 m2,05-07,Yes,High,10-20 m,,,36-25
+MCP-069,Municipal collection point,108.23321,16.05019,Ngu Hanh Son,30-50 m2,01-05,Yes,High,Below 10 m,,,36-25
+MCP-070,Municipal collection point,108.2403,16.06154,Son Tra,20-30 m2,Above 15,No,High,Below 10 m,,,38-27
+MCP-071,Municipal collection point,108.23575,16.06196,Son Tra,10-20 m2,01-05,Yes,High,Below 10 m,,,37-28
+MCP-072,Municipal collection point,108.23037,16.06188,Son Tra,10-20 m2,01-05,Yes,Low,Below 10 m,,,36-28
+MCP-073,Municipal collection point,108.23003,16.06472,Son Tra,10-20 m2,07-10,No,Low,Below 10 m,,,36-28
+MCP-074,Municipal collection point,108.22927,16.06866,Son Tra,30-50 m2,10-15,Yes,High,Below 10 m,,,36-29
+MCP-075,Municipal collection point,108.24569,16.08803,Son Tra,30-50 m2,Above 15,Yes,High,10-20 m,,"Next to a market, apartment block or school;Next to a construction site or factory",39-33
+MCP-076,Municipal collection point,108.23776,16.07269,Son Tra,20-30 m2,07-10,Yes,High,10-20 m,,Burning reported,37-30
+MCP-077,Municipal collection point,108.24001,16.07355,Son Tra,10-20 m2,05-07,Yes,High,Below 10 m,,,38-30
+MCP-078,Municipal collection point,108.24371,16.07232,Son Tra,20-30 m2,05-07,Yes,High,Below 10 m,,,39-30
+MCP-079,Municipal collection point,108.24547,16.07918,Son Tra,20-30 m2,07-10,Yes,High,Below 10 m,,,39-31
+MCP-080,Municipal collection point,108.22885,16.07615,Son Tra,10-20 m2,05-07,Yes,High,Below 10 m,,,35-31
+MCP-081,Municipal collection point,108.22891,16.07739,Son Tra,10-20 m2,05-07,Yes,High,Below 10 m,,,35-31
+MCP-082,Municipal collection point,108.22895,16.07827,Son Tra,10-20 m2,01-05,Yes,High,Below 10 m,,,35-31
+MCP-083,Municipal collection point,108.22893,16.08001,Son Tra,10-20 m2,01-05,Yes,High,Below 10 m,,,35-32
+MCP-084,Municipal collection point,108.22889,16.08394,Son Tra,10-20 m2,01-05,Yes,High,Below 10 m,,,35-32
+MCP-085,Municipal collection point,108.22897,16.08613,Son Tra,20-30 m2,Above 15,Yes,High,Below 10 m,,,35-33
+MCP-086,Municipal collection point,108.23648,16.09276,Son Tra,10-20 m2,07-10,Yes,High,Below 10 m,,,37-34
+MCP-087,Municipal collection point,108.23566,16.09345,Son Tra,20-30 m2,07-10,Yes,High,Below 10 m,,,37-35
+MCP-088,Municipal collection point,108.23345,16.09543,Son Tra,10-20 m2,01-05,Yes,High,Below 10 m,,,36-35
+MCP-089,Municipal collection point,108.2327,16.09608,Son Tra,20-30 m2,05-07,Yes,High,Below 10 m,,,36-35
+MCP-090,Municipal collection point,108.23217,16.09657,Son Tra,10-20 m2,01-05,Yes,High,Below 10 m,,,36-35
+MCP-091,Municipal collection point,108.23125,16.09764,Son Tra,10-20 m2,05-07,Yes,High,Below 10 m,,,36-35
+MCP-092,Municipal collection point,108.26187,16.10592,Son Tra,Above 50 m2,05-07,Yes,High,Below 10 m,,,43-37
+MCP-093,Municipal collection point,108.2615,16.1064,Son Tra,30-50 m2,07-10,Yes,High,Below 10 m,,,43-37
+MCP-094,Municipal collection point,108.2614,16.10654,Son Tra,30-50 m2,10-15,Yes,High,Below 10 m,,,42-37
+MCP-095,Municipal collection point,108.22876,16.09731,Son Tra,10-20 m2,01-05,Yes,High,Below 10 m,,,35-35
+MCP-096,Municipal collection point,108.25671,16.10561,Son Tra,30-50 m2,05-07,No,High,Below 10 m,,,41-37
+MCP-097,Municipal collection point,108.25544,16.10566,Son Tra,30-50 m2,07-10,Yes,High,Below 10 m,,,41-37
+MCP-098,Municipal collection point,108.22814,16.09695,Son Tra,10-20 m2,05-07,Yes,High,Below 10 m,,,35-35
+MCP-099,Municipal collection point,108.25736,16.10432,Son Tra,30-50 m2,05-07,Yes,High,10-20 m,,,42-37
+MCP-100,Municipal collection point,108.22793,16.09593,Son Tra,10-20 m2,05-07,Yes,High,Below 10 m,,,35-35
+MCP-101,Municipal collection point,108.22831,16.09565,Son Tra,10-20 m2,01-05,Yes,High,Below 10 m,,,35-35
+MCP-102,Municipal collection point,108.22933,16.09615,Son Tra,10-20 m2,05-07,Yes,High,Below 10 m,,,36-35
+MCP-103,Municipal collection point,108.24607,16.08776,Son Tra,Above 50 m2,Above 15,Yes,High,10-20 m,,,39-33
+MCP-104,Municipal collection point,108.2455,16.08937,Son Tra,30-50 m2,01-05,Yes,High,Below 10 m,,,39-34
+MCP-105,Municipal collection point,108.24845,16.08863,Son Tra,10-20 m2,01-05,Yes,High,Below 10 m,,,40-33
+MCP-106,Municipal collection point,108.2478,16.08322,Son Tra,10-20 m2,05-07,Yes,High,Below 10 m,,,40-32
+MCP-107,Municipal collection point,108.2472,16.08269,Son Tra,20-30 m2,10-15,Yes,Medium,Below 10 m,,,39-32
+MCP-108,Municipal collection point,108.24735,16.0825,Son Tra,20-30 m2,05-07,Yes,High,Below 10 m,,,39-32
+MCP-109,Municipal collection point,108.24694,16.0805,Son Tra,10-20 m2,01-05,Yes,High,10-20 m,,,39-32
+MCP-110,Municipal collection point,108.24654,16.08002,Son Tra,10-20 m2,01-05,Yes,High,10-20 m,,,39-32
+MCP-111,Municipal collection point,108.24521,16.07232,Son Tra,10-20 m2,01-05,Yes,High,10-20 m,,,39-30
+MCP-112,Municipal collection point,108.2212,16.0408,Hai Chau,10-20 m2,05-07,Yes,High,Below 10 m,,,34-23
+MCP-113,Municipal collection point,108.21402,16.03973,Cam Le,20-30 m2,05-07,Yes,High,10-20 m,,,32-23
+MCP-114,Municipal collection point,108.21748,16.03792,Cam Le,10-20 m2,01-05,Yes,High,Below 10 m,,,33-22
+MCP-115,Municipal collection point,108.21835,16.04913,Hai Chau,10-20 m2,01-05,Yes,High,Below 10 m,,,33-25
+MCP-116,Municipal collection point,108.21422,16.0483,Hai Chau,30-50 m2,05-07,No,High,Below 10 m,,,32-25
+MCP-117,Municipal collection point,108.21827,16.04932,Hai Chau,10-20 m2,01-05,Yes,Medium,Below 10 m,,,33-25
+MCP-118,Municipal collection point,108.21406,16.04849,Hai Chau,10-20 m2,01-05,Yes,High,Below 10 m,,,32-25
+MCP-119,Municipal collection point,108.21406,16.04849,Hai Chau,10-20 m2,01-05,Yes,High,Below 10 m,,,32-25
+MCP-120,Municipal collection point,108.2175,16.06068,Hai Chau,20-30 m2,05-07,No,Medium,Below 10 m,,,33-27
+MCP-121,Municipal collection point,108.2201,16.05526,Hai Chau,20-30 m2,07-10,No,Medium,Below 10 m,,,33-26
+MCP-122,Municipal collection point,108.22271,16.0603,Hai Chau,20-30 m2,05-07,No,Low,Below 10 m,,,34-27
+MCP-123,Municipal collection point,108.2089,16.05472,Hai Chau,10-20 m2,01-05,Yes,Medium,10-20 m,,,31-26
+MCP-124,Municipal collection point,108.22049,16.04619,Hai Chau,20-30 m2,05-07,Yes,High,Below 10 m,,,34-24
+MCP-125,Municipal collection point,108.22258,16.04011,Hai Chau,10-20 m2,01-05,Yes,High,Below 10 m,,,34-23
+MCP-126,Municipal collection point,108.22288,16.05538,Hai Chau,20-30 m2,07-10,No,High,Below 10 m,,,34-26
+MCP-127,Municipal collection point,108.22267,16.05316,Hai Chau,30-50 m2,07-10,No,High,Above 30 m,,Collectors or cleaners present,34-26
+MCP-128,Municipal collection point,108.22281,16.05161,Hai Chau,10-20 m2,01-05,Yes,High,Below 10 m,,Collectors or cleaners present,34-25
+MCP-129,Municipal collection point,108.22284,16.05184,Hai Chau,10-20 m2,01-05,Yes,Medium,Below 10 m,,,34-25
+MCP-130,Municipal collection point,108.22386,16.05766,Hai Chau,10-20 m2,05-07,Yes,Medium,Below 10 m,,,34-27
+MCP-131,Municipal collection point,108.21919,16.0293,Cam Le,10-20 m2,01-05,Yes,High,Below 10 m,,,33-20
+MCP-132,Municipal collection point,108.21946,16.03013,Cam Le,10-20 m2,01-05,Yes,High,Below 10 m,,,33-21
+MCP-133,Municipal collection point,108.22014,16.03029,Cam Le,10-20 m2,01-05,Yes,High,Below 10 m,,,33-21
+MCP-134,Municipal collection point,108.22085,16.02812,Hai Chau,10-20 m2,01-05,Yes,High,Below 10 m,,,34-20
+MCP-135,Municipal collection point,108.22189,16.02762,Hai Chau,20-30 m2,07-10,Yes,High,Below 10 m,,Other note,34-20
+MCP-136,Municipal collection point,108.22236,16.02584,Hai Chau,10-20 m2,01-05,Yes,High,Below 10 m,,,34-20
+MCP-137,Municipal collection point,108.22663,16.02913,Hai Chau,10-20 m2,01-05,Yes,High,Below 10 m,,,35-20
+MCP-138,Municipal collection point,108.22259,16.08497,Hai Chau,10-20 m2,01-05,Yes,High,Below 10 m,,,34-33
+MCP-139,Municipal collection point,108.22227,16.08557,Hai Chau,10-20 m2,01-05,Yes,High,Below 10 m,,,34-33
+MCP-140,Municipal collection point,108.22202,16.08599,Hai Chau,10-20 m2,01-05,Yes,High,Below 10 m,,,34-33
+MCP-141,Municipal collection point,108.21698,16.09346,Hai Chau,Above 50 m2,Above 15,Yes,High,Below 10 m,,,33-35
+MCP-142,Municipal collection point,108.22271,16.08122,Hai Chau,30-50 m2,05-07,Yes,High,Below 10 m,,,34-32
+MCP-143,Municipal collection point,108.22017,16.0774,Hai Chau,10-20 m2,01-05,Yes,High,Below 10 m,,,34-31
+MCP-144,Municipal collection point,108.21928,16.07722,Hai Chau,10-20 m2,01-05,Yes,High,Below 10 m,,,33-31
+MCP-145,Municipal collection point,108.22007,16.07368,Hai Chau,10-20 m2,05-07,Yes,High,Below 10 m,,,34-30
+MCP-146,Municipal collection point,108.21858,16.07191,Hai Chau,10-20 m2,05-07,Yes,High,Below 10 m,,,33-30
+MCP-147,Municipal collection point,108.21917,16.0685,Hai Chau,10-20 m2,01-05,Yes,Medium,Below 10 m,,,33-29
+MCP-148,Municipal collection point,108.22045,16.06922,Hai Chau,30-50 m2,10-15,No,Low,Below 10 m,,,34-29
+MCP-149,Municipal collection point,108.22073,16.06515,Hai Chau,20-30 m2,01-05,Yes,Medium,Below 10 m,,,34-28
+MCP-150,Municipal collection point,108.22167,16.06813,Hai Chau,20-30 m2,07-10,No,High,Below 10 m,,Other note,34-29
+MCP-151,Municipal collection point,108.22105,16.06887,Hai Chau,10-20 m2,01-05,Yes,Medium,Below 10 m,,,34-29
+MCP-152,Municipal collection point,108.22287,16.07049,Hai Chau,10-20 m2,01-05,No,Low,Below 10 m,,,34-29
+MCP-153,Municipal collection point,108.22379,16.06369,Hai Chau,10-20 m2,10-15,Yes,Medium,10-20 m,,,34-28
+MCP-154,Municipal collection point,108.22228,16.08037,Hai Chau,10-20 m2,01-05,Yes,High,Below 10 m,,,34-32
+MCP-155,Municipal collection point,108.21475,16.07473,Hai Chau,10-20 m2,01-05,Yes,High,Below 10 m,,,32-30
+MCP-156,Municipal collection point,108.21382,16.07654,Hai Chau,10-20 m2,01-05,Yes,High,Below 10 m,,,32-31
+MCP-157,Municipal collection point,108.21417,16.08584,Hai Chau,10-20 m2,05-07,Yes,High,Below 10 m,,,32-33
+MCP-158,Municipal collection point,108.21148,16.08112,Hai Chau,10-20 m2,01-05,Yes,High,Below 10 m,,,32-32
+MCP-159,Municipal collection point,108.21178,16.07837,Hai Chau,10-20 m2,01-05,Yes,High,Below 10 m,,,32-31
+MCP-160,Municipal collection point,108.2241,16.04726,Hai Chau,10-20 m2,01-05,Yes,High,Below 10 m,,,34-24
+MCP-161,Municipal collection point,108.22369,16.04523,Hai Chau,10-20 m2,01-05,Yes,High,Below 10 m,,,34-24
+MCP-162,Municipal collection point,108.21031,16.0388,Cam Le,10-20 m2,05-07,Yes,High,Below 10 m,,,31-23
+MCP-163,Municipal collection point,108.20812,16.03777,Hai Chau,10-20 m2,01-05,Yes,High,Below 10 m,,,31-22
+MCP-164,Municipal collection point,108.2302,16.03917,Hai Chau,10-20 m2,01-05,Yes,Medium,10-20 m,,,36-23
+MCP-165,Municipal collection point,108.2316,16.04186,Hai Chau,10-20 m2,01-05,Yes,Low,Above 30 m,,,36-23
+MCP-166,Municipal collection point,108.22954,16.03604,Hai Chau,Above 50 m2,07-10,No,Low,Below 10 m,,,35-22
+MCP-167,Municipal collection point,108.22814,16.03564,Hai Chau,10-20 m2,01-05,No,Medium,Below 10 m,,,35-22
+MCP-168,Municipal collection point,108.22655,16.03578,Hai Chau,10-20 m2,05-07,Yes,High,Below 10 m,,,35-22
+MCP-169,Municipal collection point,108.22548,16.03565,Hai Chau,30-50 m2,07-10,No,Medium,Below 10 m,,Other note,35-22
+MCP-170,Municipal collection point,108.22578,16.03825,Hai Chau,10-20 m2,01-05,Yes,Medium,Below 10 m,,,35-22
+MCP-171,Municipal collection point,108.20925,16.04973,Hai Chau,10-20 m2,07-10,Yes,High,Below 10 m,,,31-25
+MCP-172,Municipal collection point,108.20292,16.06522,Thanh Khe,10-20 m2,01-05,No,Low,Below 10 m,,,30-28
+MCP-173,Municipal collection point,108.20577,16.066,Thanh Khe,20-30 m2,05-07,No,Medium,Below 10 m,,,30-29
+MCP-174,Municipal collection point,108.20961,16.07101,Thanh Khe,10-20 m2,01-05,Yes,High,Below 10 m,,,31-30
+MCP-175,Municipal collection point,108.20971,16.0711,Thanh Khe,10-20 m2,01-05,Yes,Medium,Below 10 m,,,31-30
+MCP-176,Municipal collection point,108.16657,16.0769,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,22-31
+MCP-177,Municipal collection point,108.18255,16.05115,Thanh Khe,10-20 m2,01-05,Yes,High,Below 10 m,,,25-25
+MCP-178,Municipal collection point,108.18115,16.05539,Thanh Khe,10-20 m2,05-07,Yes,High,Below 10 m,,,25-26
+MCP-179,Municipal collection point,108.18466,16.06076,Thanh Khe,10-20 m2,01-05,Yes,High,Below 10 m,,,26-27
+MCP-180,Municipal collection point,108.18839,16.06035,Thanh Khe,10-20 m2,01-05,Yes,High,Below 10 m,,,27-27
+MCP-181,Municipal collection point,108.18311,16.0493,Thanh Khe,10-20 m2,01-05,Yes,High,Below 10 m,,,26-25
+MCP-182,Municipal collection point,108.17939,16.06092,Thanh Khe,30-50 m2,05-07,Yes,High,Below 10 m,,,25-27
+MCP-183,Municipal collection point,108.19219,16.07244,Thanh Khe,10-20 m2,01-05,Yes,High,Below 10 m,,,28-30
+MCP-184,Municipal collection point,108.18609,16.04057,Thanh Khe,10-20 m2,01-05,Yes,High,Below 10 m,,,26-23
+MCP-185,Municipal collection point,108.19251,16.07232,Thanh Khe,10-20 m2,01-05,Yes,High,Below 10 m,,,28-30
+MCP-186,Municipal collection point,108.19509,16.07225,Thanh Khe,10-20 m2,01-05,Yes,High,Below 10 m,,,28-30
+MCP-187,Municipal collection point,108.19568,16.07225,Thanh Khe,10-20 m2,01-05,Yes,High,Below 10 m,,,28-30
+MCP-188,Municipal collection point,108.19637,16.07228,Thanh Khe,10-20 m2,01-05,Yes,High,Below 10 m,,,28-30
+MCP-189,Municipal collection point,108.19979,16.07276,Thanh Khe,10-20 m2,01-05,Yes,High,Below 10 m,,,29-30
+MCP-190,Municipal collection point,108.18321,16.04919,Thanh Khe,10-20 m2,01-05,Yes,High,Below 10 m,,,26-25
+MCP-191,Municipal collection point,108.18261,16.05097,Thanh Khe,10-20 m2,01-05,Yes,High,Below 10 m,,,25-25
+MCP-192,Municipal collection point,108.19248,16.06605,Thanh Khe,10-20 m2,01-05,Yes,High,Below 10 m,,,28-29
+MCP-193,Municipal collection point,108.1887,16.04094,Thanh Khe,20-30 m2,07-10,Yes,High,Below 10 m,,,27-23
+MCP-194,Municipal collection point,108.17946,16.06077,Thanh Khe,20-30 m2,07-10,Yes,High,Below 10 m,,,25-27
+MCP-195,Municipal collection point,108.17948,16.06862,Thanh Khe,10-20 m2,01-05,Yes,High,Below 10 m,,,25-29
+MCP-196,Municipal collection point,108.17985,16.06548,Thanh Khe,10-20 m2,07-10,Yes,High,Below 10 m,,,25-29
+MCP-197,Municipal collection point,108.20248,16.06489,Thanh Khe,10-20 m2,05-07,Yes,High,Below 10 m,,,30-28
+MCP-198,Municipal collection point,108.21193,16.07838,Hai Chau,10-20 m2,05-07,No,Low,Below 10 m,,,32-31
+MCP-199,Municipal collection point,108.20321,16.07425,Thanh Khe,Above 50 m2,Above 15,No,High,Below 10 m,,Other note,30-30
+MCP-200,Municipal collection point,108.15604,16.06634,Lien Chieu,30-50 m2,10-15,Yes,High,10-20 m,,,20-29
+MCP-201,Municipal collection point,108.1797,16.07116,Thanh Khe,20-30 m2,07-10,Yes,High,Below 10 m,,,25-30
+MCP-202,Municipal collection point,108.17639,16.07612,Thanh Khe,10-20 m2,01-05,Yes,High,Below 10 m,,,24-31
+MCP-203,Municipal collection point,108.17964,16.07525,Thanh Khe,10-20 m2,01-05,Yes,High,Below 10 m,,,25-31
+MCP-204,Municipal collection point,108.17851,16.07511,Thanh Khe,10-20 m2,01-05,Yes,High,Below 10 m,,,25-31
+MCP-205,Municipal collection point,108.1808,16.07285,Thanh Khe,10-20 m2,01-05,Yes,High,Below 10 m,,,25-30
+MCP-206,Municipal collection point,108.18193,16.07189,Thanh Khe,10-20 m2,01-05,Yes,High,Below 10 m,,,25-30
+MCP-207,Municipal collection point,108.18259,16.07071,Thanh Khe,10-20 m2,01-05,Yes,High,Below 10 m,,,26-30
+MCP-208,Municipal collection point,108.18473,16.07381,Thanh Khe,10-20 m2,01-05,Yes,High,Below 10 m,,,26-30
+MCP-209,Municipal collection point,108.18473,16.06865,Thanh Khe,10-20 m2,05-07,Yes,High,Below 10 m,,,26-29
+MCP-210,Municipal collection point,108.18756,16.06951,Thanh Khe,10-20 m2,01-05,Yes,High,Below 10 m,,,27-29
+MCP-211,Municipal collection point,108.10262,16.05398,Hoa Vang,Above 50 m2,01-05,Yes,Medium,Below 10 m,,,8-26
+MCP-212,Municipal collection point,108.10591,16.04389,Hoa Vang,30-50 m2,10-15,No,Low,Above 30 m,,,9-24
+MCP-213,Municipal collection point,108.10369,16.04819,Hoa Vang,30-50 m2,07-10,No,Medium,Below 10 m,,,9-25
+MCP-214,Municipal collection point,108.0972,16.06046,Hoa Vang,10-20 m2,01-05,Yes,High,Above 30 m,,,7-28
+MCP-215,Municipal collection point,108.09935,16.06267,Hoa Vang,30-50 m2,Above 15,No,Low,Above 30 m,,Other note,8-28
+MCP-216,Municipal collection point,108.15511,15.95421,Hoa Vang,10-20 m2,10-15,Yes,High,10-20 m,,,19-4
+MCP-217,Municipal collection point,108.1046,16.05191,Hoa Vang,10-20 m2,01-05,Yes,Low,Below 10 m,,,9-26
+MCP-218,Municipal collection point,108.1035,16.04184,Hoa Vang,10-20 m2,01-05,No,Medium,Below 10 m,,Other note,8-23
+MCP-219,Municipal collection point,108.1046,16.03907,Hoa Vang,10-20 m2,01-05,Yes,Low,Below 10 m,,Other note,9-23
+MCP-220,Municipal collection point,108.176,15.94643,Hoa Vang,10-20 m2,07-10,Yes,High,10-20 m,,,24-2
+MCP-221,Municipal collection point,108.10526,16.04076,Hoa Vang,10-20 m2,01-05,Yes,High,Below 10 m,,,9-23
+MCP-222,Municipal collection point,108.10516,16.04132,Hoa Vang,10-20 m2,01-05,Yes,Low,Below 10 m,,,9-23
+MCP-223,Municipal collection point,108.10625,16.03652,Hoa Vang,10-20 m2,01-05,Yes,Low,Below 10 m,,,9-22
+MCP-224,Municipal collection point,108.18029,15.96504,Hoa Vang,10-20 m2,01-05,Yes,High,Below 10 m,,,25-6
+MCP-225,Municipal collection point,108.10614,16.0359,Hoa Vang,10-20 m2,01-05,Yes,High,10-20 m,,,9-22
+MCP-226,Municipal collection point,108.10622,16.03388,Hoa Vang,10-20 m2,05-07,Yes,Low,Below 10 m,,,9-22
+MCP-227,Municipal collection point,108.1085,16.03214,Hoa Vang,10-20 m2,01-05,Yes,Low,10-20 m,,,10-21
+MCP-228,Municipal collection point,108.1829,15.97703,Hoa Vang,10-20 m2,Above 15,Yes,High,Below 10 m,,,25-9
+MCP-229,Municipal collection point,108.11128,16.0282,Hoa Vang,10-20 m2,05-07,Yes,Low,10-20 m,,Other note,10-20
+MCP-230,Municipal collection point,108.18295,15.98849,Hoa Vang,10-20 m2,05-07,Yes,High,Above 30 m,,,25-11
+MCP-231,Municipal collection point,108.06211,16.0266,Hoa Vang,10-20 m2,01-05,No,Low,Below 10 m,,,0-20
+MCP-232,Municipal collection point,108.06174,16.02775,Hoa Vang,10-20 m2,01-05,Yes,High,Above 30 m,,,0-20
+MCP-233,Municipal collection point,108.16311,16.07713,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,21-31
+MCP-234,Municipal collection point,108.16617,15.98593,Hoa Vang,10-20 m2,05-07,Yes,High,Above 30 m,,,22-11
+MCP-235,Municipal collection point,108.16414,16.07918,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,22-32
+MCP-236,Municipal collection point,108.06818,16.03887,Hoa Vang,10-20 m2,01-05,No,High,Above 30 m,,,1-23
+MCP-237,Municipal collection point,108.07108,16.04594,Hoa Vang,20-30 m2,05-07,No,Low,10-20 m,,,2-24
+MCP-238,Municipal collection point,108.07277,16.04733,Hoa Vang,10-20 m2,01-05,Yes,Medium,Above 30 m,,Other note,2-25
+MCP-239,Municipal collection point,108.16339,16.0818,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,21-32
+MCP-240,Municipal collection point,108.07664,16.0493,Hoa Vang,10-20 m2,05-07,Yes,Medium,Below 10 m,,,3-25
+MCP-241,Municipal collection point,108.07969,16.05105,Hoa Vang,10-20 m2,01-05,Yes,Low,10-20 m,,,3-26
+MCP-242,Municipal collection point,108.0803,16.05196,Hoa Vang,20-30 m2,07-10,No,Low,Above 30 m,,,4-26
+MCP-243,Municipal collection point,108.16341,15.9832,Hoa Vang,10-20 m2,05-07,Yes,High,Below 10 m,,,21-10
+MCP-244,Municipal collection point,108.1561,15.97494,Hoa Vang,10-20 m2,07-10,Yes,High,Below 10 m,,,20-9
+MCP-245,Municipal collection point,108.08419,16.05505,Hoa Vang,10-20 m2,05-07,No,Medium,10-20 m,,,4-26
+MCP-246,Municipal collection point,108.08541,16.05519,Hoa Vang,10-20 m2,01-05,Yes,Low,Below 10 m,,,5-27
+MCP-247,Municipal collection point,108.08726,16.05542,Hoa Vang,10-20 m2,01-05,No,Medium,Below 10 m,,,5-27
+MCP-248,Municipal collection point,108.08975,16.05582,Hoa Vang,10-20 m2,01-05,No,Low,Below 10 m,,,6-27
+MCP-249,Municipal collection point,108.0965,16.05924,Hoa Vang,10-20 m2,01-05,Yes,High,Below 10 m,,,7-27
+MCP-250,Municipal collection point,108.09764,16.05906,Hoa Vang,10-20 m2,01-05,Yes,Medium,20-30 m,,,7-27
+MCP-251,Municipal collection point,108.15775,16.08098,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,20-32
+MCP-252,Municipal collection point,108.10101,16.05535,Hoa Vang,30-50 m2,10-15,No,Low,Above 30 m,,,8-26
+MCP-253,Municipal collection point,108.10857,16.04418,Hoa Vang,10-20 m2,01-05,No,Low,Below 10 m,,,10-24
+MCP-254,Municipal collection point,108.15325,16.08663,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,19-33
+MCP-255,Municipal collection point,108.11869,16.03156,Hoa Vang,10-20 m2,07-10,No,Low,Above 30 m,,Other note,12-21
+MCP-256,Municipal collection point,108.1769,15.9519,Hoa Vang,10-20 m2,07-10,Yes,High,Below 10 m,,,24-3
+MCP-257,Municipal collection point,108.13118,16.03869,Hoa Vang,30-50 m2,10-15,No,Low,Above 30 m,,Other note,14-23
+MCP-258,Municipal collection point,108.14572,16.04827,Lien Chieu,10-20 m2,01-05,No,Medium,Above 30 m,,,18-25
+MCP-259,Municipal collection point,108.16613,15.96386,Hoa Vang,10-20 m2,05-07,Yes,High,Above 30 m,,,22-6
+MCP-260,Municipal collection point,108.13944,16.09677,Lien Chieu,10-20 m2,05-07,Yes,Medium,Below 10 m,,,16-36
+MCP-261,Municipal collection point,108.14746,16.09013,Lien Chieu,10-20 m2,01-05,No,Low,Below 10 m,,,18-34
+MCP-262,Municipal collection point,108.16103,16.07531,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,21-31
+MCP-263,Municipal collection point,108.15507,16.08102,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,20-32
+MCP-264,Municipal collection point,108.17994,15.9803,Hoa Vang,10-20 m2,07-10,Yes,High,Below 10 m,,,25-10
+MCP-265,Municipal collection point,108.17927,15.96801,Hoa Vang,10-20 m2,05-07,Yes,High,Below 10 m,,,24-7
+MCP-266,Municipal collection point,108.17863,15.96854,Hoa Vang,10-20 m2,07-10,Yes,High,Below 10 m,,,24-7
+MCP-267,Municipal collection point,108.15786,15.9811,Hoa Vang,10-20 m2,01-05,Yes,High,Below 10 m,,,20-10
+MCP-268,Municipal collection point,108.16598,15.98145,Hoa Vang,10-20 m2,Above 15,Yes,High,Below 10 m,,,22-10
+MCP-269,Municipal collection point,108.13667,16.09864,Lien Chieu,20-30 m2,01-05,Yes,High,20-30 m,,,16-36
+MCP-270,Municipal collection point,108.14383,15.95399,Hoa Vang,10-20 m2,05-07,Yes,High,Below 10 m,,,17-4
+MCP-271,Municipal collection point,108.14336,15.94886,Hoa Vang,20-30 m2,Above 15,Yes,High,Below 10 m,,,17-3
+MCP-272,Municipal collection point,108.14527,15.94005,Hoa Vang,20-30 m2,Above 15,Yes,High,Below 10 m,,,17-1
+MCP-273,Municipal collection point,108.14868,15.98879,Hoa Vang,10-20 m2,Above 15,Yes,High,Below 10 m,,,18-12
+MCP-274,Municipal collection point,108.15493,15.98894,Hoa Vang,10-20 m2,10-15,Yes,High,Below 10 m,,,19-12
+MCP-275,Municipal collection point,108.15165,16.0854,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,19-33
+MCP-276,Municipal collection point,108.14984,16.0857,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,19-33
+MCP-277,Municipal collection point,108.1473,16.09013,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,18-34
+MCP-278,Municipal collection point,108.14625,16.08861,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,18-34
+MCP-279,Municipal collection point,108.14556,16.08805,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,18-34
+MCP-280,Municipal collection point,108.14508,16.0877,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,18-34
+MCP-281,Municipal collection point,108.14958,16.08512,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,18-33
+MCP-282,Municipal collection point,108.14937,16.09175,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,18-34
+MCP-283,Municipal collection point,108.09128,16.07179,Hoa Vang,20-30 m2,10-15,No,Low,Above 30 m,,Other note,6-30
+MCP-284,Municipal collection point,108.08129,16.09438,Hoa Vang,10-20 m2,01-05,No,Low,Above 30 m,,Other note,4-35
+MCP-285,Municipal collection point,108.09672,16.09027,Hoa Vang,20-30 m2,07-10,No,Low,Below 10 m,,,7-34
+MCP-286,Municipal collection point,108.0973,16.08292,Hoa Vang,10-20 m2,07-10,No,High,Below 10 m,,,7-33
+MCP-287,Municipal collection point,108.0972,16.08075,Hoa Vang,10-20 m2,01-05,No,High,Below 10 m,,,7-32
+MCP-288,Municipal collection point,108.09983,16.0817,Hoa Vang,10-20 m2,01-05,No,Medium,Above 30 m,,,8-32
+MCP-289,Municipal collection point,108.10389,16.08611,Hoa Vang,30-50 m2,10-15,No,Low,Below 10 m,,Other note,9-33
+MCP-290,Municipal collection point,108.10628,16.08874,Hoa Vang,30-50 m2,10-15,No,Low,Above 30 m,,,9-34
+MCP-291,Municipal collection point,108.10238,16.09698,Hoa Vang,20-30 m2,05-07,No,Low,Above 30 m,,Other note,8-36
+MCP-292,Municipal collection point,108.10705,16.0954,Hoa Vang,30-50 m2,10-15,No,Low,Above 30 m,,Other note,9-35
+MCP-293,Municipal collection point,108.09755,16.07922,Hoa Vang,30-50 m2,07-10,No,Low,Above 30 m,,,7-32
+MCP-294,Municipal collection point,108.10024,16.07481,Hoa Vang,20-30 m2,Above 15,No,Low,Above 30 m,,,8-31
+MCP-295,Municipal collection point,108.11053,16.07131,Hoa Vang,Above 50 m2,Above 15,No,Low,Above 30 m,,Other note,10-30
+MCP-296,Municipal collection point,108.15935,16.07171,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,21-30
+MCP-297,Municipal collection point,108.15876,16.07082,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,20-30
+MCP-298,Municipal collection point,108.15876,16.07082,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,20-30
+MCP-299,Municipal collection point,108.15403,16.06624,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,19-29
+MCP-300,Municipal collection point,108.1562,16.07193,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,20-30
+MCP-301,Municipal collection point,108.14668,16.08073,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,18-32
+MCP-302,Municipal collection point,108.14767,16.07831,Lien Chieu,10-20 m2,05-07,Yes,High,Below 10 m,,,18-31
+MCP-303,Municipal collection point,108.14814,16.07726,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,18-31
+MCP-304,Municipal collection point,108.1483,16.07691,Lien Chieu,10-20 m2,05-07,Yes,High,Below 10 m,,,18-31
+MCP-305,Municipal collection point,108.14913,16.07487,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,18-31
+MCP-306,Municipal collection point,108.14933,16.07444,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,18-31
+MCP-307,Municipal collection point,108.14975,16.07334,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,18-30
+MCP-308,Municipal collection point,108.15009,16.07248,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,19-30
+MCP-309,Municipal collection point,108.15871,16.06286,Lien Chieu,20-30 m2,05-07,Yes,High,Below 10 m,,,20-28
+MCP-310,Municipal collection point,108.16038,16.0617,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,21-28
+MCP-311,Municipal collection point,108.1613,16.06111,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,21-28
+MCP-312,Municipal collection point,108.16355,16.0596,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,21-27
+MCP-313,Municipal collection point,108.16402,16.05927,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,22-27
+MCP-314,Municipal collection point,108.1657,16.05805,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,22-27
+MCP-315,Municipal collection point,108.17132,16.06161,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,23-28
+MCP-316,Municipal collection point,108.17156,16.05953,Lien Chieu,10-20 m2,01-05,Yes,High,Below 10 m,,,23-27
+MCP-317,Municipal collection point,108.16248,16.06707,Lien Chieu,10-20 m2,05-07,Yes,High,Below 10 m,,,21-29
+MCP-318,Municipal collection point,108.13235,16.08351,Lien Chieu,10-20 m2,01-05,No,Low,Above 30 m,,,15-33
+MCP-319,Municipal collection point,108.14734,15.97039,Hoa Vang,10-20 m2,07-10,Yes,High,Below 10 m,,,18-8
+MCP-320,Municipal collection point,108.14707,15.96982,Hoa Vang,10-20 m2,01-05,Yes,High,Below 10 m,,,18-7
+MCP-321,Municipal collection point,108.14785,15.97309,Hoa Vang,10-20 m2,Above 15,Yes,High,Below 10 m,,,18-8
+MCP-322,Municipal collection point,108.14859,15.97847,Hoa Vang,10-20 m2,10-15,Yes,High,Below 10 m,,,18-9
+MCP-323,Municipal collection point,108.1569,15.96156,Hoa Vang,10-20 m2,07-10,Yes,High,10-20 m,,,20-6
+MCP-324,Municipal collection point,108.13093,15.964,Hoa Vang,10-20 m2,05-07,Yes,High,Below 10 m,,,14-6
+MCP-325,Municipal collection point,108.11991,15.96366,Hoa Vang,10-20 m2,07-10,Yes,High,Below 10 m,,,12-6
+MCP-326,Municipal collection point,108.12417,15.98477,Hoa Vang,10-20 m2,Above 15,Yes,High,10-20 m,,,13-11
+MCP-327,Municipal collection point,108.13856,15.98602,Hoa Vang,10-20 m2,01-05,Yes,High,Below 10 m,,,16-11
+MCP-328,Municipal collection point,108.13863,15.99662,Hoa Vang,10-20 m2,Above 15,Yes,High,Below 10 m,,,16-13
+MCP-329,Municipal collection point,108.11957,15.99967,Hoa Vang,10-20 m2,01-05,Yes,High,Below 10 m,,,12-14
+MCP-330,Municipal collection point,108.11552,15.99965,Hoa Vang,10-20 m2,01-05,Yes,High,Below 10 m,,,11-14
+MCP-331,Municipal collection point,108.10766,15.99777,Hoa Vang,10-20 m2,07-10,Yes,High,Below 10 m,,,9-14
+MCP-332,Municipal collection point,108.10544,15.98127,Hoa Vang,10-20 m2,10-15,Yes,High,Below 10 m,,,9-10
+MCP-333,Municipal collection point,108.11576,15.99397,Hoa Vang,10-20 m2,10-15,Yes,High,Below 10 m,,,11-13
+MCP-334,Municipal collection point,108.14038,15.98961,Hoa Vang,20-30 m2,Above 15,Yes,High,Below 10 m,,,16-12
+MCP-335,Municipal collection point,108.13687,15.99093,Hoa Vang,10-20 m2,07-10,Yes,High,Below 10 m,,,15-12
+MCP-336,Municipal collection point,108.13167,15.99387,Hoa Vang,20-30 m2,Above 15,Yes,High,Below 10 m,,,14-13
+MCP-337,Municipal collection point,108.12876,15.99064,Hoa Vang,10-20 m2,Above 15,Yes,High,10-20 m,,,14-12
+MCP-338,Municipal collection point,108.13543,15.96769,Hoa Vang,10-20 m2,10-15,Yes,High,Below 10 m,,,15-7
+MCP-339,Municipal collection point,108.12892,15.96688,Hoa Vang,10-20 m2,05-07,Yes,High,Below 10 m,,,14-7
+MCP-340,Municipal collection point,108.12305,15.96721,Hoa Vang,10-20 m2,01-05,Yes,High,Below 10 m,,,12-7
+MCP-341,Municipal collection point,108.13247,15.95354,Hoa Vang,20-30 m2,10-15,Yes,High,Below 10 m,,,14-4
+MCP-342,Municipal collection point,108.19521,15.98683,Hoa Vang,20-30 m2,Above 15,Yes,High,20-30 m,,,28-11
+MCP-343,Municipal collection point,108.20565,15.99186,Hoa Vang,Above 50 m2,10-15,Yes,High,Below 10 m,,,30-12
+MCP-344,Municipal collection point,108.20759,15.99008,Hoa Vang,10-20 m2,01-05,Yes,High,Below 10 m,,,31-12
+MCP-345,Municipal collection point,108.20758,15.9898,Hoa Vang,10-20 m2,01-05,Yes,High,Below 10 m,,,31-12
+MCP-346,Municipal collection point,108.13391,15.9751,Hoa Vang,10-20 m2,07-10,Yes,High,Below 10 m,,,15-9
+MCP-347,Municipal collection point,108.10523,15.97623,Hoa Vang,10-20 m2,07-10,Yes,High,Below 10 m,,,9-9
+MCP-348,Municipal collection point,108.21132,15.95368,Hoa Vang,30-50 m2,10-15,Yes,High,Below 10 m,,,31-4
+MCP-349,Municipal collection point,108.21632,15.94937,Hoa Vang,10-20 m2,01-05,Yes,High,Below 10 m,,,32-3
+MCP-350,Municipal collection point,108.21555,15.94855,Hoa Vang,Above 50 m2,Above 15,Yes,High,Below 10 m,,,32-3
+MCP-351,Municipal collection point,108.20881,15.95174,Hoa Vang,10-20 m2,10-15,Yes,High,Below 10 m,,,31-3
+MCP-352,Municipal collection point,108.20896,15.96011,Hoa Vang,30-50 m2,10-15,Yes,High,Below 10 m,,,31-5
+MCP-353,Municipal collection point,108.16899,15.95989,Hoa Vang,10-20 m2,01-05,Yes,High,Below 10 m,,,22-5
+IDS-001,Illegal dumpsite,108.21743,16.01162,Cam Le,Above 20m2,,,,,Above 100m,Burning reported,33-16
+IDS-002,Illegal dumpsite,108.22332,16.02127,Cam Le,Above 20m2,,,,,25-100m,Burning reported,34-19
+IDS-003,Illegal dumpsite,108.23037,16.02424,Cam Le,3-5m2,,,,,25-100m,No burning reported,36-19
+IDS-004,Illegal dumpsite,108.21229,16.00488,Hoa Vang,10-20m2,,,,,25-100m,,32-15
+IDS-005,Illegal dumpsite,108.21115,16.00687,Hoa Vang,Above 20m2,,,,,10-25m,Other note,31-15
+IDS-006,Illegal dumpsite,108.21023,16.00384,Hoa Vang,Above 20m2,,,,,Above 100m,Waste scattered over several piles,31-15
+IDS-007,Illegal dumpsite,108.20904,16.00374,Hoa Vang,Above 20m2,,,,,Above 100m,"Plastic, foam or nylon dominant",31-15
+IDS-008,Illegal dumpsite,108.20827,16.00037,Hoa Vang,7-10m2,,,,,Above 100m,Construction waste present,31-14
+IDS-009,Illegal dumpsite,108.20876,16.00202,Hoa Vang,Above 20m2,,,,,Above 100m,Waste scattered over several piles,31-14
+IDS-010,Illegal dumpsite,108.20983,16.00328,Hoa Vang,10-20m2,,,,,Above 100m,Other note,31-15
+IDS-011,Illegal dumpsite,108.21057,16.00023,Hoa Vang,10-20m2,,,,,Above 100m,Burning reported,31-14
+IDS-012,Illegal dumpsite,108.2129,16.00221,Cam Le,7-10m2,,,,,25-100m,"Burning reported;Plastic, foam or nylon dominant",32-14
+IDS-013,Illegal dumpsite,108.21563,15.99996,Cam Le,10-20m2,,,,,Above 100m,Burning reported,32-14
+IDS-014,Illegal dumpsite,108.22694,16.01485,Cam Le,Above 20m2,,,,,Above 100m,No burning reported,35-17
+IDS-015,Illegal dumpsite,108.21747,16.00166,Cam Le,10-20m2,,,,,Above 100m,"Burning reported;Plastic, foam or nylon dominant",33-14
+IDS-016,Illegal dumpsite,108.21307,16.00489,Cam Le,Above 20m2,,,,,Above 100m,Burning reported,32-15
+IDS-017,Illegal dumpsite,108.21328,16.00315,Cam Le,Above 20m2,,,,,25-100m,Burning reported;Waste scattered over several piles,32-15
+IDS-018,Illegal dumpsite,108.2135,16.00331,Cam Le,Above 20m2,,,,,25-100m,Burning reported;Waste scattered over several piles,32-15
+IDS-019,Illegal dumpsite,108.21384,16.00349,Cam Le,Above 20m2,,,,,Above 100m,Burning reported;Waste scattered over several piles,32-15
+IDS-020,Illegal dumpsite,108.21395,16.00365,Cam Le,Above 20m2,,,,,Above 100m,Burning reported;Waste scattered over several piles,32-15
+IDS-021,Illegal dumpsite,108.21543,16.00343,Cam Le,Above 20m2,,,,,Above 100m,"Burning reported;Plastic, foam or nylon dominant;Waste scattered over several piles",32-15
+IDS-022,Illegal dumpsite,108.21488,16.0222,Cam Le,10-20m2,,,,,10-25m,No burning reported,32-19
+IDS-023,Illegal dumpsite,108.21788,16.02418,Cam Le,3-5m2,,,,,0-10m,Burning reported,33-19
+IDS-024,Illegal dumpsite,108.21097,16.02682,Cam Le,10-20m2,,,,,Above 100m,Burning reported,31-20
+IDS-025,Illegal dumpsite,108.20696,16.01169,Cam Le,3-5m2,,,,,25-100m,No burning reported,31-17
+IDS-026,Illegal dumpsite,108.21051,16.02872,Cam Le,10-20m2,,,,,Above 100m,Burning reported,31-20
+IDS-027,Illegal dumpsite,108.21199,16.01492,Cam Le,3-5m2,,,,,0-10m,No burning reported;Bins present but waste dumped outside,32-17
+IDS-028,Illegal dumpsite,108.2062,16.01072,Cam Le,3-5m2,,,,,Above 100m,No burning reported,30-16
+IDS-029,Illegal dumpsite,108.21106,16.03351,Cam Le,5-7m2,,,,,Above 100m,Burning reported,31-21
+IDS-030,Illegal dumpsite,108.21088,16.03318,Cam Le,3-5m2,,,,,Above 100m,Construction waste present,31-21
+IDS-031,Illegal dumpsite,108.21235,16.01805,Cam Le,Above 20m2,,,,,0-10m,No burning reported,32-18
+IDS-032,Illegal dumpsite,108.22086,16.02387,Cam Le,Above 20m2,,,,,0-10m,,34-19
+IDS-033,Illegal dumpsite,108.22081,16.02381,Cam Le,Above 20m2,,,,,0-10m,No burning reported,34-19
+IDS-034,Illegal dumpsite,108.21938,16.02176,Cam Le,Above 20m2,,,,,0-10m,No burning reported,33-19
+IDS-035,Illegal dumpsite,108.20137,16.00831,Cam Le,10-20m2,,,,,25-100m,Waste scattered over several piles,29-16
+IDS-036,Illegal dumpsite,108.19779,16.01028,Cam Le,10-20m2,,,,,0-10m,"Plastic, foam or nylon dominant",29-16
+IDS-037,Illegal dumpsite,108.19497,16.0091,Cam Le,7-10m2,,,,,Above 100m,Burning reported,28-16
+IDS-038,Illegal dumpsite,108.19971,16.01804,Cam Le,10-20m2,,,,,0-10m,No burning reported,29-18
+IDS-039,Illegal dumpsite,108.20042,16.01714,Cam Le,10-20m2,,,,,10-25m,No burning reported,29-18
+IDS-040,Illegal dumpsite,108.19773,16.00653,Cam Le,7-10m2,,,,,Above 100m,,29-15
+IDS-041,Illegal dumpsite,108.2014,16.00837,Cam Le,Above 20m2,,,,,Above 100m,No burning reported,29-16
+IDS-042,Illegal dumpsite,108.19679,16.00742,Cam Le,10-20m2,,,,,Above 100m,Bins present but waste dumped outside,28-16
+IDS-043,Illegal dumpsite,108.19414,16.00781,Cam Le,10-20m2,,,,,10-25m,Burning reported;Bins present but waste dumped outside,28-16
+IDS-044,Illegal dumpsite,108.20065,16.00907,Cam Le,Above 20m2,,,,,10-25m,No burning reported,29-16
+IDS-045,Illegal dumpsite,108.19603,16.00313,Cam Le,Above 20m2,,,,,25-100m,Burning reported,28-15
+IDS-046,Illegal dumpsite,108.20167,16.00985,Cam Le,Above 20m2,,,,,0-10m,No burning reported,29-16
+IDS-047,Illegal dumpsite,108.19307,16.00185,Cam Le,10-20m2,,,,,10-25m,"Plastic, foam or nylon dominant",28-14
+IDS-048,Illegal dumpsite,108.20374,16.01255,Cam Le,3-5m2,,,,,0-10m,Burning reported,30-17
+IDS-049,Illegal dumpsite,108.17905,16.03483,Cam Le,10-20m2,,,,,Above 100m,Burning reported,25-22
+IDS-050,Illegal dumpsite,108.17715,16.03258,Cam Le,10-20m2,,,,,Above 100m,,24-21
+IDS-051,Illegal dumpsite,108.16694,16.04151,Lien Chieu,Above 20m2,,,,,Above 100m,No burning reported,22-23
+IDS-052,Illegal dumpsite,108.16621,16.04168,Lien Chieu,Above 20m2,,,,,Above 100m,Burning reported,22-23
+IDS-053,Illegal dumpsite,108.17936,16.03133,Cam Le,10-20m2,,,,,Above 100m,Burning reported,25-21
+IDS-054,Illegal dumpsite,108.17865,16.03473,Cam Le,5-7m2,,,,,Above 100m,,25-22
+IDS-055,Illegal dumpsite,108.16,16.05128,Lien Chieu,Above 20m2,,,,,10-25m,No burning reported,21-25
+IDS-056,Illegal dumpsite,108.15896,16.05343,Lien Chieu,Above 20m2,,,,,0-10m,No burning reported,20-26
+IDS-057,Illegal dumpsite,108.18393,16.03236,Cam Le,10-20m2,,,,,Above 100m,Burning reported,26-21
+IDS-058,Illegal dumpsite,108.16585,16.0496,Lien Chieu,Above 20m2,,,,,Above 100m,No burning reported,22-25
+IDS-059,Illegal dumpsite,108.18418,16.03155,Cam Le,Above 20m2,,,,,Above 100m,Burning reported,26-21
+IDS-060,Illegal dumpsite,108.18518,16.03266,Cam Le,10-20m2,,,,,Above 100m,,26-21
+IDS-061,Illegal dumpsite,108.1717,16.04275,Cam Le,3-5m2,,,,,0-10m,No burning reported,23-23
+IDS-062,Illegal dumpsite,108.1663,16.04269,Lien Chieu,Above 20m2,,,,,Above 100m,No burning reported,22-23
+IDS-063,Illegal dumpsite,108.21773,16.0099,Cam Le,Above 20m2,,,,,10-25m,Other note,33-16
+IDS-064,Illegal dumpsite,108.17675,16.04246,Cam Le,7-10m2,,,,,Above 100m,Burning reported,24-23
+IDS-065,Illegal dumpsite,108.18573,16.04069,Thanh Khe,3-5m2,,,,,Above 100m,,26-23
+IDS-066,Illegal dumpsite,108.17946,16.04262,Cam Le,7-10m2,,,,,0-10m,Burning reported,25-23
+IDS-067,Illegal dumpsite,108.18095,16.03809,Cam Le,10-20m2,,,,,Above 100m,Burning reported,25-22
+IDS-068,Illegal dumpsite,108.17957,16.04285,Cam Le,5-7m2,,,,,0-10m,Burning reported,25-23
+IDS-069,Illegal dumpsite,108.17972,16.0429,Cam Le,7-10m2,,,,,0-10m,Burning reported,25-24
+IDS-070,Illegal dumpsite,108.18018,16.0434,Cam Le,3-5m2,,,,,0-10m,Burning reported,25-24
+IDS-071,Illegal dumpsite,108.18031,16.04334,Cam Le,7-10m2,,,,,Above 100m,"Plastic, foam or nylon dominant",25-24
+IDS-072,Illegal dumpsite,108.17625,16.04427,Cam Le,10-20m2,,,,,Above 100m,Burning reported,24-24
+IDS-073,Illegal dumpsite,108.17733,16.04389,Cam Le,Above 20m2,,,,,Above 100m,Other note,24-24
+IDS-074,Illegal dumpsite,108.17792,16.04575,Cam Le,10-20m2,,,,,Above 100m,"Plastic, foam or nylon dominant",24-24
+IDS-075,Illegal dumpsite,108.17054,16.05365,Lien Chieu,10-20m2,,,,,Above 100m,Other note,23-26
+IDS-076,Illegal dumpsite,108.17956,16.05577,Cam Le,10-20m2,,,,,Above 100m,,25-26
+IDS-077,Illegal dumpsite,108.17947,16.05636,Cam Le,10-20m2,,,,,Above 100m,Burning reported,25-26
+IDS-078,Illegal dumpsite,108.17903,16.05753,Cam Le,Above 20m2,,,,,Above 100m,Burning reported,25-27
+IDS-079,Illegal dumpsite,108.23636,16.05135,Ngu Hanh Son,Above 20m2,,,,,Above 100m,Burning reported,37-25
+IDS-080,Illegal dumpsite,108.24695,16.0251,Ngu Hanh Son,3-5m2,,,,,Above 100m,No burning reported,39-19
+IDS-081,Illegal dumpsite,108.24095,16.02163,Ngu Hanh Son,5-7m2,,,,,25-100m,Burning reported,38-19
+IDS-082,Illegal dumpsite,108.23376,16.04908,Ngu Hanh Son,Above 20m2,,,,,25-100m,Construction waste present,36-25
+IDS-083,Illegal dumpsite,108.24303,16.0203,Ngu Hanh Son,10-20m2,,,,,Above 100m,No burning reported,38-18
+IDS-084,Illegal dumpsite,108.23629,16.04657,Ngu Hanh Son,5-7m2,,,,,Above 100m,,37-24
+IDS-085,Illegal dumpsite,108.23971,16.03688,Ngu Hanh Son,7-10m2,,,,,Above 100m,Burning reported,38-22
+IDS-086,Illegal dumpsite,108.2385,16.03701,Ngu Hanh Son,5-7m2,,,,,Above 100m,Burning reported,37-22
+IDS-087,Illegal dumpsite,108.24024,16.03839,Ngu Hanh Son,Above 20m2,,,,,Above 100m,Burning reported,38-22
+IDS-088,Illegal dumpsite,108.23917,16.04267,Ngu Hanh Son,5-7m2,,,,,Above 100m,,38-23
+IDS-089,Illegal dumpsite,108.23963,16.0424,Ngu Hanh Son,Above 20m2,,,,,Above 100m,Other note,38-23
+IDS-090,Illegal dumpsite,108.23811,16.04499,Ngu Hanh Son,Above 20m2,,,,,Above 100m,Burning reported,37-24
+IDS-091,Illegal dumpsite,108.24879,16.04724,Ngu Hanh Son,7-10m2,,,,,Above 100m,Burning reported,40-24
+IDS-092,Illegal dumpsite,108.24467,16.03913,Ngu Hanh Son,7-10m2,,,,,Above 100m,,39-22
+IDS-093,Illegal dumpsite,108.23924,16.03562,Ngu Hanh Son,7-10m2,,,,,25-100m,No burning reported,38-22
+IDS-094,Illegal dumpsite,108.24103,16.03513,Ngu Hanh Son,10-20m2,,,,,0-10m,No burning reported,38-22
+IDS-095,Illegal dumpsite,108.25742,16.02084,Ngu Hanh Son,Above 20m2,,,,,Above 100m,No burning reported,41-18
+IDS-096,Illegal dumpsite,108.24789,16.05088,Ngu Hanh Son,Above 20m2,,,,,Above 100m,,39-25
+IDS-097,Illegal dumpsite,108.23403,16.00236,Ngu Hanh Son,7-10m2,,,,,Above 100m,,36-14
+IDS-098,Illegal dumpsite,108.23356,16.00241,Ngu Hanh Son,10-20m2,,,,,Above 100m,,36-14
+IDS-099,Illegal dumpsite,108.23185,15.99811,Ngu Hanh Son,Above 20m2,,,,,Above 100m,No burning reported,36-13
+IDS-100,Illegal dumpsite,108.23228,15.99653,Ngu Hanh Son,Above 20m2,,,,,0-10m,No burning reported,36-13
+IDS-101,Illegal dumpsite,108.2374,16.00031,Ngu Hanh Son,10-20m2,,,,,10-25m,,37-14
+IDS-102,Illegal dumpsite,108.23238,15.99604,Ngu Hanh Son,Above 20m2,,,,,0-10m,No burning reported,36-13
+IDS-103,Illegal dumpsite,108.23082,15.9908,Ngu Hanh Son,3-5m2,,,,,0-10m,No burning reported,36-12
+IDS-104,Illegal dumpsite,108.23397,15.99254,Ngu Hanh Son,10-20m2,,,,,Above 100m,No burning reported,36-12
+IDS-105,Illegal dumpsite,108.2434,15.99116,Ngu Hanh Son,10-20m2,,,,,Above 100m,,38-12
+IDS-106,Illegal dumpsite,108.23531,16.01283,Ngu Hanh Son,10-20m2,,,,,25-100m,,37-17
+IDS-107,Illegal dumpsite,108.23548,16.01306,Ngu Hanh Son,7-10m2,,,,,25-100m,,37-17
+IDS-108,Illegal dumpsite,108.23786,16.01013,Ngu Hanh Son,7-10m2,,,,,Above 100m,,37-16
+IDS-109,Illegal dumpsite,108.23873,16.0094,Ngu Hanh Son,10-20m2,,,,,Above 100m,,37-16
+IDS-110,Illegal dumpsite,108.24524,16.00155,Ngu Hanh Son,10-20m2,,,,,Above 100m,,39-14
+IDS-111,Illegal dumpsite,108.23882,16.01283,Ngu Hanh Son,10-20m2,,,,,10-25m,,37-17
+IDS-112,Illegal dumpsite,108.24876,15.97891,Ngu Hanh Son,3-5m2,,,,,0-10m,No burning reported,39-9
+IDS-113,Illegal dumpsite,108.24271,16.01052,Ngu Hanh Son,3-5m2,,,,,0-10m,,38-16
+IDS-114,Illegal dumpsite,108.24256,16.01043,Ngu Hanh Son,10-20m2,,,,,Above 100m,,38-16
+IDS-115,Illegal dumpsite,108.23798,15.97537,Ngu Hanh Son,3-5m2,,,,,0-10m,Burning reported,37-8
+IDS-116,Illegal dumpsite,108.24721,16.00752,Ngu Hanh Son,10-20m2,,,,,Above 100m,,39-15
+IDS-117,Illegal dumpsite,108.2469,16.00741,Ngu Hanh Son,10-20m2,,,,,Above 100m,,39-15
+IDS-118,Illegal dumpsite,108.24165,15.97263,Ngu Hanh Son,3-5m2,,,,,0-10m,,38-8
+IDS-119,Illegal dumpsite,108.24052,16.00081,Ngu Hanh Son,10-20m2,,,,,25-100m,"Plastic, foam or nylon dominant",38-14
+IDS-120,Illegal dumpsite,108.24102,16.00096,Ngu Hanh Son,7-10m2,,,,,Above 100m,Burning reported,38-14
+IDS-121,Illegal dumpsite,108.23891,16.00924,Ngu Hanh Son,Above 20m2,,,,,Above 100m,,37-16
+IDS-122,Illegal dumpsite,108.24132,16.00751,Ngu Hanh Son,10-20m2,,,,,Above 100m,,38-15
+IDS-123,Illegal dumpsite,108.24821,15.99991,Ngu Hanh Son,5-7m2,,,,,Above 100m,,39-14
+IDS-124,Illegal dumpsite,108.24835,15.99935,Ngu Hanh Son,5-7m2,,,,,25-100m,,39-14
+IDS-125,Illegal dumpsite,108.25027,15.99782,Ngu Hanh Son,7-10m2,,,,,Above 100m,,40-13
+IDS-126,Illegal dumpsite,108.23644,16.00903,Ngu Hanh Son,10-20m2,,,,,Above 100m,Construction waste present,37-16
+IDS-127,Illegal dumpsite,108.23443,16.00598,Ngu Hanh Son,5-7m2,,,,,25-100m,,36-15
+IDS-128,Illegal dumpsite,108.23627,16.00607,Ngu Hanh Son,5-7m2,,,,,Above 100m,"Burning reported;Plastic, foam or nylon dominant",37-15
+IDS-129,Illegal dumpsite,108.25993,15.97588,Ngu Hanh Son,Above 20m2,,,,,10-25m,No burning reported,42-8
+IDS-130,Illegal dumpsite,108.25974,15.99171,Ngu Hanh Son,Above 20m2,,,,,10-25m,No burning reported,42-12
+IDS-131,Illegal dumpsite,108.26145,15.99018,Ngu Hanh Son,10-20m2,,,,,0-10m,No burning reported,42-12
+IDS-132,Illegal dumpsite,108.26112,15.98251,Ngu Hanh Son,10-20m2,,,,,25-100m,No burning reported,42-10
+IDS-133,Illegal dumpsite,108.26702,15.98385,Ngu Hanh Son,10-20m2,,,,,25-100m,No burning reported,43-10
+IDS-134,Illegal dumpsite,108.27104,15.98618,Ngu Hanh Son,Above 20m2,,,,,Above 100m,No burning reported,44-11
+IDS-135,Illegal dumpsite,108.25064,16.01399,Ngu Hanh Son,7-10m2,,,,,Above 100m,No burning reported,40-17
+IDS-136,Illegal dumpsite,108.25129,16.01186,Ngu Hanh Son,7-10m2,,,,,Above 100m,"No burning reported;Plastic, foam or nylon dominant",40-16
+IDS-137,Illegal dumpsite,108.25355,16.00651,Ngu Hanh Son,5-7m2,,,,,Above 100m,Waste scattered over several piles,41-15
+IDS-138,Illegal dumpsite,108.25471,16.00645,Ngu Hanh Son,7-10m2,,,,,Above 100m,Burning reported,41-15
+IDS-139,Illegal dumpsite,108.25519,16.00655,Ngu Hanh Son,7-10m2,,,,,Above 100m,No burning reported,41-15
+IDS-140,Illegal dumpsite,108.25651,16.0063,Ngu Hanh Son,5-7m2,,,,,Above 100m,Burning reported,41-15
+IDS-141,Illegal dumpsite,108.26238,16.00844,Ngu Hanh Son,10-20m2,,,,,25-100m,Other note,42-16
+IDS-142,Illegal dumpsite,108.2691,15.9788,Ngu Hanh Son,3-5m2,,,,,10-25m,,44-9
+IDS-143,Illegal dumpsite,108.23793,16.05491,Son Tra,5-7m2,,,,,10-25m,,37-26
+IDS-144,Illegal dumpsite,108.23793,16.05482,Son Tra,3-5m2,,,,,0-10m,No burning reported,37-26
+IDS-145,Illegal dumpsite,108.23682,16.05846,Son Tra,3-5m2,,,,,0-10m,No burning reported,37-27
+IDS-146,Illegal dumpsite,108.23309,16.05882,Son Tra,3-5m2,,,,,0-10m,,36-27
+IDS-147,Illegal dumpsite,108.2456,16.05764,Son Tra,Above 20m2,,,,,Above 100m,Burning reported,39-27
+IDS-148,Illegal dumpsite,108.24522,16.05943,Son Tra,10-20m2,,,,,Above 100m,"Plastic, foam or nylon dominant",39-27
+IDS-149,Illegal dumpsite,108.24489,16.05947,Son Tra,7-10m2,,,,,Above 100m,,39-27
+IDS-150,Illegal dumpsite,108.24257,16.05913,Son Tra,10-20m2,,,,,Above 100m,Other note,38-27
+IDS-151,Illegal dumpsite,108.24022,16.06154,Son Tra,Above 20m2,,,,,Above 100m,,38-27
+IDS-152,Illegal dumpsite,108.24241,16.05968,Son Tra,3-5m2,,,,,Above 100m,,38-27
+IDS-153,Illegal dumpsite,108.23945,16.06517,Son Tra,10-20m2,,,,,Above 100m,No burning reported,38-28
+IDS-154,Illegal dumpsite,108.24323,16.06435,Son Tra,5-7m2,,,,,0-10m,,38-28
+IDS-155,Illegal dumpsite,108.233,16.08413,Son Tra,7-10m2,,,,,10-25m,,36-32
+IDS-156,Illegal dumpsite,108.23957,16.09,Son Tra,10-20m2,,,,,Above 100m,,38-34
+IDS-157,Illegal dumpsite,108.23788,16.09138,Son Tra,10-20m2,,,,,Above 100m,,37-34
+IDS-158,Illegal dumpsite,108.23272,16.07306,Son Tra,5-7m2,,,,,Above 100m,,36-30
+IDS-159,Illegal dumpsite,108.23201,16.07335,Son Tra,Above 20m2,,,,,Above 100m,,36-30
+IDS-160,Illegal dumpsite,108.2313,16.07362,Son Tra,7-10m2,,,,,Above 100m,Other note,36-30
+IDS-161,Illegal dumpsite,108.23221,16.0733,Son Tra,Above 20m2,,,,,Above 100m,,36-30
+IDS-162,Illegal dumpsite,108.23424,16.072,Son Tra,10-20m2,,,,,Above 100m,Other note,37-30
+IDS-163,Illegal dumpsite,108.24117,16.07825,Son Tra,7-10m2,,,,,Above 100m,,38-31
+IDS-164,Illegal dumpsite,108.22959,16.09944,Son Tra,Above 20m2,,,,,Above 100m,,36-36
+IDS-165,Illegal dumpsite,108.25697,16.10297,Son Tra,10-20m2,,,,,10-25m,Burning reported,42-37
+IDS-166,Illegal dumpsite,108.25536,16.10344,Son Tra,Above 20m2,,,,,25-100m,Burning reported,41-37
+IDS-167,Illegal dumpsite,108.25552,16.10358,Son Tra,Above 20m2,,,,,25-100m,Burning reported,41-37
+IDS-168,Illegal dumpsite,108.25575,16.10217,Son Tra,Above 20m2,,,,,25-100m,No burning reported,41-36
+IDS-169,Illegal dumpsite,108.25579,16.10235,Son Tra,Above 20m2,,,,,25-100m,,41-36
+IDS-170,Illegal dumpsite,108.256,16.10245,Son Tra,Above 20m2,,,,,Above 100m,,41-36
+IDS-171,Illegal dumpsite,108.22217,16.03849,Hai Chau,5-7m2,,,,,Above 100m,,34-22
+IDS-172,Illegal dumpsite,108.21759,16.03743,Cam Le,5-7m2,,,,,Above 100m,Other note,33-22
+IDS-173,Illegal dumpsite,108.22097,16.03955,Hai Chau,3-5m2,,,,,Above 100m,"Plastic, foam or nylon dominant",34-23
+IDS-174,Illegal dumpsite,108.22062,16.03841,Hai Chau,3-5m2,,,,,Above 100m,Other note,34-22
+IDS-175,Illegal dumpsite,108.21014,16.04014,Cam Le,5-7m2,,,,,Above 100m,"Plastic, foam or nylon dominant",31-23
+IDS-176,Illegal dumpsite,108.21631,16.04955,Hai Chau,3-5m2,,,,,0-10m,Waste scattered over several piles,33-25
+IDS-177,Illegal dumpsite,108.21812,16.04113,Cam Le,5-7m2,,,,,Above 100m,,33-23
+IDS-178,Illegal dumpsite,108.21936,16.04311,Hai Chau,5-7m2,,,,,Above 100m,Construction waste present,33-23
+IDS-179,Illegal dumpsite,108.21926,16.05946,Hai Chau,3-5m2,,,,,0-10m,,33-27
+IDS-180,Illegal dumpsite,108.22364,16.05637,Hai Chau,3-5m2,,,,,10-25m,,34-26
+IDS-181,Illegal dumpsite,108.2223,16.03191,Hai Chau,7-10m2,,,,,0-10m,,34-21
+IDS-182,Illegal dumpsite,108.22216,16.0319,Hai Chau,3-5m2,,,,,0-10m,,34-21
+IDS-183,Illegal dumpsite,108.23257,16.03112,Hai Chau,3-5m2,,,,,25-100m,,36-21
+IDS-184,Illegal dumpsite,108.21904,16.09148,Hai Chau,Above 20m2,,,,,25-100m,,33-34
+IDS-185,Illegal dumpsite,108.21743,16.09317,Hai Chau,10-20m2,,,,,25-100m,,33-35
+IDS-186,Illegal dumpsite,108.2111,16.08015,Hai Chau,10-20m2,,,,,25-100m,Other note,32-32
+IDS-187,Illegal dumpsite,108.20461,16.06046,Hai Chau,5-7m2,,,,,Above 100m,,30-27
+IDS-188,Illegal dumpsite,108.2046,16.06046,Hai Chau,3-5m2,,,,,Above 100m,,30-27
+IDS-189,Illegal dumpsite,108.20424,16.06062,Hai Chau,7-10m2,,,,,Above 100m,,30-27
+IDS-190,Illegal dumpsite,108.20521,16.05753,Hai Chau,7-10m2,,,,,Above 100m,,30-27
+IDS-191,Illegal dumpsite,108.22398,16.04734,Hai Chau,7-10m2,,,,,25-100m,,34-24
+IDS-192,Illegal dumpsite,108.22408,16.04751,Hai Chau,Above 20m2,,,,,10-25m,,34-24
+IDS-193,Illegal dumpsite,108.22392,16.04815,Hai Chau,10-20m2,,,,,10-25m,,34-25
+IDS-194,Illegal dumpsite,108.22364,16.04855,Hai Chau,7-10m2,,,,,25-100m,,34-25
+IDS-195,Illegal dumpsite,108.22386,16.04527,Hai Chau,7-10m2,,,,,Above 100m,Burning reported,34-24
+IDS-196,Illegal dumpsite,108.22397,16.04355,Hai Chau,5-7m2,,,,,Above 100m,Burning reported,34-24
+IDS-197,Illegal dumpsite,108.22341,16.04244,Hai Chau,5-7m2,,,,,Above 100m,,34-23
+IDS-198,Illegal dumpsite,108.20812,16.03777,Hai Chau,5-7m2,,,,,Above 100m,,31-22
+IDS-199,Illegal dumpsite,108.20781,16.04411,Hai Chau,5-7m2,,,,,Above 100m,,31-24
+IDS-200,Illegal dumpsite,108.23015,16.03916,Hai Chau,5-7m2,,,,,25-100m,,36-23
+IDS-201,Illegal dumpsite,108.23019,16.03923,Hai Chau,3-5m2,,,,,Above 100m,,36-23
+IDS-202,Illegal dumpsite,108.2087,16.04991,Hai Chau,7-10m2,,,,,Above 100m,,31-25
+IDS-203,Illegal dumpsite,108.17812,16.07038,Thanh Khe,5-7m2,,,,,10-25m,Next to a river,25-30
+IDS-204,Illegal dumpsite,108.17299,16.07185,Lien Chieu,5-7m2,,,,,0-10m,Next to a river,23-30
+IDS-205,Illegal dumpsite,108.17004,16.07381,Lien Chieu,10-20m2,,,,,0-10m,Next to a river,23-30
+IDS-206,Illegal dumpsite,108.16724,16.0748,Lien Chieu,5-7m2,,,,,0-10m,Next to a river,22-31
+IDS-207,Illegal dumpsite,108.17378,16.0736,Thanh Khe,10-20m2,,,,,Above 100m,,24-30
+IDS-208,Illegal dumpsite,108.17424,16.07337,Thanh Khe,7-10m2,,,,,Above 100m,,24-30
+IDS-209,Illegal dumpsite,108.18364,16.06468,Thanh Khe,3-5m2,,,,,0-10m,,26-28
+IDS-210,Illegal dumpsite,108.19788,16.0695,Thanh Khe,3-5m2,,,,,0-10m,,29-29
+IDS-211,Illegal dumpsite,108.1838,16.04736,Thanh Khe,7-10m2,,,,,Above 100m,,26-24
+IDS-212,Illegal dumpsite,108.18539,16.05428,Thanh Khe,7-10m2,,,,,Above 100m,,26-26
+IDS-213,Illegal dumpsite,108.18626,16.05092,Thanh Khe,5-7m2,,,,,Above 100m,,26-25
+IDS-214,Illegal dumpsite,108.18455,16.04622,Thanh Khe,3-5m2,,,,,Above 100m,,26-24
+IDS-215,Illegal dumpsite,108.18639,16.04728,Thanh Khe,10-20m2,,,,,Above 100m,,26-24
+IDS-216,Illegal dumpsite,108.1883,16.04042,Thanh Khe,3-5m2,,,,,Above 100m,,27-23
+IDS-217,Illegal dumpsite,108.17943,16.06075,Thanh Khe,10-20m2,,,,,Above 100m,,25-27
+IDS-218,Illegal dumpsite,108.17524,16.07001,Thanh Khe,5-7m2,,,,,0-10m,Other note,24-30
+IDS-219,Illegal dumpsite,108.17524,16.06983,Thanh Khe,3-5m2,,,,,0-10m,,24-29
+IDS-220,Illegal dumpsite,108.17484,16.06964,Thanh Khe,7-10m2,,,,,0-10m,,24-29
+IDS-221,Illegal dumpsite,108.17459,16.0693,Thanh Khe,Above 20m2,,,,,0-10m,,24-29
+IDS-222,Illegal dumpsite,108.17413,16.06861,Thanh Khe,7-10m2,,,,,0-10m,,24-29
+IDS-223,Illegal dumpsite,108.17641,16.06409,Thanh Khe,7-10m2,,,,,Above 100m,,24-28
+IDS-224,Illegal dumpsite,108.17538,16.06471,Lien Chieu,3-5m2,,,,,Above 100m,,24-28
+IDS-225,Illegal dumpsite,108.17427,16.06781,Lien Chieu,10-20m2,,,,,25-100m,,24-29
+IDS-226,Illegal dumpsite,108.17521,16.06622,Thanh Khe,7-10m2,,,,,Above 100m,,24-29
+IDS-227,Illegal dumpsite,108.17578,16.06705,Thanh Khe,5-7m2,,,,,Above 100m,,24-29
+IDS-228,Illegal dumpsite,108.17847,16.06316,Thanh Khe,5-7m2,,,,,Above 100m,,25-28
+IDS-229,Illegal dumpsite,108.20197,16.06477,Thanh Khe,5-7m2,,,,,Above 100m,,30-28
+IDS-230,Illegal dumpsite,108.16609,16.07009,Lien Chieu,3-5m2,,,,,Above 100m,,22-30
+IDS-231,Illegal dumpsite,108.16621,16.07006,Lien Chieu,3-5m2,,,,,Above 100m,,22-30
+IDS-232,Illegal dumpsite,108.17083,16.06538,Lien Chieu,10-20m2,,,,,0-10m,,23-29
+IDS-233,Illegal dumpsite,108.17135,16.06122,Lien Chieu,7-10m2,,,,,Above 100m,,23-28
+IDS-234,Illegal dumpsite,108.17144,16.06075,Lien Chieu,7-10m2,,,,,Above 100m,,23-27
+IDS-235,Illegal dumpsite,108.17245,16.05979,Lien Chieu,5-7m2,,,,,Above 100m,,23-27
+IDS-236,Illegal dumpsite,108.17418,16.06123,Lien Chieu,7-10m2,,,,,0-10m,,24-28
+IDS-237,Illegal dumpsite,108.17336,16.06208,Lien Chieu,7-10m2,,,,,0-10m,,24-28
+IDS-238,Illegal dumpsite,108.17319,16.06232,Lien Chieu,5-7m2,,,,,0-10m,,23-28
+IDS-239,Illegal dumpsite,108.17322,16.06274,Lien Chieu,7-10m2,,,,,10-25m,,23-28
+IDS-240,Illegal dumpsite,108.17494,16.05965,Cam Le,5-7m2,,,,,0-10m,,24-27
+IDS-241,Illegal dumpsite,108.16966,16.06536,Lien Chieu,5-7m2,,,,,Above 100m,,23-29
+IDS-242,Illegal dumpsite,108.16891,16.06694,Lien Chieu,3-5m2,,,,,Above 100m,,23-29
+IDS-243,Illegal dumpsite,108.16933,16.06581,Lien Chieu,7-10m2,,,,,Above 100m,,23-29
+IDS-244,Illegal dumpsite,108.16905,16.06551,Lien Chieu,5-7m2,,,,,Above 100m,,23-29
+IDS-245,Illegal dumpsite,108.1688,16.0659,Lien Chieu,3-5m2,,,,,Above 100m,,23-29
+IDS-246,Illegal dumpsite,108.16514,16.06533,Lien Chieu,Above 20m2,,,,,Above 100m,,22-29
+IDS-247,Illegal dumpsite,108.16463,16.06557,Lien Chieu,Above 20m2,,,,,Above 100m,,22-29
+IDS-248,Illegal dumpsite,108.16473,16.06616,Lien Chieu,3-5m2,,,,,Above 100m,,22-29
+IDS-249,Illegal dumpsite,108.16411,16.06658,Lien Chieu,5-7m2,,,,,Above 100m,,22-29
+IDS-250,Illegal dumpsite,108.16435,16.06664,Lien Chieu,5-7m2,,,,,Above 100m,,22-29
+IDS-251,Illegal dumpsite,108.16536,16.06745,Lien Chieu,5-7m2,,,,,Above 100m,,22-29
+IDS-252,Illegal dumpsite,108.16429,16.06767,Lien Chieu,5-7m2,,,,,Above 100m,,22-29
+IDS-253,Illegal dumpsite,108.16154,16.06765,Lien Chieu,5-7m2,,,,,Above 100m,,21-29
+IDS-254,Illegal dumpsite,108.16154,16.06765,Lien Chieu,5-7m2,,,,,Above 100m,,21-29
+IDS-255,Illegal dumpsite,108.16128,16.06782,Lien Chieu,Above 20m2,,,,,Above 100m,,21-29
+IDS-256,Illegal dumpsite,108.16022,16.0678,Lien Chieu,7-10m2,,,,,Above 100m,,21-29
+IDS-257,Illegal dumpsite,108.16235,16.07072,Lien Chieu,7-10m2,,,,,Above 100m,,21-30
+IDS-258,Illegal dumpsite,108.16296,16.07174,Lien Chieu,5-7m2,,,,,Above 100m,,21-30
+IDS-259,Illegal dumpsite,108.16057,16.06918,Lien Chieu,5-7m2,,,,,Above 100m,,21-29
+IDS-260,Illegal dumpsite,108.18371,16.07362,Thanh Khe,3-5m2,,,,,25-100m,,26-30
+IDS-261,Illegal dumpsite,108.17009,16.06197,Lien Chieu,3-5m2,,,,,Above 100m,,23-28
+IDS-262,Illegal dumpsite,108.16937,16.06241,Lien Chieu,5-7m2,,,,,Above 100m,,23-28
+IDS-263,Illegal dumpsite,108.1573,16.06585,Lien Chieu,5-7m2,,,,,Above 100m,,20-29
+IDS-264,Illegal dumpsite,108.15727,16.06565,Lien Chieu,5-7m2,,,,,Above 100m,,20-29
+IDS-265,Illegal dumpsite,108.15796,16.06459,Lien Chieu,5-7m2,,,,,Above 100m,,20-28
+IDS-266,Illegal dumpsite,108.16415,16.06523,Lien Chieu,10-20m2,,,,,Above 100m,,22-28
+IDS-267,Illegal dumpsite,108.16389,16.06411,Lien Chieu,7-10m2,,,,,Above 100m,,21-28
+IDS-268,Illegal dumpsite,108.16414,16.06423,Lien Chieu,10-20m2,,,,,Above 100m,,22-28
+IDS-269,Illegal dumpsite,108.16472,16.06445,Lien Chieu,Above 20m2,,,,,Above 100m,,22-28
+IDS-270,Illegal dumpsite,108.17046,16.06424,Lien Chieu,5-7m2,,,,,Above 100m,,23-28
+IDS-271,Illegal dumpsite,108.16667,15.95889,Hoa Vang,3-5m2,,,,,0-10m,,22-5
+IDS-272,Illegal dumpsite,108.1046,16.03907,Hoa Vang,3-5m2,,,,,0-10m,Waste scattered over several piles,9-23
+IDS-273,Illegal dumpsite,108.15918,16.08278,Lien Chieu,3-5m2,,,,,0-10m,Burning reported,21-32
+IDS-274,Illegal dumpsite,108.18294,15.98848,Hoa Vang,5-7m2,,,,,Above 100m,,25-11
+IDS-275,Illegal dumpsite,108.17944,15.98803,Hoa Vang,5-7m2,,,,,Above 100m,,25-11
+IDS-276,Illegal dumpsite,108.16285,16.07732,Lien Chieu,10-20m2,,,,,0-10m,,21-31
+IDS-277,Illegal dumpsite,108.16247,16.07788,Lien Chieu,3-5m2,,,,,0-10m,,21-31
+IDS-278,Illegal dumpsite,108.16414,16.07918,Lien Chieu,Above 20m2,,,,,0-10m,,22-32
+IDS-279,Illegal dumpsite,108.16429,16.08126,Lien Chieu,10-20m2,,,,,0-10m,Burning reported,22-32
+IDS-280,Illegal dumpsite,108.16156,16.08071,Lien Chieu,Above 20m2,,,,,0-10m,Burning reported,21-32
+IDS-281,Illegal dumpsite,108.16154,15.95874,Hoa Vang,5-7m2,,,,,Above 100m,,21-5
+IDS-282,Illegal dumpsite,108.09654,16.0593,Hoa Vang,5-7m2,,,,,0-10m,No burning reported;Waste scattered over several piles,7-27
+IDS-283,Illegal dumpsite,108.17036,15.96351,Hoa Vang,3-5m2,,,,,0-10m,,23-6
+IDS-284,Illegal dumpsite,108.15795,16.0814,Lien Chieu,3-5m2,,,,,0-10m,,20-32
+IDS-285,Illegal dumpsite,108.15788,16.0855,Lien Chieu,10-20m2,,,,,0-10m,Burning reported,20-33
+IDS-286,Illegal dumpsite,108.15779,16.08559,Lien Chieu,10-20m2,,,,,0-10m,,20-33
+IDS-287,Illegal dumpsite,108.15769,16.08566,Lien Chieu,Above 20m2,,,,,0-10m,,20-33
+IDS-288,Illegal dumpsite,108.15738,16.08587,Lien Chieu,Above 20m2,,,,,0-10m,Other note,20-33
+IDS-289,Illegal dumpsite,108.15512,16.08739,Lien Chieu,Above 20m2,,,,,0-10m,,20-33
+IDS-290,Illegal dumpsite,108.17466,15.95818,Hoa Vang,3-5m2,,,,,Above 100m,,23-5
+IDS-291,Illegal dumpsite,108.15071,16.08301,Lien Chieu,Above 20m2,,,,,0-10m,,19-32
+IDS-292,Illegal dumpsite,108.16566,16.08168,Lien Chieu,Above 20m2,,,,,0-10m,,22-32
+IDS-293,Illegal dumpsite,108.17661,15.95574,Hoa Vang,5-7m2,,,,,Above 100m,,24-4
+IDS-294,Illegal dumpsite,108.17679,15.96136,Hoa Vang,5-7m2,,,,,Above 100m,,24-5
+IDS-295,Illegal dumpsite,108.16483,15.96176,Hoa Vang,3-5m2,,,,,Above 100m,,21-6
+IDS-296,Illegal dumpsite,108.14382,16.08806,Lien Chieu,10-20m2,,,,,Above 100m,Other note,17-34
+IDS-297,Illegal dumpsite,108.14163,16.09866,Lien Chieu,10-20m2,,,,,25-100m,,17-36
+IDS-298,Illegal dumpsite,108.14425,16.09574,Lien Chieu,10-20m2,,,,,25-100m,"Plastic, foam or nylon dominant",17-35
+IDS-299,Illegal dumpsite,108.1403,16.09378,Lien Chieu,10-20m2,,,,,Above 100m,"Plastic, foam or nylon dominant",17-35
+IDS-300,Illegal dumpsite,108.14195,16.0925,Lien Chieu,Above 20m2,,,,,Above 100m,,17-35
+IDS-301,Illegal dumpsite,108.14232,16.09286,Lien Chieu,10-20m2,,,,,Above 100m,,17-35
+IDS-302,Illegal dumpsite,108.14614,16.09256,Lien Chieu,Above 20m2,,,,,Above 100m,,18-35
+IDS-303,Illegal dumpsite,108.15322,16.08822,Lien Chieu,Above 20m2,,,,,Above 100m,,19-34
+IDS-304,Illegal dumpsite,108.16198,16.07652,Lien Chieu,3-5m2,,,,,0-10m,Other note,21-31
+IDS-305,Illegal dumpsite,108.16093,16.0762,Lien Chieu,10-20m2,,,,,0-10m,,21-31
+IDS-306,Illegal dumpsite,108.15668,16.08135,Lien Chieu,10-20m2,,,,,0-10m,,20-32
+IDS-307,Illegal dumpsite,108.17189,15.98483,Hoa Vang,3-5m2,,,,,Above 100m,,23-11
+IDS-308,Illegal dumpsite,108.17636,15.97912,Hoa Vang,3-5m2,,,,,Above 100m,,24-9
+IDS-309,Illegal dumpsite,108.17722,15.97979,Hoa Vang,7-10m2,,,,,Above 100m,,24-10
+IDS-310,Illegal dumpsite,108.1801,15.97177,Hoa Vang,5-7m2,,,,,Above 100m,,25-8
+IDS-311,Illegal dumpsite,108.1801,15.97177,Hoa Vang,3-5m2,,,,,Above 100m,,25-8
+IDS-312,Illegal dumpsite,108.13308,16.10828,Lien Chieu,Above 20m2,,,,,25-100m,Burning reported,15-38
+IDS-313,Illegal dumpsite,108.13272,16.10834,Lien Chieu,10-20m2,,,,,25-100m,,15-38
+IDS-314,Illegal dumpsite,108.13268,16.10672,Lien Chieu,Above 20m2,,,,,Above 100m,,15-38
+IDS-315,Illegal dumpsite,108.13013,16.10253,Lien Chieu,5-7m2,,,,,Above 100m,,14-37
+IDS-316,Illegal dumpsite,108.13532,16.09659,Lien Chieu,5-7m2,,,,,Above 100m,,15-36
+IDS-317,Illegal dumpsite,108.14386,15.95406,Hoa Vang,5-7m2,,,,,Above 100m,,17-4
+IDS-318,Illegal dumpsite,108.14981,16.08652,Lien Chieu,3-5m2,,,,,0-10m,,19-33
+IDS-319,Illegal dumpsite,108.14981,16.08652,Lien Chieu,3-5m2,,,,,0-10m,,19-33
+IDS-320,Illegal dumpsite,108.15019,16.08694,Lien Chieu,5-7m2,,,,,0-10m,,19-33
+IDS-321,Illegal dumpsite,108.15019,16.08694,Lien Chieu,3-5m2,,,,,0-10m,,19-33
+IDS-322,Illegal dumpsite,108.15102,16.08927,Lien Chieu,Above 20m2,,,,,0-10m,,19-34
+IDS-323,Illegal dumpsite,108.15199,16.09025,Lien Chieu,Above 20m2,,,,,0-10m,,19-34
+IDS-324,Illegal dumpsite,108.15302,16.08955,Lien Chieu,10-20m2,,,,,0-10m,,19-34
+IDS-325,Illegal dumpsite,108.11397,16.08132,Hoa Vang,7-10m2,,,,,Above 100m,,11-32
+IDS-326,Illegal dumpsite,108.11557,16.07978,Hoa Vang,7-10m2,,,,,Above 100m,Other note,11-32
+IDS-327,Illegal dumpsite,108.11619,16.07901,Hoa Vang,5-7m2,,,,,Above 100m,,11-32
+IDS-328,Illegal dumpsite,108.11407,16.07766,Hoa Vang,3-5m2,,,,,10-25m,No burning reported,11-31
+IDS-329,Illegal dumpsite,108.10781,16.06804,Hoa Vang,3-5m2,,,,,0-10m,No burning reported,9-29
+IDS-330,Illegal dumpsite,108.1539,16.06817,Lien Chieu,10-20m2,,,,,0-10m,,19-29
+IDS-331,Illegal dumpsite,108.17105,16.05944,Lien Chieu,3-5m2,,,,,0-10m,,23-27
+IDS-332,Illegal dumpsite,108.17078,16.06369,Lien Chieu,5-7m2,,,,,0-10m,,23-28
+IDS-333,Illegal dumpsite,108.16302,16.07186,Lien Chieu,10-20m2,,,,,0-10m,,21-30
+IDS-334,Illegal dumpsite,108.16132,16.06783,Lien Chieu,Above 20m2,,,,,25-100m,,21-29
+IDS-335,Illegal dumpsite,108.16501,16.06542,Lien Chieu,Above 20m2,,,,,25-100m,Other note,22-29
+IDS-336,Illegal dumpsite,108.16538,16.0674,Lien Chieu,10-20m2,,,,,25-100m,,22-29
+IDS-337,Illegal dumpsite,108.14133,15.9595,Hoa Vang,3-5m2,,,,,10-25m,Burning reported,16-5
+IDS-338,Illegal dumpsite,108.14206,15.94674,Hoa Vang,5-7m2,,,,,Above 100m,,16-2
+IDS-339,Illegal dumpsite,108.1426,15.94471,Hoa Vang,5-7m2,,,,,Above 100m,,17-2
+IDS-340,Illegal dumpsite,108.1401,15.94047,Hoa Vang,3-5m2,,,,,Above 100m,,16-1
+IDS-341,Illegal dumpsite,108.1398,15.94062,Hoa Vang,3-5m2,,,,,Above 100m,,16-1
+IDS-342,Illegal dumpsite,108.14942,15.96653,Hoa Vang,3-5m2,,,,,Above 100m,,18-7
+IDS-343,Illegal dumpsite,108.12918,16.09068,Lien Chieu,5-7m2,,,,,Above 100m,Burning reported,14-34
+IDS-344,Illegal dumpsite,108.13225,16.0894,Lien Chieu,5-7m2,,,,,Above 100m,Burning reported,15-34
+IDS-345,Illegal dumpsite,108.13345,16.09019,Lien Chieu,5-7m2,,,,,Above 100m,Burning reported,15-34
+IDS-346,Illegal dumpsite,108.12677,16.08818,Lien Chieu,5-7m2,,,,,Above 100m,Burning reported,14-34
+IDS-347,Illegal dumpsite,108.12385,16.08927,Lien Chieu,7-10m2,,,,,Above 100m,Burning reported,13-34
+IDS-348,Illegal dumpsite,108.14956,15.96669,Hoa Vang,3-5m2,,,,,Above 100m,,18-7
+IDS-349,Illegal dumpsite,108.15223,15.9644,Hoa Vang,3-5m2,,,,,25-100m,,19-6
+IDS-350,Illegal dumpsite,108.14996,15.96893,Hoa Vang,3-5m2,,,,,Above 100m,,18-7
+IDS-351,Illegal dumpsite,108.14728,15.97037,Hoa Vang,5-7m2,,,,,Above 100m,,18-8
+IDS-352,Illegal dumpsite,108.12685,16.0845,Lien Chieu,5-7m2,,,,,Above 100m,Burning reported,14-33
+IDS-353,Illegal dumpsite,108.12745,16.08396,Lien Chieu,7-10m2,,,,,Above 100m,Burning reported,14-33
+IDS-354,Illegal dumpsite,108.12791,16.0836,Lien Chieu,10-20m2,,,,,Above 100m,Burning reported,14-33
+IDS-355,Illegal dumpsite,108.12843,16.08317,Lien Chieu,10-20m2,,,,,Above 100m,Burning reported,14-33
+IDS-356,Illegal dumpsite,108.13125,16.08086,Lien Chieu,7-10m2,,,,,Above 100m,Burning reported,15-32
+IDS-357,Illegal dumpsite,108.13502,16.07886,Lien Chieu,7-10m2,,,,,Above 100m,,15-32
+IDS-358,Illegal dumpsite,108.14785,15.97309,Hoa Vang,5-7m2,,,,,Above 100m,,18-8
+IDS-359,Illegal dumpsite,108.13778,16.08441,Lien Chieu,7-10m2,,,,,Above 100m,Burning reported,16-33
+IDS-360,Illegal dumpsite,108.13435,16.08559,Lien Chieu,5-7m2,,,,,Above 100m,,15-33
+IDS-361,Illegal dumpsite,108.13859,15.99671,Hoa Vang,10-20m2,,,,,25-100m,,16-13
+IDS-362,Illegal dumpsite,108.13643,15.99797,Hoa Vang,3-5m2,,,,,0-10m,,15-14
+IDS-363,Illegal dumpsite,108.13548,15.99818,Hoa Vang,3-5m2,,,,,0-10m,,15-14
+IDS-364,Illegal dumpsite,108.13436,15.99872,Hoa Vang,3-5m2,,,,,0-10m,,15-14
+IDS-365,Illegal dumpsite,108.10621,15.97964,Hoa Vang,3-5m2,,,,,Above 100m,,9-10
+IDS-366,Illegal dumpsite,108.13225,15.99786,Hoa Vang,3-5m2,,,,,Above 100m,,15-14
+IDS-367,Illegal dumpsite,108.16354,16.07672,Lien Chieu,3-5m2,,,,,0-10m,Burning reported,21-31
+IDS-368,Illegal dumpsite,108.13167,15.99387,Hoa Vang,7-10m2,,,,,Above 100m,,14-13
+IDS-369,Illegal dumpsite,108.16487,16.07586,Lien Chieu,Above 20m2,,,,,0-10m,Other note,22-31
+IDS-370,Illegal dumpsite,108.16476,16.07471,Lien Chieu,10-20m2,,,,,0-10m,,22-31
+IDS-371,Illegal dumpsite,108.16372,16.07536,Lien Chieu,Above 20m2,,,,,0-10m,,21-31
+IDS-372,Illegal dumpsite,108.16738,16.07418,Lien Chieu,10-20m2,,,,,0-10m,,22-30
+IDS-373,Illegal dumpsite,108.17051,16.07302,Lien Chieu,10-20m2,,,,,0-10m,,23-30
+IDS-374,Illegal dumpsite,108.1729,16.06815,Lien Chieu,10-20m2,,,,,0-10m,,23-29
+IDS-375,Illegal dumpsite,108.12399,15.97253,Hoa Vang,3-5m2,,,,,Above 100m,,13-8
+IDS-376,Illegal dumpsite,108.20462,15.99953,Hoa Vang,5-7m2,,,,,Above 100m,,30-14
+IDS-377,Illegal dumpsite,108.20563,15.99422,Hoa Vang,5-7m2,,,,,0-10m,,30-13
+IDS-378,Illegal dumpsite,108.20632,15.99375,Hoa Vang,3-5m2,,,,,0-10m,,30-13
+IDS-379,Illegal dumpsite,108.13392,15.9751,Hoa Vang,7-10m2,,,,,Above 100m,,15-9
+IDS-380,Illegal dumpsite,108.10351,15.97299,Hoa Vang,5-7m2,,,,,Above 100m,Burning reported,8-8
+IDS-381,Illegal dumpsite,108.20823,15.95795,Hoa Vang,10-20m2,,,,,0-10m,,31-5
+IDS-382,Illegal dumpsite,108.17182,15.97739,Hoa Vang,3-5m2,,,,,Above 100m,,23-9
+IDS-383,Illegal dumpsite,108.17157,15.97785,Hoa Vang,3-5m2,,,,,Above 100m,,23-9
+TS-001,Municipal transfer station,108.13895,16.08368,Lien Chieu,300-500 m2,,,,,,,16-33
