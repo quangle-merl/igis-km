@@ -1,0 +1,57 @@
+/* Components shared by all iGIS pages. */
+
+.ig { --brand-coral: #FF5F4A; --brand-charcoal: #414253; --brand-blue: #51B8DE; --brand-green: #3BC466; display: flex; flex-direction: column; gap: var(--cds-gap-lg); font-family: Arial, var(--font-sans), sans-serif; color: var(--color-fg); }
+.ig-brand { display: flex; align-items: center; gap: 10px; font-size: var(--cds-font-size-caption); letter-spacing: 0.06em; text-transform: uppercase; color: var(--brand-coral); font-weight: 700; margin: 0 0 var(--cds-gap-xs); }
+.ig-brand::before { content: ''; width: 28px; height: 4px; background: var(--brand-coral); border-radius: 2px; }
+.ig-title { font-family: Arial, var(--font-sans), sans-serif; font-weight: 700; font-size: var(--cds-font-size-title); margin: 0; line-height: 1.2; }
+.ig-lede { font-size: var(--cds-font-size-heading); margin: var(--cds-gap-sm) 0 0; line-height: 1.45; max-width: 62em; }
+.ig-sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 0; line-height: 1.5; }
+.ig-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); gap: var(--cds-gap-md); }
+.ig-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
+.ig-kpis .ig-card { border-top: 4px solid var(--brand-coral); }
+.ig-kpi-num { font-weight: 700; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; display: block; min-height: 1.2em; }
+.ig-kpi-lbl { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0 0; }
+.ig-part { font-size: var(--cds-font-size-caption); letter-spacing: 0.06em; text-transform: uppercase; color: var(--brand-coral); font-weight: 700; margin: var(--cds-gap-md) 0 calc(-1 * var(--cds-gap-sm)); border-top: 1px solid var(--color-border-line); padding-top: var(--cds-gap-md); }
+.ig-h2 { font-size: var(--cds-font-size-heading); font-weight: 700; margin: 0 0 var(--cds-gap-xs); }
+.ig-sub-h { font-size: var(--cds-font-size-body); font-weight: 700; margin: var(--cds-gap-md) 0 var(--cds-gap-xs); }
+.ig-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-sm); line-height: 1.45; }
+.ig-text { font-size: var(--cds-font-size-body); line-height: 1.5; margin: 0 0 var(--cds-gap-sm); }
+.ig-controls { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm) var(--cds-gap-md); align-items: center; margin-bottom: var(--cds-gap-sm); font-size: var(--cds-font-size-caption); }
+.ig-controls label { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+.ig-sw { display: inline-block; width: 10px; height: 10px; border-radius: 50%; box-sizing: border-box; }
+.ig-sw.sq { border-radius: 2px; }
+.ig-sw.line { width: 14px; height: 2px; border-radius: 0; }
+.ig-chart { position: relative; width: 100%; min-height: 200px; }
+.ig-map { min-height: 420px; }
+.ig-chart svg { display: block; overflow: visible; }
+.ig-chart text { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); font-family: Arial, var(--font-sans), sans-serif; }
+.ig-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 6px 9px; font-size: var(--cds-font-size-caption); line-height: 1.4; max-width: 260px; z-index: 5; }
+.ig-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--cds-gap-md); }
+.ig-table-wrap { overflow-x: auto; }
+.ig-table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-body); }
+.ig-table th, .ig-table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
+.ig-table th { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-weight: 700; }
+.ig-table td.num, .ig-table th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.ig-table.compact { font-size: var(--cds-font-size-caption); }
+.ig-table td:first-child { white-space: nowrap; }
+#lessons-table td:first-child, #functions-table td:first-child { white-space: normal; }
+.ig-table a { color: var(--brand-coral); }
+.ig-tag { display: inline-block; font-size: var(--cds-font-size-caption); padding: 1px 7px; border-radius: 999px; border: 1px solid var(--color-border-line); white-space: nowrap; }
+.ig-uses { list-style: none; margin: 0; padding: 0; }
+.ig-use { display: grid; grid-template-columns: 92px 1fr; gap: var(--cds-gap-md); padding: var(--cds-gap-sm) 0; border-bottom: 1px solid var(--color-border-line); }
+.ig-use-when { font-weight: 700; color: var(--brand-coral); font-size: var(--cds-font-size-body); }
+.ig-use-who { font-weight: 700; font-size: var(--cds-font-size-body); margin-bottom: 2px; }
+.ig-list { margin: 0; padding-left: 1.2em; font-size: var(--cds-font-size-body); line-height: 1.55; }
+.ig-list li { margin-bottom: 4px; }
+.ig-details { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); line-height: 1.5; }
+.ig-details summary { cursor: pointer; color: var(--color-fg); font-weight: 700; }
+.ig-details ul { margin: var(--cds-gap-xs) 0 0; padding-left: 1.2em; }
+.ig-chips { margin: 0 0 var(--cds-gap-xs); display: flex; gap: 6px; flex-wrap: wrap; }
+.ig-chip { display: inline-block; font-size: var(--cds-font-size-caption); font-weight: 700; padding: 1px 8px; border-radius: 999px; color: #fff; }
+.ig-chip.me { background: #FF5F4A; } .ig-chip.km { background: #414253; } .ig-chip.pm { background: #2F9E5A; }
+.ig-barcell { display: flex; align-items: center; gap: 8px; min-width: 140px; }
+.ig-bar { flex: 1; height: 10px; background: var(--cds-chart-grid); border-radius: 2px; overflow: hidden; }
+.ig-bar span { display: block; height: 100%; }
+.ig-testrow td { font-style: italic; color: var(--color-fg-muted); border-bottom: 2px solid var(--color-border-line); }
+.ig-heat { color: var(--color-fg); }
+.ig-cite { border-left: 3px solid var(--brand-coral); padding-left: var(--cds-gap-sm); margin-top: var(--cds-gap-sm); }
