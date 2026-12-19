@@ -11,7 +11,7 @@ iGIS-KM links three things that programme teams usually keep apart: **where** se
 
 | Folder | Contents |
 |---|---|
-| [`site/`](site/) | The static website: Da Nang dashboard, Nha Trang extension, six-city comparison, guideline summary and publications |
+| [`site/`](site/) | The static website: Da Nang dashboard, Nha Trang extension, six-city comparison, guideline summary, publications and a question-and-answer page (Ask iGIS-KM) |
 | [`data/`](data/) | Public datasets behind the dashboards, with a data dictionary |
 | [`analysis/`](analysis/) | Python scripts that turn the source datasets into the published files |
 | [`docs/`](docs/) | Methods and data-protection rules |
@@ -43,7 +43,7 @@ See [`analysis/README.md`](analysis/README.md). The scripts expect the original 
 
 ## Data protection
 
-No names, phone numbers or exact locations of private businesses are published. Junk shops, mini material recovery facilities and the aggregator appear only as counts per 500 m grid cell; free-text field notes are coded into themes. The full rules are in [`docs/data-protection.md`](docs/data-protection.md).
+No names, phone numbers or exact locations of private businesses are published. Junk shops, mini material recovery facilities and the aggregator appear only as counts by district, or per 1 km grid cell where a cell holds 5 or more; free-text field notes are coded into themes. The full rules are in [`docs/data-protection.md`](docs/data-protection.md).
 
 ## Status
 
