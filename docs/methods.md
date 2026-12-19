@@ -23,7 +23,7 @@ Field teams mapped waste points across the city in 2022 with mobile forms. Each 
 
 ### Triangulation with the city list
 
-The 2020 city list of scrap-purchasing facilities is compared with the 2022 field mapping by district and by 500 m cell, to show where each source records facilities the other does not.
+The 2020 city list of scrap-purchasing facilities is compared with the 2022 field mapping by district and by grid cell, to show where each source records facilities the other does not.
 
 ## Nha Trang extension (2024)
 
