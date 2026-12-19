@@ -14,7 +14,7 @@ pip install -r requirements.txt
 
 ## Run order
 
-Run from one working directory, with `out` as the output folder. `extend.py` reads `out/districts.json` and `out/junkshops.json`, which `prep.py` writes.
+Run from one working directory, with `out` as the output folder. Copy the outputs into the site folder and run `suppress.py` last: it rewrites the cell-level files so that no published file shows fewer than 5 private businesses in a cell. `extend.py` reads `out/districts.json` and `out/junkshops.json`, which `prep.py` writes.
 
 | Step | Script | Arguments | Output |
 |---|---|---|---|
@@ -24,6 +24,7 @@ Run from one working directory, with `out` as the output folder. `extend.py` rea
 | 4 | `compose_cities.py` | `<COMPOSE database dir> <out json>` | District indicators for six cities |
 | 5 | `extend.py` | `<final dataset dir> <city list 2020 json> <COMPOSE indicators json> out` | Da Nang triangulation, Nha Trang extension and the COMPOSE benchmark |
 | 6 | `compose_geo.py` | `<COMPOSE database dir> <dvhcvn gis dir> <out json>` | District polygons with indicator values for the city map |
+| 7 | `suppress.py` | `<site folder>` | Applies small-cell suppression: private businesses per 1 km cell only where a cell holds 5 or more, district and ward totals, Gi* without point counts |
 
 `compose_geo.py` reuses the indicator definitions in `compose_cities.py`, so keep the two files in the same folder.
 
