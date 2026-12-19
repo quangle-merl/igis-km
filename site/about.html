@@ -20,7 +20,7 @@
 <body>
 <header class="site-bar"><div class="site-bar-in">
   <a class="site-mark" href="index.html">iGIS-KM <span>· Integrated GIS into Knowledge Management</span></a>
-  <nav class="site-nav" aria-label="Site"><a href="index.html">Home</a><a href="danang/index.html">Da Nang</a><a href="nhatrang.html">Nha Trang</a><a href="cities.html">Vietnamese cities</a><a href="guideline.html">Guideline</a><a href="publications.html">Publications</a><a href="about.html" aria-current="page">About</a></nav>
+  <nav class="site-nav" aria-label="Site"><a href="index.html">Home</a><a href="danang/index.html">Da Nang</a><a href="nhatrang.html">Nha Trang</a><a href="cities.html">Vietnamese cities</a><a href="guideline.html">Guideline</a><a href="publications.html">Publications</a><a href="ask.html">Ask iGIS-KM</a><a href="about.html" aria-current="page">About</a></nav>
 </div></header>
 <main class="site-main"><article class="doc">
 <p class="kicker">iGIS-KM · About</p>
@@ -41,7 +41,7 @@
 <p>I am Quang Ngoc Le. I designed iGIS and wrote its guideline, led the Da Nang pilot within the PwP project, organised the field collaborators who extended it to Nha Trang, and am now developing it into iGIS-KM. My background is in MERL and knowledge management for international development programmes; I hold a PhD in Information Studies from Khon Kaen University.</p>
 
 <h2 id="rules">Data rules</h2>
-<p>Every source is published under the same rules (iGIS Guideline, Table 10.1). Names, phone numbers and street addresses are removed. Private businesses are shown only as counts per 500 m cell (WGS 84 / UTM zone 49N) or per administrative unit. Public sites such as dumpsites and municipal collection points are shown as points. Free-text field notes are coded into themes and only the themes are shared. Secondary data are summarised and cited where they are used, not redistributed.</p>
+<p>Every source is published under the same rules (iGIS Guideline, Table 10.1). Names, phone numbers and street addresses are removed. Private businesses are shown only as counts per administrative unit, or per 1 km cell (WGS 84 / UTM zone 49N) where a cell holds 5 or more. Public sites such as dumpsites and municipal collection points are shown as points. Free-text field notes are coded into themes and only the themes are shared. Secondary data are summarised and cited where they are used, not redistributed.</p>
 
 <h2 id="code">Code</h2>
 <p>The scripts that produced every published figure are kept with the site: <code>prep.py</code>, <code>spatialstats.py</code> and <code>knowledge.py</code> for Da Nang, <code>extend.py</code> for Nha Trang and the city's records, and <code>compose_cities.py</code> for the secondary data. Raw data are not included.</p>

@@ -20,21 +20,21 @@
 <body>
 <header class="site-bar"><div class="site-bar-in">
   <a class="site-mark" href="index.html">iGIS-KM <span>· Integrated GIS into Knowledge Management</span></a>
-  <nav class="site-nav" aria-label="Site"><a href="index.html">Home</a><a href="danang/index.html">Da Nang</a><a href="nhatrang.html" aria-current="page">Nha Trang</a><a href="cities.html">Vietnamese cities</a><a href="guideline.html">Guideline</a><a href="publications.html">Publications</a><a href="about.html">About</a></nav>
+  <nav class="site-nav" aria-label="Site"><a href="index.html">Home</a><a href="danang/index.html">Da Nang</a><a href="nhatrang.html" aria-current="page">Nha Trang</a><a href="cities.html">Vietnamese cities</a><a href="guideline.html">Guideline</a><a href="publications.html">Publications</a><a href="ask.html">Ask iGIS-KM</a><a href="about.html">About</a></nav>
 </div></header>
 <main class="site-main"><div class="ig">
 <header>
   <p class="ig-brand">iGIS extension · Nha Trang, Khanh Hoa</p>
   <h1 class="ig-title">Nha Trang: the informal plastic chain on the map</h1>
   <p class="ig-lede">In April–May 2024 a network of field collaborators mapped the scrap-purchasing facilities of Nha Trang and sampled the waste of households, hotels, a restaurant and a business. The data were used to estimate how much plastic the city generates and how much of it the informal chain recovers.</p>
-  <p class="ig-sub">Facility names, owners and street addresses are not published; facilities are shown as counts per 500 m cell (WGS 84 / UTM zone 49N) and per ward or commune.</p>
+  <p class="ig-sub">Facility names, owners and street addresses are not published; facilities are shown as counts per ward or commune, and per 1 km cell (WGS 84 / UTM zone 49N) only where a cell holds 5 or more.</p>
 </header>
 <section class="ig-kpis"><div class="ig-card"><span class="ig-kpi-num">97</span><p class="ig-kpi-lbl">Scrap-purchasing facilities mapped, five types</p></div><div class="ig-card"><span class="ig-kpi-num">21 of 25</span><p class="ig-kpi-lbl">Wards and communes with at least one facility</p></div><div class="ig-card"><span class="ig-kpi-num">85.2 t</span><p class="ig-kpi-lbl">Plastic waste generated per day (estimate)</p></div><div class="ig-card"><span class="ig-kpi-num">6.96 t</span><p class="ig-kpi-lbl">Plastic recovered per day by the informal chain, about 8.2%</p></div><div class="ig-card"><span class="ig-kpi-num">4.3%</span><p class="ig-kpi-lbl">Share of low-value plastic in what level-1 junk shops handle</p></div></section>
 
 <div class="ig-two">
   <section class="ig-card" id="nt-map-section"><p class="ig-chips"><span class="ig-chip pm">Project management</span><span class="ig-chip me">M&amp;E</span></p>
     <h2 class="ig-h2">Where the facilities are</h2>
-    <p class="ig-note">Number of facilities per 500 m cell. Point at a cell or a ward for counts.</p>
+    <p class="ig-note">Facilities per ward or commune (shading) and 1 km cells with 5 or more facilities (squares). Point at a cell or a ward for counts.</p>
     <p class="ig-controls"><span><span class="ig-sw sq" style="background:#FFD3CC"></span> 1</span><span><span class="ig-sw sq" style="background:#FF8F80"></span> 2</span><span><span class="ig-sw sq" style="background:#FF5F4A"></span> 3–4</span><span><span class="ig-sw sq" style="background:#B8321F"></span> 5 or more</span></p>
     <div class="ig-chart ig-map" id="nt-map"></div>
   </section>
@@ -89,11 +89,12 @@
 (async () => {
   const [wards, d] = await Promise.all([IGMap.json('data/nt_wards.geojson'), IGMap.json('data/nt_facilities.json')]);
   const byWard = new Map(d.wards.map((w) => [w.ward, w]));
-  const col = (n) => n >= 5 ? '#B8321F' : n >= 3 ? '#FF5F4A' : n === 2 ? '#FF8F80' : '#FFD3CC';
+  const col = (n) => n >= 10 ? '#B8321F' : '#FF5F4A';
+  const wardFill = (f) => { const n = (byWard.get(f.properties.ward) || {}).n || 0; return n >= 10 ? '#F2C4BC' : n >= 5 ? '#F8DDD8' : n >= 1 ? '#FBEDEA' : '#f3f1ec'; };
   const draw = () => IGMap.draw(document.getElementById('nt-map'), {
-    polys: wards, labelProp: 'ward', labelFilter: (f) => (byWard.get(f.properties.ward) || {}).n >= 8, cells: d.cells,
-    fill: (c) => col(c.n), label: 'Scrap-purchasing facilities per 500 m cell, Nha Trang',
-    tipLines: (c) => ['500 m cell', c.n + ' facilities', 'Level 1: ' + c.level1 + ' · Level 2: ' + c.level2 + ' · Specialised: ' + c.specialised],
+    polys: wards, labelProp: 'ward', labelFilter: (f) => (byWard.get(f.properties.ward) || {}).n >= 8, cells: d.cells, polyFill: wardFill, cellM: 1000,
+    fill: (c) => col(c.n), label: 'Scrap-purchasing facilities per ward and per 1 km cell, Nha Trang',
+    tipLines: (c) => ['1 km cell', c.n + ' facilities'],
     polyTip: (f) => { const w = byWard.get(f.properties.ward) || { n: 0 }; return [f.properties.ward, w.n + ' facilities']; },
   });
   draw(); IGMap.onResize(draw);
