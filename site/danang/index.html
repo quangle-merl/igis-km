@@ -20,7 +20,7 @@
 <body>
 <header class="site-bar"><div class="site-bar-in">
   <a class="site-mark" href="../index.html">iGIS-KM <span>· Integrated GIS into Knowledge Management</span></a>
-  <nav class="site-nav" aria-label="Site"><a href="../index.html">Home</a><a href="../danang/index.html" aria-current="page">Da Nang</a><a href="../nhatrang.html">Nha Trang</a><a href="../cities.html">Vietnamese cities</a><a href="../guideline.html">Guideline</a><a href="../publications.html">Publications</a><a href="../about.html">About</a></nav>
+  <nav class="site-nav" aria-label="Site"><a href="../index.html">Home</a><a href="../danang/index.html" aria-current="page">Da Nang</a><a href="../nhatrang.html">Nha Trang</a><a href="../cities.html">Vietnamese cities</a><a href="../guideline.html">Guideline</a><a href="../publications.html">Publications</a><a href="../ask.html">Ask iGIS-KM</a><a href="../about.html">About</a></nav>
 </div></header>
 <main class="site-main">
 <p id="load-error" class="site-alert" hidden>The data files could not be loaded. If you opened this page from your disk, serve the folder over HTTP instead (see README).</p>
@@ -45,11 +45,11 @@
 
   <section id="map-section" class="ig-card">
     <h2 class="ig-h2">Where the waste points are, by class</h2>
-    <p class="ig-note">Dumpsites and public collection sites are shown as points. Junk shops, mini-MRFs and the aggregator are private businesses, so they are shown only as counts per 500 m cell, following the data rules in the iGIS Guideline. Point at a dot or cell for its attributes.</p>
+    <p class="ig-note">Dumpsites and public collection sites are shown as points. Junk shops, mini-MRFs and the aggregator are private businesses, so they are shown only as counts per 1 km cell, and only where a cell holds 5 or more businesses (iGIS Guideline, Section 10.3). The others are counted in the district totals. Point at a dot or cell for its attributes.</p>
     <div class="ig-controls" id="map-controls">
       <label><input type="checkbox" data-layer="ids" checked><span class="ig-sw" data-sw="ids"></span>Illegal dumpsites</label>
       <label><input type="checkbox" data-layer="mcp" checked><span class="ig-sw" data-sw="mcp"></span>Municipal collection points</label>
-      <label><input type="checkbox" data-layer="grid" checked><span class="ig-sw sq" data-sw="grid"></span>Junk shops and other businesses (per 500 m cell)</label>
+      <label><input type="checkbox" data-layer="grid" checked><span class="ig-sw sq" data-sw="grid"></span>Private businesses (1 km cells with 5 or more)</label>
       <label><input type="checkbox" data-layer="ts" checked><span class="ig-sw" data-sw="ts"></span>Transfer station</label>
       <label><input type="checkbox" data-layer="gaps"><span class="ig-sw line" data-sw="gaps"></span>Dumpsites over 500 m from a collection point</label>
       <label><input type="checkbox" data-layer="hot"><span class="ig-sw sq" data-sw="hot"></span>Gi* hot-spot cells (FDR 5%)</label>
@@ -113,7 +113,7 @@
   <div class="ig-two">
     <section id="district-section" class="ig-card">
       <h2 class="ig-h2">Waste points by district</h2>
-      <p class="ig-note">Count of mapped features in each district (2024 district boundaries). Junk shops are counted by the district of their 500 m cell.</p>
+      <p class="ig-note">Count of mapped features in each district (2024 district boundaries). Junk shops are counted by district.</p>
       <div class="ig-controls" id="bydist-legend">
         <span><span class="ig-sw sq" data-sw="ids"></span> Illegal dumpsite</span>
         <span><span class="ig-sw sq" data-sw="mcp"></span> Municipal collection point</span>
@@ -344,8 +344,8 @@
   <section class="ig-card" id="citylist-map-section">
     <p class="ig-chips"><span class="ig-chip pm">Project management</span><span class="ig-chip me">M&amp;E</span></p>
     <h2 class="ig-h2">One footprint from two records</h2>
-    <p class="ig-note">500 m cells holding an iGIS junk shop or a city-list facility with coordinates. Only 122 of the 338 listed facilities have coordinates, and 65 of those are in Hoa Vang, so the city list's share of the map is smaller than its share of the sector.</p>
-    <p class="ig-controls"><span><span class="ig-sw sq" style="background:#3BC466"></span> Mapped by iGIS and listed by the city</span><span><span class="ig-sw sq" style="background:#FF5F4A"></span> Mapped by iGIS only</span><span><span class="ig-sw sq" style="background:#414253"></span> Listed by the city only</span></p>
+    <p class="ig-note">1 km cells holding 5 or more iGIS junk shops or city-list facilities with coordinates; counts below 5 are not shown. Only 122 of the 338 listed facilities have coordinates, and 65 of those are in Hoa Vang, so the city list's share of the map is smaller than its share of the sector.</p>
+    <p class="ig-controls"><span><span class="ig-sw sq" style="background:#3BC466"></span> 5 or more in both sources</span><span><span class="ig-sw sq" style="background:#FF5F4A"></span> 5 or more mapped by iGIS</span><span><span class="ig-sw sq" style="background:#414253"></span> 5 or more listed by the city</span></p>
     <div class="ig-chart ig-map" id="citylist-map"></div>
   </section>
 
@@ -406,7 +406,7 @@
       <li>Distances are straight-line. Travel along roads is longer, so the service gap is, if anything, understated.</li>
       <li>Results depend on the units used: 500 m cells, 2024 district boundaries and the extent of the study area (see the Gi* sensitivity table).</li>
       <li>The aggregator tier is almost unmapped (one aggregator), so value-chain flows cannot yet be analysed.</li>
-      <li>Private businesses are aggregated to 500 m cells to protect them; analysis at finer scale is reserved for authorised staff.</li>
+      <li>Private businesses are published only as counts per 1 km cell with 5 or more businesses; analysis at finer scale is reserved for authorised staff.</li>
       <li>Districts are as they stood in 2024, before Vietnam's 2025 administrative reorganisation.</li>
     </ul>
   </section>
@@ -415,7 +415,7 @@
     <summary>Method, data rules, sources and citation</summary>
     <ul>
       <li>Data: waste-point inventory compiled from project and partner sources for the iGIS pilot, PwP project; 986 features in 6 classes, WGS 84. Mapped in 2022 with handheld GPS and field forms; validated and consolidated in 2023; managed and analysed in QGIS and ArcGIS.</li>
-      <li>Data rules (iGIS Guideline, November 2024, Table 10.1): owner names and phone numbers are removed; private businesses are shown only as counts per 500 m cell (WGS 84 / UTM zone 49N); dumpsites and public collection sites are shown as points.</li>
+      <li>Data rules (iGIS Guideline, November 2024, Table 10.1): owner names and phone numbers are removed; private businesses are shown only as counts per 1 km cell (WGS 84 / UTM zone 49N), and cells with fewer than 5 are not shown (Section 10.3); dumpsites and public collection sites are shown as points.</li>
       <li>Grid: 500 m cells anchored at the minimum easting and northing of all 986 points. The Guideline reports 437 occupied cells; this grid gives 438 because of how points on a cell edge are assigned. The densest-10% share and the maximum per cell are the same.</li>
       <li>Spatial statistics: the pilot's analyses were run in QGIS and ArcGIS (Guideline Section 11). For this page they were reproduced in Python (esda/libpysal, seed 12345) so that every figure can be checked: Clark–Evans R matches Guideline Table 11.2, and the scripts are published with this site (see <a href="about.html#code">Methods</a>).</li>
       <li>Distances are great-circle distances between WGS 84 coordinates; they match the Guideline's UTM-based figures to the metre at this scale. Areas are computed from the district polygons.</li>
@@ -440,11 +440,12 @@
 <script>
 (async () => {
   const [dist, d] = await Promise.all([IGMap.json('../data/dn_districts.geojson'), IGMap.json('../data/dn_triangulation.json')]);
-  const name = { 'Both sources': 'Mapped by iGIS and listed by the city', 'iGIS only': 'Mapped by iGIS only', 'City list only': 'Listed by the city only' };
-  const col = { 'Both sources': '#3BC466', 'iGIS only': '#FF5F4A', 'City list only': '#414253' };
+  const name = { 'Both 5 or more': '5 or more in both sources', 'iGIS 5 or more': '5 or more mapped by iGIS', 'City list 5 or more': '5 or more listed by the city' };
+  const col = { 'Both 5 or more': '#3BC466', 'iGIS 5 or more': '#FF5F4A', 'City list 5 or more': '#414253' };
+  const v = (x) => x === null ? 'fewer than 5' : x;
   const draw = () => IGMap.draw(document.getElementById('citylist-map'), {
-    polys: dist, labelProp: 'district', cells: d.cells, fill: (c) => col[c.status], label: 'City-list facilities and iGIS junk shops per 500 m cell, Da Nang',
-    tipLines: (c) => [name[c.status], 'iGIS junk shops: ' + c.igis, 'Listed facilities with coordinates: ' + c.city_list],
+    polys: dist, labelProp: 'district', cells: d.cells, fill: (c) => col[c.status], label: 'City-list facilities and iGIS junk shops per 1 km cell, Da Nang', cellM: 1000,
+    tipLines: (c) => [name[c.status], '1 km cell', 'iGIS junk shops: ' + v(c.igis), 'Listed facilities with coordinates: ' + v(c.city_list)],
     polyTip: (f) => { const r = d.by_district.find((x) => x.district === f.properties.district); return r ? [r.district, 'City list: ' + r.city_list, 'iGIS: ' + r.igis] : [f.properties.district]; },
   });
   draw(); IGMap.onResize(draw);

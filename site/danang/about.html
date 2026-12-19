@@ -20,7 +20,7 @@
 <body>
 <header class="site-bar"><div class="site-bar-in">
   <a class="site-mark" href="../index.html">iGIS-KM <span>· Integrated GIS into Knowledge Management</span></a>
-  <nav class="site-nav" aria-label="Site"><a href="../index.html">Home</a><a href="../danang/index.html" aria-current="page">Da Nang</a><a href="../nhatrang.html">Nha Trang</a><a href="../cities.html">Vietnamese cities</a><a href="../guideline.html">Guideline</a><a href="../publications.html">Publications</a><a href="../about.html">About</a></nav>
+  <nav class="site-nav" aria-label="Site"><a href="../index.html">Home</a><a href="../danang/index.html" aria-current="page">Da Nang</a><a href="../nhatrang.html">Nha Trang</a><a href="../cities.html">Vietnamese cities</a><a href="../guideline.html">Guideline</a><a href="../publications.html">Publications</a><a href="../ask.html">Ask iGIS-KM</a><a href="../about.html">About</a></nav>
 </div></header>
 <main class="site-main"><article class="doc">
 <p class="ig-note"><a href="index.html">← Back to the Da Nang dashboard</a></p>
@@ -39,22 +39,23 @@
   <tbody>
     <tr><td>Illegal dumpsite</td><td>383</td><td>Points, with size and distance to water or nature</td></tr>
     <tr><td>Municipal collection point</td><td>353</td><td>Points, with size, bins, burning, leakage rating and distance to homes</td></tr>
-    <tr><td>Junk shop (collection centre)</td><td>237</td><td>Counts per 500 m cell; attributes without coordinates</td></tr>
-    <tr><td>Mini-MRF / market point</td><td>11</td><td>Counts per 500 m cell</td></tr>
+    <tr><td>Junk shop (collection centre)</td><td>237</td><td>Counts per 1 km cell (5 or more) and by district; attributes without coordinates</td></tr>
+    <tr><td>Mini-MRF / market point</td><td>11</td><td>Counts per 1 km cell (5 or more) and by district</td></tr>
     <tr><td>Municipal transfer station</td><td>1</td><td>Point</td></tr>
-    <tr><td>Aggregator</td><td>1</td><td>Count per 500 m cell</td></tr>
+    <tr><td>Aggregator</td><td>1</td><td>Count by district</td></tr>
   </tbody>
 </table>
-<p><b>Data rules</b> (iGIS Guideline, Table 10.1). Owner names and phone numbers are removed. Private businesses are shown only as counts per 500 m cell (WGS 84 / UTM zone 49N). Dumpsites and public collection sites are shown as points. Free-text field notes are not published, because some contain names or phone numbers; they were coded into themes and only the themes are shared.</p>
+<p><b>Data rules</b> (iGIS Guideline, Table 10.1). Owner names and phone numbers are removed. Private businesses are shown only as counts per 1 km cell (WGS 84 / UTM zone 49N), and cells with fewer than 5 are not shown (Section 10.3). Dumpsites and public collection sites are shown as points. Free-text field notes are not published, because some contain names or phone numbers; they were coded into themes and only the themes are shared.</p>
 
 <h3>Downloads</h3>
 <table>
   <thead><tr><th>File</th><th>Contents</th></tr></thead>
   <tbody>
     <tr><td><a href="downloads/public_waste_points.csv">public_waste_points.csv</a></td><td>Dumpsites, collection points and the transfer station: coordinates, district, recorded attributes, coded note themes, 500 m cell</td></tr>
-    <tr><td><a href="downloads/business_counts_500m.csv">business_counts_500m.csv</a></td><td>Junk shops, mini-MRFs and the aggregator, counted per 500 m cell</td></tr>
+    <tr><td><a href="downloads/business_counts_1km.csv">business_counts_1km.csv</a></td><td>Junk shops, mini-MRFs and the aggregator together, counted per 1 km cell; only cells with 5 or more</td></tr>
+    <tr><td><a href="downloads/business_counts_by_district.csv">business_counts_by_district.csv</a></td><td>The same businesses counted by district and class</td></tr>
     <tr><td><a href="downloads/junk_shop_attributes.csv">junk_shop_attributes.csv</a></td><td>Size, workers, volumes, suppliers, buyers, plastic share and materials of the 237 junk shops, without coordinates</td></tr>
-    <tr><td><a href="downloads/gistar_500m_cells.csv">gistar_500m_cells.csv</a></td><td>Getis–Ord Gi* result for each 500 m cell (z-score, pseudo p-value, hot-spot flag)</td></tr>
+    <tr><td><a href="downloads/gistar_500m_cells.csv">gistar_500m_cells.csv</a></td><td>Getis–Ord Gi* result for each 500 m cell (z-score, pseudo p-value, hot-spot flag); the point count per cell is not published</td></tr>
     <tr><td><a href="downloads/lessons.csv">lessons.csv</a></td><td>Lessons from the pilot with design responses and sources</td></tr>
     <tr><td><a href="downloads/districts_2024.geojson">districts_2024.geojson</a></td><td>District boundaries as they stood in 2024 (simplified)</td></tr>
     <tr><td><a href="downloads/iGIS_PwP_DaNang_dashboard_snapshot.pdf">Dashboard snapshot (PDF)</a></td><td>The full dashboard as a printable document</td></tr>
@@ -80,9 +81,9 @@
 <tr><td><code>gaps</code></td><td><b>Dumpsite to nearest collection point</b><br>For each illegal dumpsite, the nearest municipal collection point and the great-circle distance in metres.</td><td><code>points</code></td></tr>
 <tr><td><code>kpis</code></td><td><b>Headline figures</b><br>Counts by class, the dumpsite service gap and the leakage rating of collection points.</td><td><code>points, grid, gaps</code></td></tr>
 <tr><td><code>signals</code></td><td><b>Risk and value-chain signals</b><br>Share of sites in each class that meet each condition recorded in the field forms.</td><td><code>points, junkshops</code></td></tr>
-<tr><td><code>bydist</code></td><td><b>Waste points by district and class</b><br>Point counts per district; businesses counted by the district of their 500 m cell.</td><td><code>points, grid</code></td></tr>
+<tr><td><code>bydist</code></td><td><b>Waste points by district and class</b><br>Point counts per district; businesses counted by district.</td><td><code>points, grid</code></td></tr>
 <tr><td><code>plastic</code></td><td><b>Junk shops by plastic share of sales</b><br>Number of junk shops in each band of plastic share.</td><td><code>junkshops</code></td></tr>
-<tr><td><code>cells500</code></td><td><b>Waste points per 500 m cell</b><br>All waste points counted per 500 m grid cell and ranked; the densest 10% of occupied cells are flagged.</td><td><code>points, grid</code></td></tr>
+<tr><td><code>cells500</code></td><td><b>Waste points per 500 m cell</b><br>All waste points counted per occupied 500 m grid cell and ranked; the densest 10% of occupied cells are flagged. Published as counts only, without cell locations.</td><td><code>points, grid</code></td></tr>
 <tr><td><code>hotspot</code></td><td><b>Concentration of waste points</b><br>Occupied cells, the share of points in the densest 10% of them, and the Gi* hot-spot result.</td><td><code>cells500, gistar</code></td></tr>
 <tr><td><code>district_ind</code></td><td><b>Indicators by district</b><br>Dumpsite density, collection-point and service-gap indicators for each district; area from the district polygons.</td><td><code>points, gaps, districts</code></td></tr>
 <tr><td><code>priority</code></td><td><b>Dumpsites by verification tier</b><br>Tier 1: within 10 m of water or a natural area and more than 500 m from a collection point; Tier 2: one of the two; Tier 3: neither.</td><td><code>points, gaps</code></td></tr>
@@ -108,7 +109,7 @@
 <h2 id="code">Code</h2>
 <p>The scripts that prepared the published files are in the <code>analysis</code> folder of this site:</p>
 <ul>
-  <li><code>prep.py</code>: removes personal data, assigns districts, aggregates private businesses to 500 m cells and codes field notes into themes.</li>
+  <li><code>prep.py</code>: removes personal data, assigns districts, aggregates private businesses to 500 m cells and codes field notes into themes. suppress.py then publishes them as counts per 1 km cell, hiding cells with fewer than 5.</li>
   <li><code>spatialstats.py</code>: Clark–Evans R and Getis–Ord Gi*, with the study-area sensitivity runs.</li>
   <li><code>knowledge.py</code>: the lessons and evidence-of-use records, transcribed from project documents.</li>
 </ul>
