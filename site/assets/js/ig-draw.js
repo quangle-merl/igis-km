@@ -89,7 +89,7 @@ dash.draw('uses', (ol) => {
 });
 
 dash.draw('map', (el) => {
-  const P = dash.data('points'), G = dash.data('grid'), D = dash.data('districts'), Q = dash.data('gaps'), GI = dash.data('gistar');
+  const P = dash.data('points'), G = dash.data('grid1km'), D = dash.data('districts'), Q = dash.data('gaps'), GI = dash.data('gistar');
   if ([P, G, D].some((x) => x.status === 'loading')) return;
   if ([P, G, D].some((x) => x.status !== 'ok')) { window.IG.failed(el, 'The map data failed to load.'); return; }
   el.replaceChildren();
@@ -102,7 +102,7 @@ dash.draw('map', (el) => {
   const proj = d3.geoMercator().fitExtent([[14, 14], [W - 14, H - 34]], fitTo);
   const path = d3.geoPath(proj);
   const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img')
-    .attr('aria-label', 'Map of Da Nang showing illegal dumpsites, municipal collection points and the transfer station as points, junk shops as counts per 500 metre cell, and optional Gi* hot-spot cells');
+    .attr('aria-label', 'Map of Da Nang showing illegal dumpsites, municipal collection points and the transfer station as points, private businesses as counts per 1 kilometre cell where a cell holds 5 or more, and optional Gi* hot-spot cells');
   svg.append('defs').append('clipPath').attr('id', 'ig-clip').append('rect').attr('width', W).attr('height', H);
   const g = svg.append('g').attr('clip-path', 'url(#ig-clip)');
   g.append('g').selectAll('path').data(fc.features).join('path').attr('d', path)
@@ -111,23 +111,23 @@ dash.draw('map', (el) => {
   const tip = IG.tip(el);
   const inFocus = (d) => !IG.district || d.district === IG.district;
   const r = W < 500 ? 2.4 : 3.2;
-  const square = (c) => {
-    const dLat = 250 / 111320, dLon = 250 / (111320 * Math.cos(c.lat * Math.PI / 180));
+  const square = (c, half = 250) => {
+    const dLat = half / 111320, dLon = half / (111320 * Math.cos(c.lat * Math.PI / 180));
     const [x0, y0] = proj([c.lon - dLon, c.lat + dLat]), [x1, y1] = proj([c.lon + dLon, c.lat - dLat]);
     return `M${x0},${y0}H${x1}V${y1}H${x0}Z`;
   };
   if (IG.layers.grid) {
     const cells = G.data.filter(inFocus);
     const maxN = d3.max(cells, (c) => Number(c.n)) || 1;
-    g.append('g').selectAll('path').data(cells).join('path').attr('d', square)
+    g.append('g').selectAll('path').data(cells).join('path').attr('d', (c) => square(c, 500))
       .style('fill', C.grid).style('fill-opacity', (c) => 0.2 + 0.55 * Number(c.n) / maxN).style('stroke', C.grid).style('stroke-width', 0.5)
-      .on('pointermove', (ev, c) => tip.show(ev, [c.class, `${c.n} in this 500 m cell`, `District: ${c.district}`]))
+      .on('pointermove', (ev, c) => tip.show(ev, ['Private businesses', `${c.n} in this 1 km cell`, `District: ${c.district}`]))
       .on('pointerleave', () => tip.hide());
   }
   if (IG.layers.hot && GI.status === 'ok') {
     g.append('g').selectAll('path').data(GI.data.filter((c) => c.hot === true)).join('path').attr('d', square)
       .style('fill', 'none').style('stroke', C.hot).style('stroke-width', 1.4)
-      .on('pointermove', (ev, c) => tip.show(ev, ['Gi* hot-spot cell', `${c.n} waste points`, `z = ${c.z}, pseudo p = ${c.p_sim}`]))
+      .on('pointermove', (ev, c) => tip.show(ev, ['Gi* hot-spot cell (500 m)', `z = ${c.z}, pseudo p = ${c.p_sim}`]))
       .on('pointerleave', () => tip.hide());
   }
   if (IG.layers.gaps && Q.status === 'ok') {

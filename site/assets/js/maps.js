@@ -1,4 +1,4 @@
-// Small map helper for the iGIS pages: polygons plus 500 m cells, drawn with d3.
+// Small map helper for the iGIS pages: polygons plus grid cells (500 m unless opts.cellM is set), drawn with d3.
 window.IGMap = (function () {
   function tip(el) {
     const t = document.createElement('div'); t.className = 'ig-tip'; t.style.display = 'none'; el.appendChild(t);
@@ -27,7 +27,7 @@ window.IGMap = (function () {
       .attr('fill', opts.polyFill || '#f3f1ec').attr('stroke', opts.polyStroke || '#9a958c').attr('stroke-width', 0.8)
       .on('pointermove', (ev, f) => { if (opts.polyTip) t.show(ev, opts.polyTip(f)); })
       .on('pointerleave', () => t.hide());
-    const half = 250;
+    const half = (opts.cellM || 500) / 2;
     const sq = (c) => {
       const dLat = half / 111320, dLon = half / (111320 * Math.cos(c.lat * Math.PI / 180));
       const a = proj([c.lon - dLon, c.lat + dLat]), b = proj([c.lon + dLon, c.lat - dLat]);

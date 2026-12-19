@@ -2,7 +2,7 @@
 // Loads the published datasets, runs the calculations in assets/js/ig-*calcs.js
 // and draws every element that carries a data-draw attribute.
 (function () {
-  const DATASETS = ['points', 'grid', 'junkshops', 'districts', 'gistar', 'gisens', 'nni', 'lessons', 'uses', 'fields'];
+  const DATASETS = ['points', 'grid', 'grid1km', 'cellcounts', 'junkshops', 'districts', 'gistar', 'gisens', 'nni', 'lessons', 'uses', 'fields'];
   const raw = {}, calcs = {}, draws = {}, cache = {}, failed = {};
   let ready = false, loadError = false;
 

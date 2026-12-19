@@ -72,7 +72,7 @@ dash.calc('signals', {
 dash.calc('bydist', {
   inputs: ['points', 'grid'],
   title: 'Waste points by district and class',
-  description: 'Point counts per district; businesses counted by the district of their 500 m cell.',
+  description: 'Point counts per district; businesses counted by district.',
   fn: (points, grid) => {
     const group = (c) => c === 'Illegal dumpsite' ? 'Illegal dumpsite' : c === 'Municipal collection point' ? 'Municipal collection point' : c === 'Junk shop (collection centre)' ? 'Junk shop' : 'Other';
     const acc = {};
@@ -91,30 +91,26 @@ dash.calc('plastic', {
 });
 
 dash.calc('cells500', {
-  inputs: ['points', 'grid'],
+  inputs: ['cellcounts'],
   title: 'Waste points per 500 m cell',
-  description: 'All waste points counted per 500 m grid cell and ranked; the densest 10% of occupied cells are flagged.',
-  fn: (points, grid) => {
-    const acc = new Map();
-    const add = (cell, lon, lat, n) => { const c = acc.get(cell) || { cell, lon, lat, n: 0 }; c.n += n; acc.set(cell, c); };
-    points.forEach((p) => add(p.cell, p.cell_lon, p.cell_lat, 1));
-    grid.forEach((r) => add(r.cell, r.lon, r.lat, Number(r.n)));
-    const rows = [...acc.values()].sort((a, b) => b.n - a.n || (a.cell < b.cell ? -1 : 1));
+  description: 'All waste points counted per occupied 500 m grid cell and ranked; the densest 10% of occupied cells are flagged. Published as counts only, without cell locations.',
+  fn: (cellcounts) => {
+    const rows = cellcounts.map((r) => ({ n: Number(r.n) })).sort((a, b) => b.n - a.n);
     const k = Math.round(rows.length * 0.1);
     return rows.map((r, i) => ({ ...r, rank: i + 1, top: i < k }));
   },
 });
 
 dash.calc('hotspot', {
-  inputs: ['cells500', 'gistar'],
+  inputs: ['cells500', 'gistar', 'gisens'],
   title: 'Concentration of waste points',
   description: 'Occupied cells, the share of points in the densest 10% of them, and the Gi* hot-spot result.',
-  fn: (cells, gistar) => {
+  fn: (cells, gistar, gisens) => {
     const total = cells.reduce((s, c) => s + c.n, 0);
     const top = cells.filter((c) => c.top);
     const topPts = top.reduce((s, c) => s + c.n, 0);
     const hot = gistar.filter((c) => c.hot === true);
-    const hotPts = hot.reduce((s, c) => s + Number(c.n), 0);
+    const hotPts = Number(gisens[0].points_in_hot);
     return [{
       cells: cells.length, top_cells: top.length, top_points: topPts, top_share_pct: Math.round(1000 * topPts / total) / 10, max_n: cells.length ? cells[0].n : 0,
       gi_cells: hot.length, gi_km2: hot.length * 0.25, gi_points: hotPts, gi_pct: Math.round(1000 * hotPts / total) / 10,
@@ -220,10 +216,10 @@ dash.calc('dq', {
 });
 
 dash.calc('indicators', {
-  inputs: ['points', 'grid', 'gaps', 'gistar', 'districts', 'priority'],
+  inputs: ['points', 'grid', 'gaps', 'gisens', 'districts', 'priority'],
   title: 'Spatial indicator reference sheet',
   description: 'Baseline value of each spatial indicator in the results chain, computed from the pilot dataset.',
-  fn: (points, grid, gaps, gistar, districts, priority) => {
+  fn: (points, grid, gaps, gisens, districts, priority) => {
     const total = points.length + grid.reduce((s, r) => s + Number(r.n), 0);
     const dumps = points.filter((p) => p.class === 'Illegal dumpsite');
     const urban = ['Hai Chau', 'Thanh Khe', 'Son Tra', 'Ngu Hanh Son', 'Lien Chieu', 'Cam Le'];
@@ -231,7 +227,7 @@ dash.calc('indicators', {
     const urbanDumps = dumps.filter((p) => urban.includes(p.district)).length;
     const within = gaps.filter((g) => g.distance_m <= 500).length;
     const high = points.filter((p) => p.class === 'Municipal collection point' && p.leakage === 'High').length;
-    const hotPts = gistar.filter((c) => c.hot === true).reduce((s, c) => s + Number(c.n), 0);
+    const hotPts = Number(gisens[0].points_in_hot);
     const nature = dumps.filter((p) => p.near_nature === '0-10m').length;
     const tier1 = priority.filter((p) => p.tier === 'Tier 1').length;
     return [
